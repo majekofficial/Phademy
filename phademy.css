@@ -364,3 +364,58 @@ summary::marker{color:var(--accent)}
 .hctl .mobile-menu,.mobile-menu{display:inline-flex!important;align-items:center;justify-content:center;gap:7px;white-space:nowrap;line-height:1;height:40px;padding:0 14px!important;font-size:14px;font-weight:900;border-radius:12px}
 .hctl select{max-width:84px}
 @media(max-width:380px){.hctl{gap:6px}.hctl select{max-width:72px;padding:0 6px}.mobile-menu{padding:0 11px!important}.wordmark{font-size:19px}}
+
+/* ===== Phademy expansion: result cards, tables, diagrams ===== */
+.xcv{width:100%;display:block;margin-top:8px;border:1.5px solid var(--line);border-radius:16px;background:var(--surface)}
+.xcards{display:grid;grid-template-columns:repeat(auto-fit,minmax(118px,1fr));gap:8px;margin:12px 0 4px}
+.xcard{border:1px solid var(--line);background:var(--surface);border-radius:14px;padding:10px 12px;min-width:0}
+.xcard small{display:block;color:var(--muted);font-size:10.5px;font-weight:800;text-transform:uppercase;letter-spacing:.05em}
+.xcard b{display:block;font-size:17px;margin-top:3px;overflow-wrap:anywhere}
+.xcard.hl{border-color:var(--accent);background:var(--surface2)}
+.xtbl{overflow-x:auto;margin:10px 0;border:1px solid var(--line);border-radius:12px;background:var(--surface)}
+.xtbl table{border-collapse:collapse;width:100%;font-size:13px}
+.xtbl th{background:var(--surface2);text-align:right;padding:8px 10px;font-weight:800;white-space:nowrap}
+.xtbl td{padding:7px 10px;text-align:right;border-top:1px solid var(--line);white-space:nowrap}
+.xtbl th:first-child,.xtbl td:first-child{text-align:left}
+.xtbl tr.hl td{background:var(--surface2);font-weight:800}
+.xtbl tfoot td{font-weight:800;background:var(--surface2)}
+.nuc{display:inline-flex;align-items:center;white-space:nowrap}
+.nuc i{display:inline-flex;flex-direction:column;font-style:normal;font-size:.55em;line-height:1.1;margin-right:2px;text-align:right}
+.eqrow{display:flex;flex-wrap:wrap;align-items:center;gap:6px}
+
+.subj{flex-wrap:wrap}.subj a{flex:1 1 42%}
+
+/* ===== Density v2 (29 Nov 2026): compact sizes for all calculator and hub pages ===== */
+body{font-size:13.5px;line-height:1.5}
+.container{width:min(1120px,calc(100% - 24px))}
+.brand,.wordmark{font-size:17px}.logo{width:28px;height:28px}
+.tool-hero{padding:12px 0 8px}.tool-hero h1{font-size:clamp(19px,3.2vw,26px);letter-spacing:-.5px;margin:0 0 4px}.tool-hero p{font-size:13px;margin:0}.crumb{font-size:11.5px}
+.panel{padding:12px;border-radius:14px}.panel h2{font-size:14.5px;margin:0 0 8px}
+.fields{gap:9px}.field label{font-size:12px;margin-bottom:4px}
+.field input,.field textarea,.field select,.row input,.row select{padding:8px 10px;font-size:14px;border-radius:10px}
+.btn{padding:9px 14px;font-size:13.5px;border-radius:10px}
+.result{padding:12px}.result strong{font-size:18px}.ans{font-size:18px;padding:6px 12px}.ans.plain{font-size:14px}
+.side h3{font-size:14px;margin:0 0 8px}
+.content-section h2{font-size:16px;margin:0 0 8px}.content-section h3{font-size:14px}.content-section p,.content-section li{font-size:13.5px}
+.related{gap:8px}.card{padding:12px;border-radius:14px}.card h3{font-size:14px}.card p{font-size:12px;margin:0 0 6px}.related .card{padding:10px}
+.hero{padding:18px 0 8px}.hero h1{font-size:clamp(20px,3.6vw,30px);letter-spacing:-.8px;margin:8px auto}.hero p{font-size:13.5px;margin:0 auto 12px}
+.section-head h2{font-size:16px}.search{padding:9px 12px 9px 38px;font-size:13.5px}
+.footer{padding:16px 0;font-size:12px}.footer-links{flex-wrap:wrap;gap:6px 12px}
+.prose h1{font-size:24px;letter-spacing:-.8px}
+.hctl select,.hctl button,.hctl .acct{height:32px;font-size:12px;border-radius:9px}
+.hctl .acct{display:grid;place-items:center;width:34px;border:1px solid var(--line);background:var(--surface);color:var(--text)}
+.site-header .nav{min-height:50px}
+/* Density v2, theme layer (higher specificity rules) */
+:root[data-theme] .field input,:root[data-theme] .field textarea,:root[data-theme] .field select,:root[data-theme] .row input,:root[data-theme] .row select{padding:9px 11px;border-radius:11px}
+:root[data-theme] .field select,:root[data-theme] .row select{padding-right:32px;background-position:right 10px center}
+:root[data-theme] .row input,:root[data-theme] .row select{padding-top:8px;padding-bottom:8px}
+.result,:root[data-theme] .result{padding:12px;border-radius:14px}
+:root[data-theme] .kp.calc button{height:46px;font-size:18px;border-radius:13px}
+:root[data-theme] .kp.calc .mem{height:34px;font-size:13px;border-radius:10px}
+:root[data-theme] .kp.calc.c5 button{height:40px;font-size:13px;border-radius:11px}
+:root[data-theme] .tab{padding:7px;border-radius:10px}
+.wbtn,:root[data-theme] .wbtn{border-radius:11px;font-size:13.5px;padding:9px}
+:root[data-theme] .hero .chip{padding:6px 12px;font-size:12px}
+.eyebrow,:root[data-theme] .eyebrow{padding:4px 11px;font-size:11px}
+
+.disc{margin:10px auto 0;padding:0 0 4px;opacity:.8;font-size:11px;line-height:1.45;max-width:1120px}

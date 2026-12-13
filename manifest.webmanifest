@@ -1,7 +1,7 @@
 {
- "name": "Phademy",
+ "name": "Phademy (Progress Hub Academy)",
  "short_name": "Phademy",
- "description": "Free calculators for maths, physics, health, money and everyday life.",
+ "description": "Learn, practise and calculate with Progress Hub Academy.",
  "start_url": "./index.html",
  "scope": "./",
  "display": "standalone",
