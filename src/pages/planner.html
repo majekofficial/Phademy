@@ -1,0 +1,52 @@
+<!--phademy
+{
+ "output": "planner.html",
+ "scripts": [
+  "consent.js?v=b6",
+  "platform.js?v=b6",
+  "planner.js?v=b6"
+ ],
+ "title": "Study Planner: Free Daily and Weekly Study Schedule | Phademy",
+ "description": "Plan your study with a free daily and weekly planner, calendar, tasks and goals. No sign-up; saved on your device.",
+ "canonical": "https://www.phademy.com/planner.html",
+ "robots": "index,follow"
+}
+-->
+{{> platform-head}}
+<body data-page="planner">
+{{> platform-icons}}
+<a class="skip" href="#main">Skip to content</a>
+<div id="rp"></div>
+<header class="hero slim">
+  <div class="wrap">
+{{> platform-topbar}}
+    <div class="ph">
+      <h1>Study Planner</h1>
+      <p>Daily and weekly schedule, calendar, tasks and goals.</p>
+    </div>
+  </div>
+</header>
+{{> platform-drawer}}
+<main id="main">
+  <div class="wrap stack pull">
+    <div id="plan">
+      <div class="card">
+        <p style="margin:0;color:var(--muted)">Loading your planner...</p>
+      </div>
+    </div>
+    <noscript>
+      <div class="card">
+        <p>The planner needs JavaScript. Please turn it on in your browser.</p>
+      </div>
+    </noscript>
+    <section class="card copy">
+      <h2>Plan your study</h2>
+      <p>Add study tasks with a date, time and subject, tick them off, set goals, and see your week at a glance. Everything is saved on this device only, so download a backup if you want to keep it or move to another device. Synced plans with an account are coming later.</p>
+    </section>
+  </div>
+{{> platform-footer}}
+</main>
+{{> platform-bnav}}
+{{scripts}}
+</body>
+</html>
