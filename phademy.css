@@ -419,3 +419,11 @@ body{font-size:13.5px;line-height:1.5}
 .eyebrow,:root[data-theme] .eyebrow{padding:4px 11px;font-size:11px}
 
 .disc{margin:10px auto 0;padding:0 0 4px;opacity:.8;font-size:11px;line-height:1.45;max-width:1120px}
+
+/* Foundation fix: eyebrow labels on plain pages (About, Contact, Privacy,
+   Terms, 404) were white text on a near-white pill, because a hero-only
+   style applied everywhere. Give them a readable teal-on-pale treatment,
+   with a dark-mode variant. Eyebrows inside a hero keep the white style. */
+.eyebrow,:root[data-theme] .eyebrow{background:#e6f2f2;border:1px solid #bcdcdc;color:#0a4a50}
+:root[data-theme=dark] .eyebrow{background:#123a40;border-color:#1f565e;color:#a8d8d8}
+.hero .eyebrow,:root[data-theme] .hero .eyebrow{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.32);color:#fff}

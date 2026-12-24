@@ -1,0 +1,67 @@
+<!--phademy
+{
+ "output": "account.html",
+ "scripts": [
+  "consent.js?v=b6",
+  "platform.js?v=b6"
+ ],
+ "title": "Account (Coming Soon) | Phademy",
+ "description": "Phademy accounts are coming soon. Everything works without an account.",
+ "canonical": "https://www.phademy.com/account.html",
+ "robots": "noindex,follow"
+}
+-->
+{{> platform-head}}
+<body data-page="account">
+{{> platform-icons}}
+<a class="skip" href="#main">Skip to content</a>
+<div id="rp"></div>
+<header class="hero slim">
+  <div class="wrap">
+{{> platform-topbar}}
+    <div class="ph">
+      <h1>Account</h1>
+      <p>Sign in, sync and personal features are coming soon.</p>
+    </div>
+  </div>
+</header>
+{{> platform-drawer}}
+<main id="main">
+  <div class="wrap stack pull">
+    <section class="card">
+      <div class="row" style="border:0;padding:0">
+        <span class="avatar"><svg class="i" aria-hidden="true"><use href="#user"/></svg></span>
+        <div><strong style="font-size:15px">Welcome, guest</strong><small>Accounts are coming soon. Everything on Phademy works without one.</small></div>
+        <span class="tag soon">Soon</span>
+      </div>
+    </section>
+    <section>
+      <div class="sec-h">
+        <h2>Coming with accounts</h2>
+      </div>
+      <div class="sq">
+        <div class="tile tl-soon"><span class="badge">Soon</span><span class="ic"><svg class="i" aria-hidden="true"><use href="#lock"/></svg></span><span><strong>Sign in</strong><small>Use your account</small></span></div>
+        <div class="tile tl-soon"><span class="badge">Soon</span><span class="ic"><svg class="i" aria-hidden="true"><use href="#user"/></svg></span><span><strong>Create account</strong><small>Join Phademy</small></span></div>
+        <div class="tile tl-soon"><span class="badge">Soon</span><span class="ic"><svg class="i" aria-hidden="true"><use href="#spark"/></svg></span><span><strong>Sync progress</strong><small>On every device</small></span></div>
+        <div class="tile tl-soon"><span class="badge">Soon</span><span class="ic"><svg class="i" aria-hidden="true"><use href="#lib"/></svg></span><span><strong>Bookmarks</strong><small>Save lessons</small></span></div>
+        <div class="tile tl-soon"><span class="badge">Soon</span><span class="ic"><svg class="i" aria-hidden="true"><use href="#target"/></svg></span><span><strong>Achievements</strong><small>Badges and awards</small></span></div>
+        <div class="tile tl-soon"><span class="badge">Soon</span><span class="ic"><svg class="i" aria-hidden="true"><use href="#cal"/></svg></span><span><strong>Streaks</strong><small>Daily learning</small></span></div>
+        <div class="tile tl-soon"><span class="badge">Soon</span><span class="ic"><svg class="i" aria-hidden="true"><use href="#mail"/></svg></span><span><strong>Notifications</strong><small>Study reminders</small></span></div>
+        <div class="tile tl-soon"><span class="badge">Soon</span><span class="ic"><svg class="i" aria-hidden="true"><use href="#users"/></svg></span><span><strong>Community</strong><small>Ask and share</small></span></div>
+        <div class="tile tl-soon"><span class="badge">Soon</span><span class="ic"><svg class="i" aria-hidden="true"><use href="#info"/></svg></span><span><strong>Settings</strong><small>Profile and level</small></span></div>
+      </div>
+    </section>
+    <section class="card">
+      <div class="sec-h">
+        <h2>Right now</h2>
+      </div>
+      <p style="margin:0 0 8px;color:var(--muted);font-size:12px">Your reading progress, practice results and study plan are saved on this device only. Clearing your browser data removes them.</p>
+      <div class="btns"><a class="btn tl" href="learn.html">Learn</a><a class="btn out" href="practise.html">Practise</a><a class="btn out" href="planner.html">Planner</a></div>
+    </section>
+  </div>
+{{> platform-footer}}
+</main>
+{{> platform-bnav}}
+{{scripts}}
+</body>
+</html>

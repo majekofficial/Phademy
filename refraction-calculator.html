@@ -1,2 +1,179 @@
-<!doctype html><html lang="en"><head><script data-ti>try{var t=localStorage.getItem("theme")||(matchMedia("(prefers-color-scheme:dark)").matches?"dark":"light");document.documentElement.setAttribute("data-theme",t)}catch(e){}</script><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Refraction Calculator: Snell&#x27;s Law, Critical Angle, Depth</title><meta name="description" content="Use Snell&#x27;s law to find angles or refractive index, check total internal reflection, find the critical angle, apparent depth and the shift of light through glass."><meta name="robots" content="index,follow"><meta name="theme-color" content="#134955"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700;900&display=swap"><link rel="stylesheet" href="phademy.css?v=9e54fbc4"><link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="phademy-icon-192.png?v=2"><link rel="apple-touch-icon" href="phademy-icon-192.png?v=2"><link rel="canonical" href="https://www.phademy.com/refraction-calculator.html"><meta property="og:site_name" content="Phademy"><meta property="og:type" content="website"><meta property="og:title" content="Refraction Calculator: Snell&#x27;s Law, Critical Angle, Depth"><meta property="og:description" content="Use Snell&#x27;s law to find angles or refractive index, check total internal reflection, find the critical angle, apparent depth and the shift of light through glass."><meta property="og:url" content="https://www.phademy.com/refraction-calculator.html"><meta property="og:image" content="https://www.phademy.com/phademy-og.png?v=2"><meta name="twitter:card" content="summary_large_image"><script type="application/ld+json" data-gen>{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Phademy", "item": "https://www.phademy.com/"}, {"@type": "ListItem", "position": 2, "name": "Physics", "item": "https://www.phademy.com/physics.html"}, {"@type": "ListItem", "position": 3, "name": "Refraction Calculator (Snell's Law)", "item": "https://www.phademy.com/refraction-calculator.html"}]}</script></head><body data-slug="refraction-calculator"><header class="site-header"><div class="container nav"><a class="brand" href="index.html"><img class="logo" src="phademy-logo.png?v=2" alt="" width="32" height="32"><span class="wordmark">phademy</span></a><nav class="nav-links"><a href="index.html">Home</a><a href="learn.html">Learn</a><a href="practise.html">Practise</a><a href="library.html">Library</a><a href="calculators.html">Calculators</a><a href="about.html">About</a><a href="contact.html">Contact</a></nav><div class="hctl"><select id="cur" aria-label="Currency"></select><a class="acct" href="account.html" aria-label="Account" title="Account"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg></a><button id="theme" aria-label="Toggle dark mode" title="Switch to dark mode"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button><button class="mobile-menu" id="menubtn">☰ Tools</button></div></div></header><main><section class="tool-hero"><div class="container"><div class="crumb"><a href="index.html">Phademy</a> / <a href="physics.html">Physics</a></div><h1 id="tool-title">Refraction Calculator (Snell&#x27;s Law)</h1><p id="tool-desc">Find refraction angles and refractive indices with a ray diagram and every step.</p></div></section><section class="container tool-layout"><div class="panel"><h2>Calculate</h2><form id="tool-form" class="fields"></form></div><aside class="panel side"><h3>Quick guide</h3><ul><li>Choose what you want to find.</li><li>Pick the two materials or type a refractive index.</li><li>Enter the angle or distance and read the ray diagram.</li></ul></aside></section><div class="ad-slot" data-slot="below-tool"></div><section class="container content-section" aria-labelledby="refraction-calculator-guide"><h2 id="refraction-calculator-guide">Why light bends</h2><p>Light travels at different speeds in different materials. When a ray crosses the boundary between two of them at an angle, one side of the wavefront slows down (or speeds up) before the other, and the ray changes direction. This is refraction. It is why a straw looks bent in a glass of water, why a swimming pool looks shallower than it is, and how lenses, prisms and optical fibres work. This calculator solves the standard refraction problems and draws the ray diagram for each one.</p><h2>Snell's law</h2><p class="formula">n₁ × sin θ₁ = n₂ × sin θ₂</p><p>Here n₁ and n₂ are the refractive indices of the two materials, θ₁ is the angle of incidence and θ₂ the angle of refraction. Both angles are measured from the <strong>normal</strong>, the imaginary line at right angles to the surface. The refractive index of a material is n = c ÷ v, the speed of light in a vacuum divided by its speed in the material, so a higher index means slower light. When light enters a material with a higher index it bends toward the normal; when it enters one with a lower index it bends away.</p><div class="example"><p>Light in air (n = 1.0003) meets crown glass (n = 1.52) at 40° to the normal. Then sin θ₂ = 1.0003 × sin 40° ÷ 1.52 = 0.4230, so θ₂ = 25.03°. The ray bends toward the normal.</p></div><h2>What you can find</h2><ul><li><strong>Snell's law:</strong> the refracted angle, the incident angle, or the refractive index of either material, using a built-in list of common materials (air, water, ice, glass, diamond and more) or your own index.</li><li><strong>Critical angle:</strong> the angle beyond which light cannot leave a denser material.</li><li><strong>Speed and wavelength:</strong> the speed of light in a material and the shortened wavelength inside it.</li><li><strong>Apparent depth:</strong> how deep an object under water appears to be.</li><li><strong>Slab shift:</strong> how far a ray is displaced sideways when it passes through a parallel-sided block of glass.</li></ul><h2>Total internal reflection and the critical angle</h2><p class="formula">sin θc = n₂ ÷ n₁   (n₁ > n₂)</p><p>When light tries to leave a denser material for a less dense one, the refracted ray bends away from the normal. At the critical angle it runs along the surface. Beyond it, no light escapes at all and the surface acts as a perfect mirror. This is total internal reflection. It needs two things: light starting in the denser material, and an angle larger than the critical angle.</p><div class="example"><p>For crown glass to air the critical angle is sin⁻¹(1.0003 ÷ 1.52) = 41.1°. For water to air it is 48.6°, and for diamond to air only 24.4°, which is why diamonds sparkle: light is trapped and bounced around inside until it leaves through the top. Optical fibres use the same effect to carry light along a bent glass strand with almost no loss.</p></div><h2>Speed and wavelength in a material</h2><p class="formula">v = c ÷ n   λ = λ₀ ÷ n</p><p>Light in crown glass travels at 299,792,458 ÷ 1.52 = 1.97 × 10⁸ m/s. The frequency of the light does not change when it crosses a boundary, so its wavelength shrinks in proportion: yellow sodium light of 589 nm in a vacuum has a wavelength of 387.5 nm inside the glass.</p><h2>Apparent depth</h2><p class="formula">apparent depth = real depth × n₂ ÷ n₁</p><p>Looking straight down into water (n₁ = 1.333) from the air (n₂ = 1.0003), a 2 m deep pool appears to be 2 × 1.0003 ÷ 1.333 = 1.50 m deep. The formula is accurate when you look almost vertically; at a slant the effect is stronger.</p><h2>A ray through a glass slab</h2><p>A ray entering a parallel-sided slab bends toward the normal, then bends back by the same amount on leaving. It emerges parallel to its original direction but shifted sideways by d = t × sin(θ₁ − θ₂) ÷ cos θ₂. For a 5 cm slab of crown glass at 45° incidence the shift is 1.68 cm.</p><h2>Where refraction is used</h2><p>Eyeglasses, cameras, microscopes and telescopes all rely on refraction to focus light. Optical fibres carry internet traffic as light pulses trapped by total internal reflection. Opticians choose lens materials by refractive index: a higher index lets a lens be thinner for the same strength. Gemologists identify stones by measuring their index, and mirages and the shimmer over a hot road come from light bending through air layers of different temperatures. Even the way the Sun still appears for a few minutes after it has dipped below the horizon is refraction in the atmosphere.</p><h2>Reading the diagram</h2><p>The shaded regions show the two materials, with a deeper tint for a higher index. The orange ray is the incident ray and the teal ray is the refracted ray. If the teal ray is closer to the dashed normal than the orange one, light has entered a denser material. When total internal reflection happens, the teal ray disappears and the reflected ray becomes solid.</p><h2>How to use the calculator</h2><p>Choose the type of problem, pick the two materials from the lists (or choose "another material" and type an index), then enter the angle or distance. The diagram shows the incident ray, the refracted ray, the normal and the angles. A faint dashed line shows the partial reflection that always accompanies refraction.</p><h2>Common mistakes</h2><ul><li><strong>Measuring angles from the surface.</strong> Snell's law uses the angle from the normal.</li><li><strong>Swapping n₁ and n₂.</strong> n₁ belongs to the material the light is coming from.</li><li><strong>Expecting a refracted ray beyond the critical angle.</strong> There is none; the sine would be more than 1.</li><li><strong>Using degrees in a radian-mode calculator.</strong> This tool works in degrees throughout.</li></ul><h2>Practice questions</h2><ul><li>Light passes from water (1.333) into air at 40°. What is the angle in air? <em>Answer: 58.9°.</em></li><li>What is the critical angle for diamond (2.417) in air? <em>Answer: 24.4°.</em></li><li>How fast does light travel in water? <em>Answer: 2.25 × 10⁸ m/s.</em></li></ul><h2>Frequently asked questions</h2><h3>Why is the refractive index of air not exactly 1?</h3><p>Air slows light very slightly: n = 1.0003. Many textbooks use 1.00, which gives almost identical answers. This calculator offers both vacuum (1) and air (1.0003).</p><h3>Can the refractive index be less than 1?</h3><p>For ordinary materials and visible light, no. A value below 1 would mean light travelling faster than it does in a vacuum, so the calculator rejects it.</p><h3>Does colour matter?</h3><p>Yes. The index depends slightly on wavelength, so blue light bends more than red. That is how a prism spreads white light into a spectrum. The values here are typical figures for yellow light.</p>
-<div class="ad-slot" data-slot="content"></div><!--ph-platform--><h2 style="margin-top:42px">Keep learning on Phademy</h2><div class="related"><a class="card" href="learn.html"><div class="icon">§</div><h3>Lessons on Phademy</h3><p>Read Chemistry, English Language and Biology lessons for SS1 to SS3.</p><span class="arrow">Open →</span></a><a class="card" href="practise.html"><div class="icon">✓</div><h3>Practise with CBT</h3><p>Timed practice with marking, results and step-by-step solutions.</p><span class="arrow">Open →</span></a><a class="card" href="library.html"><div class="icon">▤</div><h3>Academic Library</h3><p>Read textbooks online, organised by class and subject.</p><span class="arrow">Open →</span></a></div><!--/ph-platform--><h2 style="margin-top:42px">Related tools</h2><div class="related"><a class="card" href="lens-mirror-calculator.html"><div class="icon">◐</div><h3>Lens and Mirror Calculator</h3><p>Find focal length, image distance and magnification.</p><span class="arrow">Open tool →</span></a><a class="card" href="wave-calculator.html"><div class="icon">∿</div><h3>Wave Speed Calculator</h3><p>Find wave speed, frequency or wavelength using v = fλ.</p><span class="arrow">Open tool →</span></a><a class="card" href="trigonometry-calculator.html"><div class="icon">sin</div><h3>Trigonometry Calculator</h3><p>Solve right-angled and general triangles, find sin, cos and tan, and use inverse trig.</p><span class="arrow">Open tool →</span></a></div><p class="note">Last updated November 2026. Results depend on the values and assumptions entered. Calculations run in your browser; your entries are not sent automatically to Phademy.</p></section></main><footer class="footer"><div class="container footer-inner"><div>© 2026 Phademy. Simple tools for everyday decisions.</div><div class="footer-links"><a href="learn.html">Learn</a><a href="practise.html">Practise</a><a href="library.html">Library</a><a href="planner.html">Planner</a><a href="calculators.html">All calculators</a><a href="mathematics.html">Mathematics</a><a href="physics.html">Physics</a><a href="chemistry.html">Chemistry</a><a href="about.html">About</a><a href="contact.html">Contact</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></div></div><!--ph-disc--><div class="container"><p class="disc">Disclaimer: Phademy is an independent educational platform. We are not affiliated with, endorsed, or sponsored by JAMB, WAEC, NECO, or any official examination body. All practice materials are provided strictly for study and revision purposes.</p></div><!--/ph-disc--></footer><script src="phademy.js?v=a8f42e08" defer></script></body></html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <script data-ti>try{var t=localStorage.getItem("theme")||(matchMedia("(prefers-color-scheme:dark)").matches?"dark":"light");document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Refraction Calculator: Snell&#x27;s Law, Critical Angle, Depth</title>
+  <meta name="description" content="Use Snell&#x27;s law to find angles or refractive index, check total internal reflection, find the critical angle, apparent depth and the shift of light through glass.">
+  <meta name="robots" content="index,follow">
+  <meta name="theme-color" content="#134955">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700;900&display=swap">
+  <link rel="stylesheet" href="phademy.css?v=foundation1">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="phademy-icon-192.png?v=2">
+  <link rel="apple-touch-icon" href="phademy-icon-192.png?v=2">
+  <link rel="canonical" href="https://www.phademy.com/refraction-calculator.html">
+  <meta property="og:site_name" content="Phademy">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Refraction Calculator: Snell&#x27;s Law, Critical Angle, Depth">
+  <meta property="og:description" content="Use Snell&#x27;s law to find angles or refractive index, check total internal reflection, find the critical angle, apparent depth and the shift of light through glass.">
+  <meta property="og:url" content="https://www.phademy.com/refraction-calculator.html">
+  <meta property="og:image" content="https://www.phademy.com/phademy-og.png?v=2">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json" data-gen>{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Phademy", "item": "https://www.phademy.com/"}, {"@type": "ListItem", "position": 2, "name": "Physics", "item": "https://www.phademy.com/physics.html"}, {"@type": "ListItem", "position": 3, "name": "Refraction Calculator (Snell's Law)", "item": "https://www.phademy.com/refraction-calculator.html"}]}</script>
+</head>
+<body data-slug="refraction-calculator">
+<header class="site-header">
+  <div class="container nav">
+    <a class="brand" href="index.html"><img class="logo" src="phademy-logo.png?v=2" alt="" width="32" height="32"><span class="wordmark">phademy</span></a>
+    <nav class="nav-links">
+      <a href="index.html">Home</a><a href="learn.html">Learn</a><a href="practise.html">Practise</a><a href="library.html">Library</a><a href="calculators.html">Calculators</a><a href="about.html">About</a><a href="contact.html">Contact</a>
+    </nav>
+    <div class="hctl">
+      <select id="cur" aria-label="Currency"></select><a class="acct" href="account.html" aria-label="Account" title="Account"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg></a><button id="theme" aria-label="Toggle dark mode" title="Switch to dark mode"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button><button class="mobile-menu" id="menubtn">☰ Tools</button>
+    </div>
+  </div>
+</header>
+<main>
+  <section class="tool-hero">
+    <div class="container">
+      <div class="crumb"><a href="index.html">Phademy</a> / <a href="physics.html">Physics</a></div>
+      <h1 id="tool-title">Refraction Calculator (Snell&#x27;s Law)</h1>
+      <p id="tool-desc">Find refraction angles and refractive indices with a ray diagram and every step.</p>
+    </div>
+  </section>
+  <section class="container tool-layout">
+    <div class="panel">
+      <h2>Calculate</h2>
+      <form id="tool-form" class="fields"></form>
+    </div>
+    <aside class="panel side">
+      <h3>Quick guide</h3>
+      <ul>
+        <li>Choose what you want to find.</li>
+        <li>Pick the two materials or type a refractive index.</li>
+        <li>Enter the angle or distance and read the ray diagram.</li>
+      </ul>
+    </aside>
+  </section>
+  <div class="ad-slot" data-slot="below-tool"></div>
+  <section class="container content-section" aria-labelledby="refraction-calculator-guide">
+    <h2 id="refraction-calculator-guide">Why light bends</h2>
+    <p>Light travels at different speeds in different materials. When a ray crosses the boundary between two of them at an angle, one side of the wavefront slows down (or speeds up) before the other, and the ray changes direction. This is refraction. It is why a straw looks bent in a glass of water, why a swimming pool looks shallower than it is, and how lenses, prisms and optical fibres work. This calculator solves the standard refraction problems and draws the ray diagram for each one.</p>
+    <h2>Snell's law</h2>
+    <p class="formula">n₁ × sin θ₁ = n₂ × sin θ₂</p>
+    <p>Here n₁ and n₂ are the refractive indices of the two materials, θ₁ is the angle of incidence and θ₂ the angle of refraction. Both angles are measured from the <strong>normal</strong>, the imaginary line at right angles to the surface. The refractive index of a material is n = c ÷ v, the speed of light in a vacuum divided by its speed in the material, so a higher index means slower light. When light enters a material with a higher index it bends toward the normal; when it enters one with a lower index it bends away.</p>
+    <div class="example">
+      <p>Light in air (n = 1.0003) meets crown glass (n = 1.52) at 40° to the normal. Then sin θ₂ = 1.0003 × sin 40° ÷ 1.52 = 0.4230, so θ₂ = 25.03°. The ray bends toward the normal.</p>
+    </div>
+    <h2>What you can find</h2>
+    <ul>
+      <li><strong>Snell's law:</strong> the refracted angle, the incident angle, or the refractive index of either material, using a built-in list of common materials (air, water, ice, glass, diamond and more) or your own index.</li>
+      <li><strong>Critical angle:</strong> the angle beyond which light cannot leave a denser material.</li>
+      <li><strong>Speed and wavelength:</strong> the speed of light in a material and the shortened wavelength inside it.</li>
+      <li><strong>Apparent depth:</strong> how deep an object under water appears to be.</li>
+      <li><strong>Slab shift:</strong> how far a ray is displaced sideways when it passes through a parallel-sided block of glass.</li>
+    </ul>
+    <h2>Total internal reflection and the critical angle</h2>
+    <p class="formula">sin θc = n₂ ÷ n₁ (n₁ > n₂)</p>
+    <p>When light tries to leave a denser material for a less dense one, the refracted ray bends away from the normal. At the critical angle it runs along the surface. Beyond it, no light escapes at all and the surface acts as a perfect mirror. This is total internal reflection. It needs two things: light starting in the denser material, and an angle larger than the critical angle.</p>
+    <div class="example">
+      <p>For crown glass to air the critical angle is sin⁻¹(1.0003 ÷ 1.52) = 41.1°. For water to air it is 48.6°, and for diamond to air only 24.4°, which is why diamonds sparkle: light is trapped and bounced around inside until it leaves through the top. Optical fibres use the same effect to carry light along a bent glass strand with almost no loss.</p>
+    </div>
+    <h2>Speed and wavelength in a material</h2>
+    <p class="formula">v = c ÷ n λ = λ₀ ÷ n</p>
+    <p>Light in crown glass travels at 299,792,458 ÷ 1.52 = 1.97 × 10⁸ m/s. The frequency of the light does not change when it crosses a boundary, so its wavelength shrinks in proportion: yellow sodium light of 589 nm in a vacuum has a wavelength of 387.5 nm inside the glass.</p>
+    <h2>Apparent depth</h2>
+    <p class="formula">apparent depth = real depth × n₂ ÷ n₁</p>
+    <p>Looking straight down into water (n₁ = 1.333) from the air (n₂ = 1.0003), a 2 m deep pool appears to be 2 × 1.0003 ÷ 1.333 = 1.50 m deep. The formula is accurate when you look almost vertically; at a slant the effect is stronger.</p>
+    <h2>A ray through a glass slab</h2>
+    <p>A ray entering a parallel-sided slab bends toward the normal, then bends back by the same amount on leaving. It emerges parallel to its original direction but shifted sideways by d = t × sin(θ₁ − θ₂) ÷ cos θ₂. For a 5 cm slab of crown glass at 45° incidence the shift is 1.68 cm.</p>
+    <h2>Where refraction is used</h2>
+    <p>Eyeglasses, cameras, microscopes and telescopes all rely on refraction to focus light. Optical fibres carry internet traffic as light pulses trapped by total internal reflection. Opticians choose lens materials by refractive index: a higher index lets a lens be thinner for the same strength. Gemologists identify stones by measuring their index, and mirages and the shimmer over a hot road come from light bending through air layers of different temperatures. Even the way the Sun still appears for a few minutes after it has dipped below the horizon is refraction in the atmosphere.</p>
+    <h2>Reading the diagram</h2>
+    <p>The shaded regions show the two materials, with a deeper tint for a higher index. The orange ray is the incident ray and the teal ray is the refracted ray. If the teal ray is closer to the dashed normal than the orange one, light has entered a denser material. When total internal reflection happens, the teal ray disappears and the reflected ray becomes solid.</p>
+    <h2>How to use the calculator</h2>
+    <p>Choose the type of problem, pick the two materials from the lists (or choose "another material" and type an index), then enter the angle or distance. The diagram shows the incident ray, the refracted ray, the normal and the angles. A faint dashed line shows the partial reflection that always accompanies refraction.</p>
+    <h2>Common mistakes</h2>
+    <ul>
+      <li><strong>Measuring angles from the surface.</strong> Snell's law uses the angle from the normal.</li>
+      <li><strong>Swapping n₁ and n₂.</strong> n₁ belongs to the material the light is coming from.</li>
+      <li><strong>Expecting a refracted ray beyond the critical angle.</strong> There is none; the sine would be more than 1.</li>
+      <li><strong>Using degrees in a radian-mode calculator.</strong> This tool works in degrees throughout.</li>
+    </ul>
+    <h2>Practice questions</h2>
+    <ul>
+      <li>Light passes from water (1.333) into air at 40°. What is the angle in air? <em>Answer: 58.9°.</em></li>
+      <li>What is the critical angle for diamond (2.417) in air? <em>Answer: 24.4°.</em></li>
+      <li>How fast does light travel in water? <em>Answer: 2.25 × 10⁸ m/s.</em></li>
+    </ul>
+    <h2>Frequently asked questions</h2>
+    <h3>Why is the refractive index of air not exactly 1?</h3>
+    <p>Air slows light very slightly: n = 1.0003. Many textbooks use 1.00, which gives almost identical answers. This calculator offers both vacuum (1) and air (1.0003).</p>
+    <h3>Can the refractive index be less than 1?</h3>
+    <p>For ordinary materials and visible light, no. A value below 1 would mean light travelling faster than it does in a vacuum, so the calculator rejects it.</p>
+    <h3>Does colour matter?</h3>
+    <p>Yes. The index depends slightly on wavelength, so blue light bends more than red. That is how a prism spreads white light into a spectrum. The values here are typical figures for yellow light.</p>
+    <div class="ad-slot" data-slot="content"></div>
+    <!--ph-platform-->
+    <h2 style="margin-top:42px">Keep learning on Phademy</h2>
+    <div class="related"><a class="card" href="learn.html">
+  <div class="icon">§</div>
+  <h3>Lessons on Phademy</h3>
+  <p>Read Chemistry, English Language and Biology lessons for SS1 to SS3.</p>
+  <span class="arrow">Open →</span>
+</a><a class="card" href="practise.html">
+  <div class="icon">✓</div>
+  <h3>Practise with CBT</h3>
+  <p>Timed practice with marking, results and step-by-step solutions.</p>
+  <span class="arrow">Open →</span>
+</a><a class="card" href="library.html">
+  <div class="icon">▤</div>
+  <h3>Academic Library</h3>
+  <p>Read textbooks online, organised by class and subject.</p>
+  <span class="arrow">Open →</span>
+</a></div>
+    <!--/ph-platform-->
+    <h2 style="margin-top:42px">Related tools</h2>
+    <div class="related"><a class="card" href="lens-mirror-calculator.html">
+  <div class="icon">◐</div>
+  <h3>Lens and Mirror Calculator</h3>
+  <p>Find focal length, image distance and magnification.</p>
+  <span class="arrow">Open tool →</span>
+</a><a class="card" href="wave-calculator.html">
+  <div class="icon">∿</div>
+  <h3>Wave Speed Calculator</h3>
+  <p>Find wave speed, frequency or wavelength using v = fλ.</p>
+  <span class="arrow">Open tool →</span>
+</a><a class="card" href="trigonometry-calculator.html">
+  <div class="icon">sin</div>
+  <h3>Trigonometry Calculator</h3>
+  <p>Solve right-angled and general triangles, find sin, cos and tan, and use inverse trig.</p>
+  <span class="arrow">Open tool →</span>
+</a></div>
+    <p class="note">Last updated November 2026. Results depend on the values and assumptions entered. Calculations run in your browser; your entries are not sent automatically to Phademy.</p>
+  </section>
+</main>
+<footer class="footer">
+  <div class="container footer-inner">
+    <div>
+      © 2026 Phademy. Learn. Practise. Prepare. Progress.
+    </div>
+    <div class="footer-links">
+      <a href="learn.html">Learn</a><a href="practise.html">Practise</a><a href="library.html">Library</a><a href="planner.html">Planner</a><a href="calculators.html">All calculators</a><a href="mathematics.html">Mathematics</a><a href="physics.html">Physics</a><a href="chemistry.html">Chemistry</a><a href="about.html">About</a><a href="contact.html">Contact</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a>
+    </div>
+  </div>
+  <!--ph-disc-->
+  <div class="container">
+    <p class="disc">
+      Disclaimer: Phademy is an independent educational platform. We are not affiliated with, endorsed, or sponsored by JAMB, WAEC, NECO, or any official examination body. All practice materials are provided strictly for study and revision purposes.
+    </p>
+  </div>
+  <!--/ph-disc-->
+</footer>
+<script src="phademy.js?v=a8f42e08" defer></script>
+</body>
+</html>

@@ -198,3 +198,9 @@ body[data-page=chapter] article.card{max-width:600px;margin-left:auto;margin-rig
 body[data-page=home] .hero{padding-bottom:22px}body[data-page=home] .pull{margin-top:0}
 
 .disc{margin:8px 0 0;color:var(--muted);font-size:10.5px;line-height:1.45}.disc.top{margin:0 0 10px;padding:8px 10px;border-left:3px solid var(--teal);background:var(--t-ink);border-radius:8px;font-size:11px}
+
+/* Foundation fix: slim hero subtitle was clipped by the overlapping card.
+   .pull overlaps the hero by 22px, but .hero.slim only reserved 16px below
+   the subtitle, so the first card covered its bottom edge. Reserve enough
+   room for the overlap plus breathing space. */
+.hero.slim{padding-bottom:38px}

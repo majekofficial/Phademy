@@ -1,0 +1,142 @@
+<!--phademy
+{
+ "output": "electric-circuits-calculator.html",
+ "scripts": [
+  "phademy.js?v=a8f42e08"
+ ],
+ "title": "Electric Circuits Calculator: Series, Parallel, Dividers",
+ "description": "Analyse series, parallel and mixed resistor circuits, voltage and current dividers, battery internal resistance and wire resistance, with a circuit diagram.",
+ "canonical": "https://www.phademy.com/electric-circuits-calculator.html",
+ "robots": "index,follow"
+}
+-->
+<!--extra-head-->
+<script type="application/ld+json" data-gen>{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Phademy", "item": "https://www.phademy.com/"}, {"@type": "ListItem", "position": 2, "name": "Physics", "item": "https://www.phademy.com/physics.html"}, {"@type": "ListItem", "position": 3, "name": "Electric Circuits Calculator", "item": "https://www.phademy.com/electric-circuits-calculator.html"}]}</script>
+<!--/extra-head-->
+{{> calc-head}}
+<body data-slug="electric-circuits-calculator">
+{{> calc-header}}
+<main>
+  <section class="tool-hero">
+    <div class="container">
+      <div class="crumb"><a href="index.html">Phademy</a> / <a href="physics.html">Physics</a></div>
+      <h1 id="tool-title">Electric Circuits Calculator</h1>
+      <p id="tool-desc">Find total resistance, currents and voltages in resistor circuits, with a circuit diagram.</p>
+    </div>
+  </section>
+  <section class="container tool-layout">
+    <div class="panel">
+      <h2>Calculate</h2>
+      <form id="tool-form" class="fields"></form>
+    </div>
+    <aside class="panel side">
+      <h3>Quick guide</h3>
+      <ul>
+        <li>Choose the circuit type.</li>
+        <li>Enter resistor values (separate several with commas).</li>
+        <li>Add a supply voltage to see every current and voltage.</li>
+      </ul>
+    </aside>
+  </section>
+  <div class="ad-slot" data-slot="below-tool"></div>
+  <section class="container content-section" aria-labelledby="electric-circuits-calculator-guide">
+    <h2 id="electric-circuits-calculator-guide">Analyse a circuit from the resistors up</h2>
+    <p>Real circuits rarely contain a single resistor. This calculator handles resistors in series and in parallel (as many as 20), mixed networks, voltage and current dividers, batteries with internal resistance, and the resistance of a wire from its material and size. If you also enter a supply voltage, you get the current, voltage and power in every resistor, shown on a circuit diagram. For a single resistor and the basic V = IR relationship, use the Ohm's Law calculator.</p>
+    <h2>Series circuits</h2>
+    <p class="formula">R_total = R₁ + R₂ + R₃ + …</p>
+    <p>In a series circuit there is only one path, so the same current flows through every resistor, and the supply voltage is shared between them in proportion to their resistances. The total is always larger than the biggest resistor.</p>
+    <div class="example">
+      <p>Resistors of 10 Ω, 20 Ω and 30 Ω in series total 60 Ω. On a 12 V supply the current is 12 ÷ 60 = 0.2 A, and the voltage drops are 2 V, 4 V and 6 V, which add up to 12 V.</p>
+    </div>
+    <h2>Parallel circuits</h2>
+    <p class="formula">1 ÷ R_total = 1 ÷ R₁ + 1 ÷ R₂ + 1 ÷ R₃ + …</p>
+    <p>In a parallel circuit each resistor connects directly across the supply, so every branch has the same voltage and the currents add. The total is always smaller than the smallest resistor, because every extra branch gives the current another route.</p>
+    <div class="example">
+      <p>The same three resistors in parallel give 1 ÷ (1/10 + 1/20 + 1/30) = 5.4545 Ω. On 12 V the branch currents are 1.2 A, 0.6 A and 0.4 A, a total of 2.2 A.</p>
+    </div>
+    <h2>Mixed networks</h2>
+    <p>Work from the inside out: replace each parallel group by its single equivalent, then add the series parts. The calculator offers four common layouts and shows each combining step. For R₁ = 10 Ω in series with R₂ = 20 Ω and R₃ = 30 Ω in parallel, the parallel pair is 12 Ω and the total is 22 Ω.</p>
+    <h2>Voltage and current dividers</h2>
+    <p class="formula">Vout = Vin × R₂ ÷ (R₁ + R₂)</p>
+    <p class="formula">I₁ = I × R₂ ÷ (R₁ + R₂)</p>
+    <p>A voltage divider uses two resistors to produce a smaller voltage, as in sensor circuits. You can find the output voltage, or the resistor needed for a target output. Adding a load across R₂ lowers the output: with 12 V, R₁ = 10 kΩ and R₂ = 5 kΩ the unloaded output is 4 V, but a 20 kΩ load across R₂ reduces it to 3.43 V. A current divider splits a current between parallel branches, with the smaller resistor carrying the larger share. A 3 A current through 10 Ω and 20 Ω branches divides into 2 A and 1 A.</p>
+    <h2>Batteries and internal resistance</h2>
+    <p class="formula">I = E ÷ (R + r) V = E − I × r</p>
+    <p>A real battery has an internal resistance r. The voltage you can use at the terminals is the EMF E minus the lost volts Ir inside the battery. The calculator gives the current, terminal voltage, power delivered, power wasted and efficiency, and it can also work out r from a measured terminal voltage. It plots the power delivered against the load: the most power reaches the load when R equals r.</p>
+    <div class="example">
+      <p>A 12 V battery with r = 0.5 Ω feeding a 5.5 Ω load carries 2 A. The terminal voltage is 11 V, the load receives 22 W, and 2 W is wasted inside the battery, an efficiency of 91.7%.</p>
+    </div>
+    <h2>Resistance of a wire</h2>
+    <p class="formula">R = ρ × L ÷ A</p>
+    <p>Resistance grows with length and falls with cross-sectional area. Choose a material (copper, aluminium, silver, nichrome and more) or type its resistivity, enter a diameter or area, and find the resistance or the length needed for a target value. A 100 m length of 0.5 mm diameter copper wire has a resistance of 8.56 Ω.</p>
+    <h2>How to use the calculator</h2>
+    <p>Pick the circuit type, then fill in the boxes that appear. For series and parallel circuits, type the resistances separated by commas, for example 10, 20, 30. For a mixed network, choose one of the four layouts and enter R₁ to R₃ or R₄. Adding a supply voltage is optional, but it unlocks the currents, voltages and powers and labels them on the diagram. Resistances must be positive numbers in ohms; for kilohms, type 4700 rather than 4.7k.</p>
+    <h2>Where these calculations are used</h2>
+    <p>Electronics designers choose resistor values to set voltages for sensors and microcontrollers. Electricians check that a long cable will not drop too much voltage, which depends on its resistance. Engineers who design battery packs include internal resistance, because it decides how much power reaches the load and how much turns into heat. Students meet the same ideas in every school physics course, usually first with a lamp and a battery.</p>
+    <h2>Power and heat</h2>
+    <p class="formula">P = V × I = I² × R = V² ÷ R</p>
+    <p>Every resistor turns electrical energy into heat at a rate given by its power. In a series circuit the biggest resistor gets the biggest share of the power, because the current is the same. In a parallel circuit the smallest resistor gets the biggest share, because the voltage is the same. When a supply voltage is entered, the calculator lists the power in each resistor, so you can check that none of them exceeds its rating.</p>
+    <h2>Common mistakes</h2>
+    <ul>
+      <li><strong>Adding parallel resistors directly.</strong> Add the reciprocals instead.</li>
+      <li><strong>Forgetting the internal resistance</strong> and expecting the terminal voltage to equal the EMF.</li>
+      <li><strong>Mixing units.</strong> Convert kilohms to ohms and millimetres to metres, or let the calculator do it.</li>
+      <li><strong>Using the diameter as the area.</strong> The area of a round wire is π × (d ÷ 2)².</li>
+    </ul>
+    <h2>Practice questions</h2>
+    <ul>
+      <li>What is the total resistance of 10 Ω, 20 Ω and 30 Ω in parallel? <em>Answer: 5.4545 Ω.</em></li>
+      <li>A 12 V supply drives a divider of 10 kΩ and 5 kΩ. What is the output across the 5 kΩ resistor? <em>Answer: 4 V.</em></li>
+      <li>How long a piece of 1 mm² copper wire has a resistance of 10 Ω? <em>Answer: about 595 m.</em></li>
+    </ul>
+    <h2>Frequently asked questions</h2>
+    <h3>Why is parallel resistance smaller than any single resistor?</h3>
+    <p>Each extra branch gives the current another path, so the combined opposition to current falls.</p>
+    <h3>Do I need to enter a supply voltage?</h3>
+    <p>No. Without it you get the total resistance. With it you also get every current, voltage and power.</p>
+    <h3>What does the diagram show?</h3>
+    <p>Each resistor with its value, and, when a supply is entered, the current and voltage across it.</p>
+    <div class="ad-slot" data-slot="content"></div>
+    <!--ph-platform-->
+    <h2 style="margin-top:42px">Keep learning on Phademy</h2>
+    <div class="related"><a class="card" href="learn.html">
+  <div class="icon">§</div>
+  <h3>Lessons on Phademy</h3>
+  <p>Read Chemistry, English Language and Biology lessons for SS1 to SS3.</p>
+  <span class="arrow">Open →</span>
+</a><a class="card" href="practise.html">
+  <div class="icon">✓</div>
+  <h3>Practise with CBT</h3>
+  <p>Timed practice with marking, results and step-by-step solutions.</p>
+  <span class="arrow">Open →</span>
+</a><a class="card" href="library.html">
+  <div class="icon">▤</div>
+  <h3>Academic Library</h3>
+  <p>Read textbooks online, organised by class and subject.</p>
+  <span class="arrow">Open →</span>
+</a></div>
+    <!--/ph-platform-->
+    <h2 style="margin-top:42px">Related tools</h2>
+    <div class="related"><a class="card" href="ohms-law-calculator.html">
+  <div class="icon">Ω</div>
+  <h3>Ohm's Law and Resistor Calculator</h3>
+  <p>Calculate voltage, current, resistance and electrical power.</p>
+  <span class="arrow">Open tool →</span>
+</a><a class="card" href="work-energy-power-calculator.html">
+  <div class="icon">J</div>
+  <h3>Work, Energy and Power Calculator</h3>
+  <p>Calculate work, power, kinetic energy and potential energy.</p>
+  <span class="arrow">Open tool →</span>
+</a><a class="card" href="wave-calculator.html">
+  <div class="icon">∿</div>
+  <h3>Wave Speed Calculator</h3>
+  <p>Find wave speed, frequency or wavelength using v = fλ.</p>
+  <span class="arrow">Open tool →</span>
+</a></div>
+    <p class="note">Last updated November 2026. Results depend on the values and assumptions entered. Calculations run in your browser; your entries are not sent automatically to Phademy.</p>
+  </section>
+</main>
+{{> calc-footer}}
+{{scripts}}
+</body>
+</html>
