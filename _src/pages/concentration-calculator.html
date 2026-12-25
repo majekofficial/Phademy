@@ -1,0 +1,160 @@
+<!--phademy
+{
+ "output": "concentration-calculator.html",
+ "scripts": [
+  "phademy.js?v=a8f42e08"
+ ],
+ "title": "Concentration Calculator: g/L, mol/L, Percent, ppm, Molality",
+ "description": "Convert between g/L, mol/L, percent by mass, percent by volume and ppm, or find molality, mole fraction and percentage concentration of a solution.",
+ "canonical": "https://www.phademy.com/concentration-calculator.html",
+ "robots": "index,follow"
+}
+-->
+<!--extra-head-->
+<script type="application/ld+json" data-gen>{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Phademy", "item": "https://www.phademy.com/"}, {"@type": "ListItem", "position": 2, "name": "Chemistry", "item": "https://www.phademy.com/chemistry.html"}, {"@type": "ListItem", "position": 3, "name": "Concentration Calculator", "item": "https://www.phademy.com/concentration-calculator.html"}]}</script>
+<!--/extra-head-->
+{{> calc-head}}
+<body data-slug="concentration-calculator">
+{{> calc-header}}
+<main>
+  <section class="tool-hero">
+    <div class="container">
+      <div class="crumb"><a href="index.html">Phademy</a> / <a href="chemistry.html">Chemistry</a></div>
+      <h1 id="tool-title">Concentration Calculator</h1>
+      <p id="tool-desc">Convert between concentration units and find percent, molality and mole fraction.</p>
+    </div>
+  </section>
+  <section class="container tool-layout">
+    <div class="panel">
+      <h2>Calculate</h2>
+      <form id="tool-form" class="fields"></form>
+    </div>
+    <aside class="panel side">
+      <h3>Quick guide</h3>
+      <ul>
+        <li>Choose the type of problem.</li>
+        <li>Enter the formula, masses or volumes you know.</li>
+        <li>Read every concentration unit at once.</li>
+      </ul>
+    </aside>
+  </section>
+  <div class="ad-slot" data-slot="below-tool"></div>
+  <section class="container content-section" aria-labelledby="concentration-calculator-guide">
+    <h2 id="concentration-calculator-guide">One concentration, many ways to write it</h2>
+    <p>The same solution can be described as 5.8 g per litre, 0.1 mol per litre, 0.58 percent, or 5,800 parts per million. Which one is used depends on the field: chemists prefer moles per litre, pharmacists and food labels use percentages, and water-quality reports use parts per million. This calculator converts between them, works out percentage concentration from the amounts you measured, and finds molality and mole fraction. For molarity-only problems (moles, mass or volume needed), see the Molarity Calculator.</p>
+    <h2>The units</h2>
+    <ul>
+      <li><strong>Mass concentration (g/L):</strong> grams of solute per litre of solution.</li>
+      <li><strong>Molarity (mol/L):</strong> moles of solute per litre of solution. Equals g/L divided by the molar mass.</li>
+      <li><strong>Percent weight per volume (% w/v):</strong> grams of solute per 100 mL of solution. It is g/L divided by 10.</li>
+      <li><strong>Percent by mass (% w/w):</strong> grams of solute per 100 g of solution. Converting to or from g/L needs the density of the solution.</li>
+      <li><strong>Percent by volume (% v/v):</strong> millilitres of solute per 100 mL of solution, used for liquids such as alcohol.</li>
+      <li><strong>Parts per million (ppm):</strong> for dilute aqueous solutions, 1 ppm is 1 mg per litre.</li>
+      <li><strong>Molality (mol/kg):</strong> moles of solute per kilogram of solvent.</li>
+      <li><strong>Mole fraction:</strong> moles of one component divided by the total moles.</li>
+    </ul>
+    <h2>Convert between units</h2>
+    <p>Choose the unit you know, enter the value, and optionally the molar mass or formula and the solution density. The calculator shows every unit it can work out and tells you which extra value an unavailable unit needs.</p>
+    <div class="example">
+      <p>A 0.1 mol/L solution of sodium chloride (58.44 g/mol) is 5.844 g/L, which is 0.5844% w/v, or 5,844 ppm.</p>
+    </div>
+    <div class="example">
+      <p>Concentrated hydrochloric acid is 37% by mass with a density of 1.18 g/mL. Its mass concentration is 0.37 × 1.18 × 1000 = 436.6 g/L. Divided by 36.46 g/mol, that is 11.97 mol/L, about 12 M.</p>
+    </div>
+    <h2>Percentage from amounts</h2>
+    <p class="formula">% w/w = mass of solute ÷ mass of solution × 100</p>
+    <p class="formula">% w/v = mass of solute ÷ volume of solution (mL) × 100</p>
+    <p class="formula">% v/v = volume of solute ÷ volume of solution × 100</p>
+    <div class="example">
+      <p>20 g of sugar in 120 g of solution is 16.67% w/w. 20 g in 250 mL of solution is 8% w/v, or 80 g/L. 40 mL of ethanol made up to 200 mL is 20% v/v.</p>
+    </div>
+    <p>Always divide by the amount of the <strong>whole solution</strong>, not by the solvent alone. A solution with 20 g of sugar dissolved in 100 g of water has a mass of 120 g, giving 16.7%, not 20%.</p>
+    <h2>Molality and mole fraction</h2>
+    <p class="formula">molality = moles of solute ÷ kilograms of solvent</p>
+    <p class="formula">mole fraction x₁ = n₁ ÷ (n₁ + n₂)</p>
+    <p>Because they use masses and mole counts rather than volume, molality and mole fraction do not change when the temperature changes, which makes them the preferred measures for colligative properties such as boiling point elevation and freezing point depression. Enter the solute and the solvent (water is the default), plus their masses.</p>
+    <div class="example">
+      <p>10 g of sodium chloride in 100 g of water: the moles are 10 ÷ 58.44 = 0.1711 mol of NaCl and 100 ÷ 18.015 = 5.551 mol of water. Molality = 0.1711 ÷ 0.100 = 1.711 mol/kg. The mole fraction of NaCl is 0.1711 ÷ 5.722 = 0.0299.</p>
+    </div>
+    <h2>Which unit should I use?</h2>
+    <ul>
+      <li>Reacting amounts and titrations: mol/L.</li>
+      <li>Medicines and consumer products: % w/v, % w/w or % v/v, as printed on the label.</li>
+      <li>Pollutants and trace substances: ppm or ppb.</li>
+      <li>Freezing and boiling points: molality.</li>
+      <li>Gas mixtures and vapour pressures: mole fraction.</li>
+    </ul>
+    <h2>How to convert, step by step</h2>
+    <ol>
+      <li>Pick the unit you know and enter the value.</li>
+      <li>If you want mol/L, add the formula or molar mass. If you want % w/w, add the density.</li>
+      <li>The calculator first converts your value to grams per litre, which acts as a common base, then converts that figure into every other unit.</li>
+    </ol>
+    <h2>Typical concentrations</h2>
+    <p>Physiological saline is 0.9% w/v sodium chloride, which is 9 g/L or about 0.154 mol/L. Household vinegar is about 5% acetic acid. Drinking-water limits for many pollutants are a few milligrams per litre or less, so ppm and ppb (parts per billion) are the natural units. Seawater has about 35 g of dissolved salts per kilogram, which is 3.5% by mass.</p>
+    <h2>Where it is used</h2>
+    <p>Pharmacists prepare solutions to a stated percentage, food chemists check labels, water engineers report pollutant levels in ppm, and students use molality in freezing-point and boiling-point problems. Converting fluently between units is also essential when reading safety data sheets, which list concentrations in several different ways.</p>
+    <h2>Common mistakes</h2>
+    <ul>
+      <li><strong>Mixing up w/w and w/v.</strong> They are equal only when the solution density is 1 g/mL.</li>
+      <li><strong>Dividing by the solvent mass</strong> instead of the solution mass when finding a percentage.</li>
+      <li><strong>Treating ppm as a mass ratio for everything.</strong> For water solutions, 1 ppm ≈ 1 mg/L, but for solids or gases it is per mass or per volume of that mixture.</li>
+      <li><strong>Using the volume of solvent</strong> in molarity. It must be the volume of the finished solution.</li>
+    </ul>
+    <h2>Practice questions</h2>
+    <ul>
+      <li>Convert 500 ppm to g/L. <em>Answer: 0.5 g/L.</em></li>
+      <li>What is the percentage by mass of 20 g of salt in 120 g of solution? <em>Answer: 16.67%.</em></li>
+      <li>What is the molality of 10 g of NaCl in 100 g of water? <em>Answer: 1.71 mol/kg.</em></li>
+    </ul>
+    <h2>Frequently asked questions</h2>
+    <h3>Is ppm the same as mg/L?</h3>
+    <p>For dilute water solutions, yes, because 1 L of water weighs about 1 kg. For other situations use the strict definition of one part in a million parts.</p>
+    <h3>Why does % w/w need the density?</h3>
+    <p>Because a litre of solution has a mass different from 1 kg when the density is not 1.000 g/mL, so the mass of solute per mass of solution differs from the mass per volume.</p>
+    <h3>What is the difference between molarity and molality?</h3>
+    <p>Molarity is per litre of solution and changes with temperature. Molality is per kilogram of solvent and does not.</p>
+    <div class="ad-slot" data-slot="content"></div>
+    <!--ph-platform-->
+    <h2 style="margin-top:42px">Keep learning on Phademy</h2>
+    <div class="related"><a class="card" href="learn/chemistry/chapter-10-solutions-solubility-and-colloids.html">
+  <div class="icon">§</div>
+  <h3>Lesson: Solutions, Solubility and Colloids</h3>
+  <p>Chemistry · SS1. Read the full chapter with worked examples.</p>
+  <span class="arrow">Open →</span>
+</a><a class="card" href="practise.html">
+  <div class="icon">✓</div>
+  <h3>Practise with CBT</h3>
+  <p>Timed practice with marking, results and step-by-step solutions.</p>
+  <span class="arrow">Open →</span>
+</a><a class="card" href="library.html">
+  <div class="icon">▤</div>
+  <h3>Academic Library</h3>
+  <p>Read textbooks online, organised by class and subject.</p>
+  <span class="arrow">Open →</span>
+</a></div>
+    <!--/ph-platform-->
+    <h2 style="margin-top:42px">Related tools</h2>
+    <div class="related"><a class="card" href="molarity-calculator.html">
+  <div class="icon">M</div>
+  <h3>Molarity Calculator</h3>
+  <p>Find molarity, the mass to weigh out, or the volume needed, from a formula or molar mass.</p>
+  <span class="arrow">Open tool →</span>
+</a><a class="card" href="percentage-calculator.html">
+  <div class="icon">∑</div>
+  <h3>Percentage Calculator</h3>
+  <p>Find a percentage of a number with clear results and worked examples.</p>
+  <span class="arrow">Open tool →</span>
+</a><a class="card" href="mole-calculator.html">
+  <div class="icon">mol</div>
+  <h3>Mole Calculator</h3>
+  <p>Convert between moles, mass, number of particles and gas volume for any formula.</p>
+  <span class="arrow">Open tool →</span>
+</a></div>
+    <p class="note">Last updated November 2026. Results depend on the values and assumptions entered. Calculations run in your browser; your entries are not sent automatically to Phademy.</p>
+  </section>
+</main>
+{{> calc-footer}}
+{{scripts}}
+</body>
+</html>
