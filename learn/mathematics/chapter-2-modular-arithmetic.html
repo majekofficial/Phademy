@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en" data-root="../../">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <script>try{var t=localStorage.getItem("theme")||(matchMedia("(prefers-color-scheme:dark)").matches?"dark":"light");document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
+  <title>Modular Arithmetic: Mathematics SS1 Notes | Phademy</title>
+  <meta name="description" content="Clock arithmetic and remainders: congruence notation, adding, subtracting and multiplying modulo n, solving simple modular equations, and real uses.">
+  <meta name="robots" content="index,follow">
+  <meta name="theme-color" content="#0A4A50">
+  <link rel="canonical" href="https://www.phademy.com/learn/mathematics/chapter-2-modular-arithmetic.html">
+  <link rel="icon" href="../../phademy-icon-192.png?v=2">
+  <link rel="apple-touch-icon" href="../../phademy-icon-192.png?v=2">
+  <link rel="manifest" href="../../manifest.webmanifest">
+  <meta property="og:site_name" content="Phademy (Progress Hub Academy)">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Modular Arithmetic: Mathematics SS1 Notes | Phademy">
+  <meta property="og:description" content="Clock arithmetic and remainders: congruence notation, adding, subtracting and multiplying modulo n, solving simple modular equations, and real uses.">
+  <meta property="og:url" content="https://www.phademy.com/learn/mathematics/chapter-2-modular-arithmetic.html">
+  <meta property="og:image" content="https://www.phademy.com/phademy-og.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../platform.css?v=b9">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "LearningResource", "name": "Modular Arithmetic", "description": "Clock arithmetic and remainders: congruence notation, adding, subtracting and multiplying modulo n, solving simple modular equations, and real uses.", "url": "https://www.phademy.com/learn/mathematics/chapter-2-modular-arithmetic.html", "inLanguage": "en", "educationalLevel": "Senior Secondary School SS1", "about": "Mathematics", "isPartOf": {"@type": "Course", "name": "Mathematics for SS1 to SS3", "url": "https://www.phademy.com/learn/mathematics/", "provider": {"@type": "Organization", "name": "Progress Hub Academy (Phademy)", "url": "https://www.phademy.com/"}}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.phademy.com/"}, {"@type": "ListItem", "position": 2, "name": "Learn", "item": "https://www.phademy.com/learn.html"}, {"@type": "ListItem", "position": 3, "name": "Mathematics", "item": "https://www.phademy.com/learn/mathematics/"}, {"@type": "ListItem", "position": 4, "name": "Modular Arithmetic", "item": "https://www.phademy.com/learn/mathematics/chapter-2-modular-arithmetic.html"}]}]}</script>
+</head>
+<body data-page="chapter" data-u="learn/mathematics/chapter-2-modular-arithmetic.html" data-t="Modular Arithmetic" data-s="Mathematics" data-c="SS1">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+  <symbol id="home" viewBox="0 0 24 24"><path d="M3 11l9-8 9 8v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></symbol>
+  <symbol id="learn" viewBox="0 0 24 24"><path d="M4 5a2 2 0 0 1 2-2h13v15H6a2 2 0 0 0-2 2z"/><path d="M4 20a2 2 0 0 0 2 1h13v-3"/><path d="M9 8h6"/></symbol>
+  <symbol id="target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></symbol>
+  <symbol id="lib" viewBox="0 0 24 24"><path d="M5 4h3v16H5zM10 4h3v16h-3z"/><path d="M15.5 5.5l3-.8 3.2 15-3 .8z"/></symbol>
+  <symbol id="calc" viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="2.5"/><path d="M8 7h8M8.5 12h.01M12 12h.01M15.5 12h.01M8.5 16h.01M12 16h.01M15.5 16h.01"/></symbol>
+  <symbol id="cal" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/></symbol>
+  <symbol id="search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></symbol>
+  <symbol id="menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+  <symbol id="x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+  <symbol id="spark" viewBox="0 0 24 24"><path d="M12 3l2 6 6 2-6 2-2 6-2-6-6-2 6-2z"/></symbol>
+  <symbol id="chev" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></symbol>
+  <symbol id="moon" viewBox="0 0 24 24"><path d="M20 14a8 8 0 1 1-10-10 7 7 0 0 0 10 10z"/></symbol>
+  <symbol id="info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></symbol>
+  <symbol id="mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M3 8l9 6 9-6"/></symbol>
+  <symbol id="doc" viewBox="0 0 24 24"><path d="M6 3h9l4 4v14H6z"/><path d="M14 3v5h5M9 13h7M9 17h7"/></symbol>
+  <symbol id="lock" viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="10" rx="2.5"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></symbol>
+  <symbol id="ok" viewBox="0 0 24 24"><path d="M5 12l5 5 9-10"/></symbol>
+  <symbol id="sigma" viewBox="0 0 24 24"><path d="M18 5H6l6 7-6 7h12"/></symbol>
+  <symbol id="flask" viewBox="0 0 24 24"><path d="M9 3h6M10 3v6l-5 9a2 2 0 0 0 2 3h10a2 2 0 0 0 2-3l-5-9V3M8 14h8"/></symbol>
+  <symbol id="pen" viewBox="0 0 24 24"><path d="M4 20l4-1 11-11-3-3L5 16z"/><path d="M14 6l3 3"/></symbol>
+  <symbol id="leaf" viewBox="0 0 24 24"><path d="M5 19C5 10 10 5 20 5c0 10-5 15-14 15M5 19l8-8"/></symbol>
+  <symbol id="zap" viewBox="0 0 24 24"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></symbol>
+  <symbol id="user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></symbol>
+  <symbol id="users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0M16 4.5a3.5 3.5 0 0 1 0 7M18 14a6 6 0 0 1 3.5 6"/></symbol>
+</defs></svg>
+<a class="skip" href="#main">Skip to content</a><div id="rp"></div>
+<header class="hero slim">
+  <div class="wrap">
+    <div class="topbar">
+      <button class="iconbtn menubtn" id="openMenu" aria-label="Open menu" aria-expanded="false"><svg class="i" aria-hidden="true"><use href="#menu"/></svg></button>
+<a class="logo" href="../../index.html" aria-label="Phademy home"><b>P</b>Phademy</a>
+      <nav class="dnav" aria-label="Main">
+        <a href="../../index.html">Home</a><a href="../../learn.html" aria-current="page">Learn</a><a href="../../practise.html">Practise</a><a href="../../library.html">Library</a><a href="../../calculators.html">Calculators</a>
+      </nav>
+      <span class="sp"></span>
+<a class="iconbtn" href="../../search.html" aria-label="Search"><svg class="i" aria-hidden="true"><use href="#search"/></svg></a><a class="iconbtn" href="../../account.html" aria-label="Account"><svg class="i" aria-hidden="true"><use href="#user"/></svg></a><button class="iconbtn" data-theme-toggle aria-label="Switch light or dark mode"><svg class="i" aria-hidden="true"><use href="#moon"/></svg></button>
+    </div>
+    <div class="ph">
+      <div class="crumbs">
+        <a href="../../index.html">Home</a> / <a href="../../learn.html">Learn</a> / <a href="index.html">Mathematics</a> / Number and Algebra
+      </div>
+      <h1>
+        Modular Arithmetic
+      </h1>
+      <p>
+        Mathematics · Number and Algebra · SS1 tag · 9 min read
+      </p>
+    </div>
+  </div>
+</header>
+<div class="ov">
+</div>
+<aside class="drawer" aria-label="Menu">
+  <div class="head">
+    <span class="logo"><b>P</b>Phademy</span><button id="closeMenu" aria-label="Close menu"><svg class="i" aria-hidden="true"><use href="#x"/></svg></button>
+  </div>
+  <a class="dl" href="../../index.html"><span class="ic"><svg class="i" aria-hidden="true"><use href="#home"/></svg></span>Home<svg class="i chev" aria-hidden="true"><use href="#chev"/></svg></a><a class="dl" href="../../learn.html"><span class="ic"><svg class="i" aria-hidden="true"><use href="#learn"/></svg></span>Learn<svg class="i chev" aria-hidden="true"><use href="#chev"/></svg></a><a class="dl" href="../../practise.html"><span class="ic"><svg class="i" aria-hidden="true"><use href="#target"/></svg></span>Practise<svg class="i chev" aria-hidden="true"><use href="#chev"/></svg></a><a class="dl" href="../../library.html"><span class="ic"><svg class="i" aria-hidden="true"><use href="#lib"/></svg></span>Library<svg class="i chev" aria-hidden="true"><use href="#chev"/></svg></a><a class="dl" href="../../calculators.html"><span class="ic"><svg class="i" aria-hidden="true"><use href="#calc"/></svg></span>Calculators<svg class="i chev" aria-hidden="true"><use href="#chev"/></svg></a><a class="dl" href="../../planner.html"><span class="ic"><svg class="i" aria-hidden="true"><use href="#cal"/></svg></span>Study Planner<svg class="i chev" aria-hidden="true"><use href="#chev"/></svg></a><a class="dl" href="../../account.html"><span class="ic"><svg class="i" aria-hidden="true"><use href="#user"/></svg></span>Account<svg class="i chev" aria-hidden="true"><use href="#chev"/></svg></a><a class="dl" href="../../about.html"><span class="ic"><svg class="i" aria-hidden="true"><use href="#info"/></svg></span>About<svg class="i chev" aria-hidden="true"><use href="#chev"/></svg></a><a class="dl" href="../../contact.html"><span class="ic"><svg class="i" aria-hidden="true"><use href="#mail"/></svg></span>Contact<svg class="i chev" aria-hidden="true"><use href="#chev"/></svg></a><a class="dl" href="../../privacy.html"><span class="ic"><svg class="i" aria-hidden="true"><use href="#lock"/></svg></span>Privacy<svg class="i chev" aria-hidden="true"><use href="#chev"/></svg></a><a class="dl" href="../../terms.html"><span class="ic"><svg class="i" aria-hidden="true"><use href="#doc"/></svg></span>Terms<svg class="i chev" aria-hidden="true"><use href="#chev"/></svg></a>
+</aside>
+<main id="main">
+  <div class="wrap stack pull">
+    <article class="card" style="padding:18px 16px">
+      <div class="tools">
+        <button class="btn out" id="fdn" aria-label="Smaller text">A−</button><button class="btn out" id="fup" aria-label="Larger text">A+</button><button class="btn tl" id="markdone" aria-pressed="false">Mark as completed</button>
+      </div>
+      <details class="toc">
+        <summary>On this page (12 sections)</summary>
+        <ol>
+          <li><a href="#introduction">2.1 Introduction</a></li>
+          <li><a href="#learning-objectives">2.2 Learning Objectives</a></li>
+          <li><a href="#clock-arithmetic-and-remainders">2.3 Clock Arithmetic and Remainders</a></li>
+          <li><a href="#congruence-notation">2.4 Congruence Notation</a></li>
+          <li><a href="#arithmetic-modulo-n">2.5 Arithmetic Modulo n</a></li>
+          <li><a href="#solving-simple-modular-equations">2.6 Solving Simple Modular Equations</a></li>
+          <li><a href="#applications-of-modular-arithmetic">2.7 Applications of Modular Arithmetic</a></li>
+          <li><a href="#worked-examples">2.8 Worked Examples</a></li>
+          <li><a href="#common-mistakes-and-examination-notes">2.9 Common Mistakes and Examination Notes</a></li>
+          <li><a href="#chapter-summary">2.10 Chapter Summary</a></li>
+          <li><a href="#review-questions">2.11 Review Questions</a></li>
+          <li><a href="#answers">2.12 Answers</a></li>
+        </ol>
+      </details>
+      <div class="reader">
+        <details class="fold" id="introduction">
+          <summary><span class="fold-t">2.1 Introduction</span><span class="fold-hint">Tap to read the introduction</span><span class="fold-chev" aria-hidden="true">▾</span></summary>
+          <div class="fold-body">
+          <p>If it is 10 o'clock now, what time will it be in 5 hours? Not 15 o'clock — the clock wraps round and shows 3. You have just done modular arithmetic. The same wrapping happens with days of the week, months of the year and angles turning full circles. In each case we care only about the <strong>remainder</strong> after dividing by a fixed number: 12 for the clock face, 7 for the week, 360 for degrees.</p>
+          <p>It appears in WAEC and NECO remainder questions, and behind check digits and computer security.</p>
+          </div>
+        </details>
+
+        <h2 id="learning-objectives">2.2 Learning Objectives</h2>
+        <p>By the end of this chapter you should be able to:</p>
+        <ol type="1">
+          <li><p>Find the remainder of a number on division by <em>n</em>, including for negative numbers.</p></li>
+          <li><p>Use congruence notation correctly.</p></li>
+          <li><p>Add, subtract, multiply and raise to powers modulo <em>n</em>.</p></li>
+          <li><p>Solve simple modular equations and state all solutions in range.</p></li>
+          <li><p>Apply modular arithmetic to days of the week and check digits.</p></li>
+        </ol>
+
+        <h2 id="clock-arithmetic-and-remainders">2.3 Clock Arithmetic and Remainders</h2>
+        <blockquote>
+          <p><strong>Modulo <em>n</em>:</strong> working with remainders on division by <em>n</em>. The possible remainders, called <strong>residues</strong>, are 0, 1, 2, …, <em>n</em> − 1.</p>
+        </blockquote>
+        <p>On a 12-hour clock the residues are the hours. Adding 5 hours to 10 gives 15, and 15 leaves remainder 3 on division by 12, so the clock shows 3. We write 15 mod 12 = 3, read “15 modulo 12”. In general, <em>a</em> mod <em>n</em> is the remainder when <em>a</em> is divided by <em>n</em>. For example, 17 mod 5 = 2 because 17 = 3 × 5 + 2, and 38 mod 7 = 3 because 38 = 5 × 7 + 3.</p>
+        <p>Negative numbers need care: a remainder is never negative. To find −3 mod 7, add 7 until the result lies between 0 and 6: −3 + 7 = 4, so −3 mod 7 = <strong>4</strong>. Adding or subtracting whole multiples of <em>n</em> never changes the remainder.</p>
+
+        <h2 id="congruence-notation">2.4 Congruence Notation</h2>
+        <blockquote>
+          <p><strong>Congruent:</strong> <em>a</em> ≡ <em>b</em> (mod <em>n</em>) means <em>a</em> and <em>b</em> leave the same remainder on division by <em>n</em> — equivalently, <em>n</em> divides <em>a</em> − <em>b</em> exactly.</p>
+        </blockquote>
+        <p>The symbol ≡ is read “is congruent to”. For example, 23 ≡ 3 (mod 10) because both leave remainder 3, and 23 − 3 = 20 is divisible by 10. Likewise 38 ≡ 3 (mod 7), and −3 ≡ 4 (mod 7). Notice that congruence is weaker than equality: 23 and 3 are not equal, but modulo 10 they behave identically.</p>
+
+        <h2 id="arithmetic-modulo-n">2.5 Arithmetic Modulo n</h2>
+        <p>The great convenience of congruences is that you may reduce at any stage: replace numbers by their residues before, during or after adding, subtracting and multiplying, and the final remainder is unchanged.</p>
+        <ul>
+          <li><p><strong>Addition:</strong> (8 + 9) mod 7 = 17 mod 7 = <strong>3</strong>. Reducing first, 8 ≡ 1 and 9 ≡ 2, and 1 + 2 = 3. ✓</p></li>
+          <li><p><strong>Subtraction:</strong> (3 − 10) mod 7: 3 − 10 = −7, and −7 mod 7 = <strong>0</strong>.</p></li>
+          <li><p><strong>Multiplication:</strong> (6 × 7) mod 5 = 42 mod 5 = <strong>2</strong>. Reducing first, 6 ≡ 1 and 7 ≡ 2, and 1 × 2 = 2. ✓</p></li>
+          <li><p><strong>Powers:</strong> 2<sup>5</sup> mod 3 = 32 mod 3 = <strong>2</strong>. For big powers, reduce the base first and look for a pattern: modulo 3, 2 ≡ −1, so 2<sup>5</sup> ≡ (−1)<sup>5</sup> = −1 ≡ 2. ✓</p></li>
+        </ul>
+        <p>Division is the exception: you cannot simply cancel modulo <em>n</em>. From 6 ≡ 12 (mod 6) you may not “divide by 6” to get 1 ≡ 2 (mod 6), which is false. Treat division through equations, as in the next section.</p>
+
+        <h2 id="solving-simple-modular-equations">2.6 Solving Simple Modular Equations</h2>
+        <p>A modular equation asks which residues make a congruence true. Only 0 to <em>n</em> − 1 need testing, and a complete answer lists every one that works.</p>
+        <details class="fold">
+          <summary><span class="fold-t">Example 2.1</span><span class="fold-hint">Solve x + 4 ≡ 9 (mod 12). Subtract 4 from both sides: x ≡ 5 (mod 12). Adding and subtracting…</span><span class="fold-chev" aria-hidden="true">▾</span></summary>
+          <div class="fold-body">
+          <p><strong>Example 2.1:</strong> Solve <em>x</em> + 4 ≡ 9 (mod 12).</p>
+<div class="working">
+<span class="step">Subtract 4 from both sides: <em>x</em></span>
+<span class="step cont ans">≡ <strong>5</strong> (mod 12)</span>
+<span class="note">Adding and subtracting work exactly as in ordinary algebra.</span>
+</div>
+          </div>
+        </details>
+        <details class="fold">
+          <summary><span class="fold-t">Example 2.2</span><span class="fold-hint">Solve 2x ≡ 7 (mod 9). Testing residues, or noticing that 2 × 8 = 16 ≡ 7 (mod 9), gives x ≡ 8…</span><span class="fold-chev" aria-hidden="true">▾</span></summary>
+          <div class="fold-body">
+          <p><strong>Example 2.2:</strong> Solve 2<em>x</em> ≡ 7 (mod 9).</p>
+<div class="working">
+<span class="step ans">Testing residues, or noticing that 2 × 8 = 16 ≡ 7 (mod 9), gives <em>x</em> ≡ <strong>8</strong> (mod 9), the only solution in 0 to 8.</span>
+</div>
+          </div>
+        </details>
+        <details class="fold">
+          <summary><span class="fold-t">Example 2.3</span><span class="fold-hint">Solve 3x ≡ 6 (mod 9). Here x = 2 works, but so do x = 5 (3 × 5 = 15 ≡ 6) and x = 8 (3 × 8 = 24…</span><span class="fold-chev" aria-hidden="true">▾</span></summary>
+          <div class="fold-body">
+          <p><strong>Example 2.3:</strong> Solve 3<em>x</em> ≡ 6 (mod 9).</p>
+<div class="working">
+<span class="step">Here <em>x</em></span>
+<span class="step cont">= 2 works, but so do <em>x</em></span>
+<span class="step cont">= 5 (3 × 5</span>
+<span class="step cont">= 15</span>
+<span class="step cont">≡ 6) and <em>x</em></span>
+<span class="step cont">= 8 (3 × 8</span>
+<span class="step cont">= 24</span>
+<span class="step cont ans">≡ 6)</span>
+<span class="step">The solutions are <em>x</em></span>
+<span class="step cont ans">≡ <strong>2, 5 or 8</strong> (mod 9)</span>
+<span class="step">Unlike ordinary equations, a modular equation can have several solutions — or none at all: 2<em>x</em></span>
+<span class="step cont ans">≡ 3 (mod 6) has no solution, because 2<em>x</em> is always even while numbers congruent to 3 modulo 6 are odd</span>
+<span class="note">Always test all residues before declaring your answer complete.</span>
+</div>
+          </div>
+        </details>
+
+        <h2 id="applications-of-modular-arithmetic">2.7 Applications of Modular Arithmetic</h2>
+        <p><strong>Days of the week.</strong> Weeks repeat every 7 days, so work modulo 7. If today is Friday, what day is it in 100 days? 100 mod 7 = 2, since 98 is a whole number of weeks, so move two days forward from Friday: <strong>Sunday</strong>.</p>
+        <p><strong>Check digits.</strong> Account numbers, barcodes and examination numbers often end with a check digit computed from the others, so a typing error can be detected. In a simple scheme, the check digit is the sum of the other digits modulo 10. For the number 4729, the digits sum to 4 + 7 + 2 + 9 = 22, and 22 mod 10 = 2, so the full code is written 47292. If someone mistypes a digit, the sum changes and the check fails.</p>
+        
+
+        <h2 id="worked-examples">2.8 Worked Examples</h2>
+        <details class="fold">
+          <summary><span class="fold-t">Example 2.4</span><span class="fold-hint">Find 73 mod 5. Reduce the base: 7 ≡ 2 (mod 5), so 73 ≡ 23 = 8 ≡ 3 (mod 5).</span><span class="fold-chev" aria-hidden="true">▾</span></summary>
+          <div class="fold-body">
+          <p><strong>Example 2.4:</strong> Find 7<sup>3</sup> mod 5.</p>
+<div class="working">
+<span class="step">Reduce the base: 7</span>
+<span class="step cont">≡ 2 (mod 5)</span>
+<span class="step">so 7<sup>3</sup></span>
+<span class="step cont">≡ 2<sup>3</sup></span>
+<span class="step cont">= 8</span>
+<span class="step cont ans">≡ <strong>3</strong> (mod 5)</span>
+</div>
+          </div>
+        </details>
+        <details class="fold">
+          <summary><span class="fold-t">Example 2.5</span><span class="fold-hint">Today is Wednesday. What day will it be in 50 days? 50 mod 7 = 1, so one day forward: Thursday.</span><span class="fold-chev" aria-hidden="true">▾</span></summary>
+          <div class="fold-body">
+          <p><strong>Example 2.5:</strong> Today is Wednesday.</p>
+<div class="working">
+<span class="step">What day will it be in 50 days? 50 mod 7</span>
+<span class="step cont ans">= 1</span>
+<span class="step">so one day forward: <strong>Thursday</strong></span>
+</div>
+          </div>
+        </details>
+        <details class="fold">
+          <summary><span class="fold-t">Example 2.6</span><span class="fold-hint">Solve 4x ≡ 6 (mod 10). Testing residues 0 to 9, x = 4 gives 16 ≡ 6 and x = 9 gives 36 ≡ 6.…</span><span class="fold-chev" aria-hidden="true">▾</span></summary>
+          <div class="fold-body">
+          <p><strong>Example 2.6:</strong> Solve 4<em>x</em> ≡ 6 (mod 10).</p>
+<div class="working">
+<span class="step">Testing residues 0 to 9, <em>x</em></span>
+<span class="step cont">= 4 gives 16</span>
+<span class="step cont">≡ 6 and <em>x</em></span>
+<span class="step cont">= 9 gives 36</span>
+<span class="step cont ans">≡ 6</span>
+<span class="step">Solutions: <em>x</em></span>
+<span class="step cont ans">≡ <strong>4 or 9</strong> (mod 10)</span>
+</div>
+          </div>
+        </details>
+        <details class="fold">
+          <summary><span class="fold-t">Example 2.7</span><span class="fold-hint">Find the remainder when 5 × 13 + 4 is divided by 6. Reduce first: 5 ≡ −1 and 13 ≡ 1 (mod 6),…</span><span class="fold-chev" aria-hidden="true">▾</span></summary>
+          <div class="fold-body">
+          <p><strong>Example 2.7:</strong> Find the remainder when 5 × 13 + 4 is divided by 6.</p>
+<div class="working">
+<span class="step">Reduce first: 5</span>
+<span class="step cont">≡ −1 and 13</span>
+<span class="step cont">≡ 1 (mod 6)</span>
+<span class="step">so the expression</span>
+<span class="step cont">≡ (−1 × 1) + 4</span>
+<span class="step cont ans">= <strong>3</strong> (mod 6)</span>
+</div>
+          </div>
+        </details>
+
+        <h2 id="common-mistakes-and-examination-notes">2.9 Common Mistakes and Examination Notes</h2>
+        <ul>
+          <li><p>Giving a negative remainder. Add the modulus until the answer lies between 0 and <em>n</em> − 1.</p></li>
+          <li><p>Writing ≡ where = belongs, or forgetting “(mod <em>n</em>)”. A congruence without its modulus means nothing.</p></li>
+          <li><p>Cancelling a common factor modulo <em>n</em> as if it were ordinary division.</p></li>
+          <li><p>Stopping at the first solution of a modular equation. Test every residue.</p></li>
+          <li><p>Counting the starting day twice in day-of-week questions. “In 7 days” is the same day, not the next one.</p></li>
+        </ul>
+
+        <h2 id="chapter-summary">2.10 Chapter Summary</h2>
+        <ul>
+          <li><p><em>a</em> mod <em>n</em> is the remainder on division by <em>n</em>, always in 0 to <em>n</em> − 1.</p></li>
+          <li><p><em>a</em> ≡ <em>b</em> (mod <em>n</em>) means <em>n</em> divides <em>a</em> − <em>b</em>.</p></li>
+          <li><p>Reduce numbers to their residues at any stage of +, −, × and powers; never cancel by division.</p></li>
+          <li><p>Modular equations may have several solutions, or none; test all residues.</p></li>
+          <li><p>Days of the week are modulo 7; check digits use a digit sum modulo 10.</p></li>
+        </ul>
+
+        <h2 id="review-questions">2.11 Review Questions</h2>
+        <p><strong>A. Multiple choice</strong></p>
+        <ol type="1">
+          <li><p>29 mod 6 equals (a) 4 (b) 5 (c) 3 (d) 6</p></li>
+          <li><p>−1 mod 8 equals (a) −1 (b) 1 (c) 7 (d) 8</p></li>
+          <li><p>Which number is congruent to 14 (mod 5)? (a) 20 (b) 24 (c) 25 (d) 19</p></li>
+          <li><p>(9 × 8) mod 7 equals (a) 2 (b) 3 (c) 1 (d) 5</p></li>
+          <li><p>If <em>x</em> − 3 ≡ 4 (mod 11), then <em>x</em> ≡ (a) 1 (b) 7 (c) 8 (d) 4</p></li>
+          <li><p>It is 10 o'clock. In 5 hours the clock shows (a) 15 (b) 5 (c) 3 (d) 2</p></li>
+        </ol>
+        <p><strong>B. Short answer</strong></p>
+        <ol start="7" type="1">
+          <li><p>Define what <em>a</em> ≡ <em>b</em> (mod <em>n</em>) means.</p></li>
+          <li><p>List all the residues modulo 4.</p></li>
+          <li><p>State 45 mod 7.</p></li>
+        </ol>
+        <p><strong>C. Theory</strong></p>
+        <ol start="10" type="1">
+          <li><p>Explain, using a clock, why remainders modulo <em>n</em> are always taken between 0 and <em>n</em> − 1, even for negative numbers.</p></li>
+          <li><p>Explain why a modular equation such as 3<em>x</em> ≡ 6 (mod 9) can have more than one solution, while 3<em>x</em> = 6 has only one.</p></li>
+        </ol>
+        <p><strong>D. Calculation</strong></p>
+        <ol start="12" type="1">
+          <li><p>Find 3<sup>6</sup> mod 7.</p></li>
+          <li><p>Solve 5<em>x</em> ≡ 3 (mod 8), giving all solutions from 0 to 7.</p></li>
+          <li><p>Today is Monday. What day of the week will it be in 45 days?</p></li>
+        </ol>
+
+        <h2 id="answers">2.12 Answers</h2>
+        <details class="answers">
+          <summary>Show answers and explanations</summary>
+          <p><strong>A.</strong> 1 (b): 29 = 4 × 6 + 5. 2 (c): −1 + 8 = 7. 3 (b): 24 − 14 = 10, divisible by 5. 4 (a): 72 = 10 × 7 + 2. 5 (b): add 3 to both sides. 6 (c): 15 mod 12 = 3.</p>
+          <p><strong>B.</strong> 7: <em>a</em> and <em>b</em> leave the same remainder on division by <em>n</em>, so <em>n</em> divides <em>a</em> − <em>b</em>. 8: 0, 1, 2, 3. 9: 45 = 6 × 7 + 3, so <strong>3</strong>.</p>
+          <p><strong>C.</strong> 10: clock positions repeat every <em>n</em> steps, so every number lands on one of the <em>n</em> positions 0 to <em>n</em> − 1; going backwards past 0 wraps to the top of the dial, which is adding <em>n</em>. 11: modulo 9, <em>x</em> = 2, 5 and 8 differ by multiples of 3, and multiplying by 3 turns those differences into multiples of 9, which vanish modulo 9; over ordinary numbers no such wrapping occurs.</p>
+          <p><strong>D.</strong> 12: 3<sup>6</sup> = 729 = 104 × 7 + 1, so the remainder is <strong>1</strong>. 13: testing residues, 5 × 7 = 35 ≡ 3 (mod 8), and no other residue works, so <em>x</em> ≡ <strong>7</strong> (mod 8). 14: 45 mod 7 = 3, so three days after Monday is <strong>Thursday</strong>.</p>
+        </details>
+      </div>
+      <section class="side">
+        <div class="card" style="background:var(--t-yellow);box-shadow:none">
+          <div class="sec-h">
+            <h2>Practise this topic</h2>
+            <span class="tag soon">Coming soon</span>
+          </div>
+          <p style="margin:0">Topic quizzes with full solutions are being built. For now, work through the review questions above, then open the answers.</p>
+        </div>
+      </section>
+      <section class="card side">
+        <div class="sec-h">
+          <h2>Related calculators</h2>
+        </div>
+        <div class="ct">
+          <a class="pop" href="../../scientific-calculator.html" data-name="scientific calculator"><span class="ic"><svg class="i" aria-hidden="true"><use href="#sigma"/></svg></span><strong>Scientific Calculator</strong><small>Work with powers, roots, logarithms and trigonometry, and review your calculation history.</small></a><a class="pop" href="../../percentage-calculator.html" data-name="percentage calculator"><span class="ic"><svg class="i" aria-hidden="true"><use href="#sigma"/></svg></span><strong>Percentage Calculator</strong><small>Find a percentage of a number with clear results and worked examples.</small></a>
+        </div>
+      </section>
+      <div class="pager">
+        <a href="chapter-1-number-bases.html"><small>← Previous</small><strong>Number Bases</strong></a><a class="nx" href="chapter-3-indices-and-standard-form.html"><small>Next →</small><strong>Indices and Standard Form</strong></a>
+      </div>
+    </article>
+  </div>
+  <div class="foot wrap">
+    <div>
+      <a href="../../learn.html">Learn</a><a href="../../library.html">Library</a><a href="../../calculators.html">Calculators</a><a href="../../mathematics.html">Mathematics tools</a><a href="../../physics.html">Physics tools</a><a href="../../chemistry.html">Chemistry tools</a>
+    </div>
+    <div>
+      <a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy.html">Privacy</a><a href="../../terms.html">Terms</a>
+    </div>
+    <p>
+      © 2026 Phademy, Progress Hub Academy. Learn. Practise. Prepare. Progress.
+    </p>
+    <p class="disc">
+      Disclaimer: Phademy is an independent educational platform. We are not affiliated with, endorsed, or sponsored by JAMB, WAEC, NECO, or any official examination body. All practice materials are provided strictly for study and revision purposes.
+    </p>
+  </div>
+</main>
+<nav class="bnav" aria-label="Primary">
+  <a href="../../index.html"><svg class="i" aria-hidden="true"><use href="#home"/></svg><span>Home</span></a><a href="../../learn.html" aria-current="page"><svg class="i" aria-hidden="true"><use href="#learn"/></svg><span>Learn</span></a><a href="../../practise.html" class="mid"><span class="fab"><svg class="i" aria-hidden="true"><use href="#target"/></svg></span><span>Practise</span></a><a href="../../library.html"><svg class="i" aria-hidden="true"><use href="#lib"/></svg><span>Library</span></a><a href="../../calculators.html"><svg class="i" aria-hidden="true"><use href="#calc"/></svg><span>Calculators</span></a>
+</nav>
+<script src="../../consent.js?v=b6" defer></script>
+<script src="../../platform.js?v=b6" defer></script>
+</body>
+</html>

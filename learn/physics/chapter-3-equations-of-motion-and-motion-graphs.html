@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en" data-root="../../">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <script>try{var t=localStorage.getItem("theme")||(matchMedia("(prefers-color-scheme:dark)").matches?"dark":"light");document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
+  <title>Equations of Motion and Motion Graphs: Physics SS1 Notes | Phademy</title>
+  <meta name="description" content="Derive and use the SUVAT equations of motion, solve free-fall problems with g = 10 m/s², and read gradient and area from distance-time and velocity-time graphs.">
+  <meta name="robots" content="index,follow">
+  <meta name="theme-color" content="#0A4A50">
+  <link rel="canonical" href="https://www.phademy.com/learn/physics/chapter-3-equations-of-motion-and-motion-graphs.html">
+  <link rel="icon" href="../../phademy-icon-192.png?v=2">
+  <link rel="apple-touch-icon" href="../../phademy-icon-192.png?v=2">
+  <link rel="manifest" href="../../manifest.webmanifest">
+  <meta property="og:site_name" content="Phademy (Progress Hub Academy)">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Equations of Motion and Motion Graphs: Physics SS1 Notes | Phademy">
+  <meta property="og:description" content="Derive and use the SUVAT equations of motion, solve free-fall problems with g = 10 m/s², and read gradient and area from distance-time and velocity-time graphs.">
+  <meta property="og:url" content="https://www.phademy.com/learn/physics/chapter-3-equations-of-motion-and-motion-graphs.html">
+  <meta property="og:image" content="https://www.phademy.com/phademy-og.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../platform.css?v=b9">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "LearningResource", "name": "Equations of Motion and Motion Graphs", "description": "Derive and use the SUVAT equations of motion, solve free-fall problems with g = 10 m/s², and read gradient and area from distance-time and velocity-time graphs.", "url": "https://www.phademy.com/learn/physics/chapter-3-equations-of-motion-and-motion-graphs.html", "inLanguage": "en", "educationalLevel": "Senior Secondary School SS1", "about": "Physics", "isPartOf": {"@type": "Course", "name": "Physics for SS1 to SS3", "url": "https://www.phademy.com/learn/physics/", "provider": {"@type": "Organization", "name": "Progress Hub Academy (Phademy)", "url": "https://www.phademy.com/"}}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.phademy.com/"}, {"@type": "ListItem", "position": 2, "name": "Learn", "item": "https://www.phademy.com/learn.html"}, {"@type": "ListItem", "position": 3, "name": "Physics", "item": "https://www.phademy.com/learn/physics/"}, {"@type": "ListItem", "position": 4, "name": "Equations of Motion and Motion Graphs", "item": "https://www.phademy.com/learn/physics/chapter-3-equations-of-motion-and-motion-graphs.html"}]}]}</script>
+</head>
+<body data-page="chapter" data-u="learn/physics/chapter-3-equations-of-motion-and-motion-graphs.html" data-t="Equations of Motion and Motion Graphs" data-s="Physics" data-c="SS1">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+  <symbol id="home" viewBox="0 0 24 24"><path d="M3 11l9-8 9 8v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></symbol>
+  <symbol id="learn" viewBox="0 0 24 24"><path d="M4 5a2 2 0 0 1 2-2h13v15H6a2 2 0 0 0-2 2z"/><path d="M4 20a2 2 0 0 0 2 1h13v-3"/><path d="M9 8h6"/></symbol>
+  <symbol id="target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></symbol>
+  <symbol id="lib" viewBox="0 0 24 24"><path d="M5 4h3v16H5zM10 4h3v16h-3z"/><path d="M15.5 5.5l3-.8 3.2 15-3 .8z"/></symbol>
+  <symbol id="calc" viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="2.5"/><path d="M8 7h8M8.5 12h.01M12 12h.01M15.5 12h.01M8.5 16h.01M12 16h.01M15.5 16h.01"/></symbol>
+  <symbol id="cal" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/></symbol>
+  <symbol id="search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></symbol>
+  <symbol id="menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+  <symbol id="x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+  <symbol id="spark" viewBox="0 0 24 24"><path d="M12 3l2 6 6 2-6 2-2 6-2-6-6-2 6-2z"/></symbol>
+  <symbol id="chev" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></symbol>
+  <symbol id="moon" viewBox="0 0 24 24"><path d="M20 14a8 8 0 1 1-10-10 7 7 0 0 0 10 10z"/></symbol>
+  <symbol id="info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></symbol>
+  <symbol id="mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M3 8l9 6 9-6"/></symbol>
+  <symbol id="doc" viewBox="0 0 24 24"><path d="M6 3h9l4 4v14H6z"/><path d="M14 3v5h5M9 13h7M9 17h7"/></symbol>
+  <symbol id="lock" viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="10" rx="2.5"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></symbol>
+  <symbol id="ok" viewBox="0 0 24 24"><path d="M5 12l5 5 9-10"/></symbol>
+  <symbol id="sigma" viewBox="0 0 24 24"><path d="M18 5H6l6 7-6 7h12"/></symbol>
+  <symbol id="flask" viewBox="0 0 24 24"><path d="M9 3h6M10 3v6l-5 9a2 2 0 0 0 2 3h10a2 2 0 0 0 2-3l-5-9V3M8 14h8"/></symbol>
+  <symbol id="pen" viewBox="0 0 24 24"><path d="M4 20l4-1 11-11-3-3L5 16z"/><path d="M14 6l3 3"/></symbol>
+  <symbol id="leaf" viewBox="0 0 24 24"><path d="M5 19C5 10 10 5 20 5c0 10-5 15-14 15M5 19l8-8"/></symbol>
+  <symbol id="zap" viewBox="0 0 24 24"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></symbol>
+  <symbol id="user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></symbol>
+  <symbol id="users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0M16 4.5a3.5 3.5 0 0 1 0 7M18 14a6 6 0 0 1 3.5 6"/></symbol>
+</defs></svg>
+<a class="skip" href="#main">Skip to content</a><div id="rp"></div>
+<header class="hero slim">
+  <div class="wrap">
+    <div class="topbar">
+      <button class="iconbtn menubtn" id="openMenu" aria-label="Open menu" aria-expanded="false"><svg class="i" aria-hidden="true"><use href="#menu"/></svg></button>
+<a class="logo" href="../../index.html" aria-label="Phademy home"><b>P</b>Phademy</a>
+      <nav class="dnav" aria-label="Main">
+        <a href="../../index.html">Home</a><a href="../../learn.html" aria-current="page">Learn</a><a href="../../practise.html">Practise</a><a href="../../library.html">Library</a><a href="../../calculators.html">Calculators</a>
+      </nav>
+      <span class="sp"></span>
+<a class="iconbtn" href="../../search.html" aria-label="Search"><svg class="i" aria-hidden="true"><use href="#search"/></svg></a><a class="iconbtn" href="../../account.html" aria-label="Account"><svg class="i" aria-hidden="true"><use href="#user"/></svg></a><button class="iconbtn" data-theme-toggle aria-label="Switch light or dark mode"><svg class="i" aria-hidden="true"><use href="#moon"/></svg></button>
+    </div>
+    <div class="ph">
+      <div class="crumbs">
+        <a href="../../index.html">Home</a> / <a href="../../learn.html">Learn</a> / <a href="index.html">Physics</a> / Measurement and Motion
+      </div>
+      <h1>
+        Equations of Motion and Motion Graphs
+      </h1>
+      <p>
+        Physics · Measurement and Motion · SS1 tag · 9 min read
+      </p>
+    </div>
+  </div>
+</header>
+<div class="ov">
+</div>
+<aside class="drawer" aria-label="Menu">
+  <div class="head">
+    <span class="logo"><b>P</b>Phademy</span><button id="closeMenu" aria-label="Close menu"><svg class="i" aria-hidden="true"><use href="#x"/></svg></button>
+  </div>
+  <a class="dl" href="../../index.html"><span class="ic"><svg class="i" aria-hidden="true"><use href="#home"/></svg></span>Home<svg class="i chev" aria-hidden="true"><use href="#chev"/></svg></a><a class="dl" href="../../learn.html"><span class="ic"><svg class="i" aria-hidden="true"><use href="#learn"/></svg></span>Learn<svg class="i chev" aria-hidden="true"><use href="#chev"/></svg></a><a class="dl" href="../../practise.html"><span class="ic"><svg class="i" aria-hidden="true"><use href="#target"/></svg></span>Practise<svg class="i chev" aria-hidden="true"><use href="#chev"/></svg></a><a class="dl" href="../../library.html"><span class="ic"><svg class="i" aria-hidden="true"><use href="#lib"/></svg></span>Library<svg class="i chev" aria-hidden="true"><use href="#chev"/></svg></a><a class="dl" href="../../calculators.html"><span class="ic"><svg class="i" aria-hidden="true"><use href="#calc"/></svg></span>Calculators<svg class="i chev" aria-hidden="true"><use href="#chev"/></svg></a><a class="dl" href="../../planner.html"><span class="ic"><svg class="i" aria-hidden="true"><use href="#cal"/></svg></span>Study Planner<svg class="i chev" aria-hidden="true"><use href="#chev"/></svg></a><a class="dl" href="../../account.html"><span class="ic"><svg class="i" aria-hidden="true"><use href="#user"/></svg></span>Account<svg class="i chev" aria-hidden="true"><use href="#chev"/></svg></a><a class="dl" href="../../about.html"><span class="ic"><svg class="i" aria-hidden="true"><use href="#info"/></svg></span>About<svg class="i chev" aria-hidden="true"><use href="#chev"/></svg></a><a class="dl" href="../../contact.html"><span class="ic"><svg class="i" aria-hidden="true"><use href="#mail"/></svg></span>Contact<svg class="i chev" aria-hidden="true"><use href="#chev"/></svg></a><a class="dl" href="../../privacy.html"><span class="ic"><svg class="i" aria-hidden="true"><use href="#lock"/></svg></span>Privacy<svg class="i chev" aria-hidden="true"><use href="#chev"/></svg></a><a class="dl" href="../../terms.html"><span class="ic"><svg class="i" aria-hidden="true"><use href="#doc"/></svg></span>Terms<svg class="i chev" aria-hidden="true"><use href="#chev"/></svg></a>
+</aside>
+<main id="main">
+  <div class="wrap stack pull">
+    <article class="card" style="padding:18px 16px">
+      <div class="tools">
+        <button class="btn out" id="fdn" aria-label="Smaller text">A−</button><button class="btn out" id="fup" aria-label="Larger text">A+</button><button class="btn tl" id="markdone" aria-pressed="false">Mark as completed</button>
+      </div>
+      <details class="toc">
+        <summary>On this page (12 sections)</summary>
+        <ol>
+          <li><a href="#introduction">3.1 Introduction</a></li>
+          <li><a href="#learning-objectives">3.2 Learning Objectives</a></li>
+          <li><a href="#the-equations-of-motion">3.3 The Equations of Motion (SUVAT)</a></li>
+          <li><a href="#choosing-the-right-equation">3.4 Choosing the Right Equation</a></li>
+          <li><a href="#free-fall-and-motion-under-gravity">3.5 Free Fall and Motion Under Gravity</a></li>
+          <li><a href="#distance-time-graphs">3.6 Distance–Time Graphs</a></li>
+          <li><a href="#velocity-time-graphs">3.7 Velocity–Time Graphs</a></li>
+          <li><a href="#worked-examples">3.8 Worked Examples</a></li>
+          <li><a href="#common-mistakes-and-examination-notes">3.9 Common Mistakes and Examination Notes</a></li>
+          <li><a href="#chapter-summary">3.10 Chapter Summary</a></li>
+          <li><a href="#review-questions">3.11 Review Questions</a></li>
+          <li><a href="#answers">3.12 Answers</a></li>
+        </ol>
+      </details>
+      <div class="reader">
+        <details class="fold" id="introduction">
+          <summary><span class="fold-t">3.1 Introduction</span><span class="fold-hint">Tap to read the introduction</span><span class="fold-chev" aria-hidden="true">▾</span></summary>
+          <div class="fold-body">
+          <p>Now we connect displacement, velocity and acceleration with equations, so we can predict motion: how far a braking bus travels, how long a stone takes to fall, or how high a thrown ball rises. The <strong>equations of motion</strong> and motion graphs are among the most frequently tested topics in WAEC, NECO and UTME physics.</p>
+          <p>The equations apply when acceleration is <strong>constant</strong>, as in free fall or steady braking.</p>
+          </div>
+        </details>
+
+        <h2 id="learning-objectives">3.2 Learning Objectives</h2>
+        <p>By the end of this chapter you should be able to:</p>
+        <ol type="1">
+          <li><p>Derive the equations of motion from definitions.</p></li>
+          <li><p>Select and use the correct equation for a given problem.</p></li>
+          <li><p>Solve free-fall problems under gravity.</p></li>
+          <li><p>Find speed from a distance–time graph's gradient.</p></li>
+          <li><p>Find acceleration and displacement from a velocity–time graph.</p></li>
+        </ol>
+        <h2 id="the-equations-of-motion">3.3 The Equations of Motion (SUVAT)</h2>
+        <p>Five symbols are used: <strong>s</strong> = displacement (m), <strong>u</strong> = initial velocity (m/s), <strong>v</strong> = final velocity (m/s), <strong>a</strong> = acceleration (m/s²), <strong>t</strong> = time (s) — hence “SUVAT”. Each equation follows from definitions you know.</p>
+        <p>Since a = (v − u) ÷ t, rearranging gives:</p>
+        <blockquote><p><strong>v = u + at</strong></p></blockquote>
+        <p>With constant acceleration, average velocity is the mean of u and v, (u + v) ÷ 2, and displacement = average velocity × time:</p>
+        <blockquote><p><strong>s = ((u + v) ÷ 2) × t</strong></p></blockquote>
+        <p>Substituting v = u + at into this gives s = ((u + u + at) ÷ 2) × t, which simplifies to:</p>
+        <blockquote><p><strong>s = ut + ½at²</strong></p></blockquote>
+        <p>Working backwards from v gives <strong>s = vt − ½at²</strong>. Eliminating t gives an equation with no time in it:</p>
+        <blockquote><p><strong>v² = u² + 2as</strong></p></blockquote>
+        <p>Each equation links four quantities and leaves one out — the key to choosing between them.</p>
+        <h2 id="choosing-the-right-equation">3.4 Choosing the Right Equation</h2>
+        <p>Use a fixed routine. List knowns and the unknown as s, u, v, a, t (“from rest” means u = 0; “comes to rest” means v = 0). Pick the equation containing your knowns and unknown but not the unwanted quantity. Check signs: braking gives negative a if forward is positive. Convert to SI units before substituting, and give the answer with its unit.</p>
+        <div class="tw"><table>
+          <thead><tr class="header"><th>Equation</th><th>Quantity missing</th></tr></thead>
+          <tbody>
+            <tr class="odd"><td>v = u + at</td><td>s</td></tr>
+            <tr class="even"><td>s = ((u + v) ÷ 2) × t</td><td>a</td></tr>
+            <tr class="odd"><td>s = ut + ½at²</td><td>v</td></tr>
+            <tr class="even"><td>s = vt − ½at²</td><td>u</td></tr>
+            <tr class="odd"><td>v² = u² + 2as</td><td>t</td></tr>
+          </tbody>
+        </table></div>
+        <h2 id="free-fall-and-motion-under-gravity">3.5 Free Fall and Motion Under Gravity</h2>
+        <p>A freely falling body accelerates downwards at about 9.8 m/s²; in school examinations we take <strong>g = 10 m/s²</strong>, as throughout this chapter. The SUVAT equations apply with a = g.</p>
+        <p>For a stone dropped from rest, v = gt and s = ½gt²; its speed grows by 10 m/s each second. For a ball thrown upward (upward positive), a = −g. It slows, stops momentarily at the top (v = 0), then falls back. At the top velocity is zero but acceleration is still g downward — a favourite examination trap. Time to rise equals time to fall to the same level, and return speed equals projection speed, ignoring air resistance.</p>
+        <h2 id="distance-time-graphs">3.6 Distance–Time Graphs</h2>
+        <p>On a distance–time graph, <strong>gradient</strong> = change in distance ÷ change in time = speed. A straight sloping line means constant speed; steeper means faster. A horizontal line means rest. A curve steepening shows speeding up; flattening shows slowing down. For speed at a point on a curve, draw a tangent there and find its gradient.</p>
+        <p>If a cyclist's graph rises steadily from 0 to 100 m in 20 s, gradient = 100 ÷ 20 = 5 m/s. A horizontal stretch afterwards means she has stopped, perhaps at a junction.</p>
+        <h2 id="velocity-time-graphs">3.7 Velocity–Time Graphs</h2>
+        <p>A velocity–time graph gives two things. Its <strong>gradient</strong> is acceleration (change in velocity ÷ change in time): sloping up means accelerating, horizontal means constant velocity, sloping down means decelerating. The <strong>area under the graph</strong> is displacement, since velocity × time = displacement; split the shape into rectangles, triangles or a trapezium.</p>
+        <p>A bus accelerating from rest to 20 m/s in 10 s, then continuing at 20 m/s for 10 s, has gradient 20 ÷ 10 = 2 m/s². Area = triangle + rectangle = (½ × 10 × 20) + (10 × 20) = 100 + 200 = 300 m travelled. Examination graph questions almost always ask for gradient and area.</p>
+        <h2 id="worked-examples">3.8 Worked Examples</h2>
+        <details class="fold">
+          <summary><span class="fold-t">Example 3.1</span><span class="fold-hint">A car starts from rest and accelerates at 2 m/s² for 6 s. Find its final velocity and the…</span><span class="fold-chev" aria-hidden="true">▾</span></summary>
+          <div class="fold-body">
+          <p><strong>Example 3.1:</strong> A car starts from rest and accelerates at 2 m/s² for 6 s. Find its final velocity and the distance travelled.</p>
+          <div class="working">
+<span class="step">u = 0, a = 2 m/s², t = 6 s</span>
+<span class="step">v = u + at</span>
+<span class="step cont">= 0 + (2 × 6)</span>
+<span class="step cont ans">= <strong>12 m/s</strong></span>
+</div>
+            <div class="working">
+<span class="step">s</span>
+<span class="step cont">= ut + ½at²</span>
+<span class="step cont">= 0 + (½ × 2 × 36)</span>
+<span class="step cont ans">= <strong>36 m</strong></span>
+</div>
+          </div>
+        </details>
+        <details class="fold">
+          <summary><span class="fold-t">Example 3.2</span><span class="fold-hint">A bus travelling at 20 m/s brakes with a deceleration of 4 m/s². How far does it travel before…</span><span class="fold-chev" aria-hidden="true">▾</span></summary>
+          <div class="fold-body">
+          <p><strong>Example 3.2:</strong> A bus travelling at 20 m/s brakes with a deceleration of 4 m/s². How far does it travel before stopping, and how long does it take?</p>
+          <div class="working">
+<span class="step">u = 20 m/s, v = 0, a = −4 m/s²</span>
+<span class="step">From v²</span>
+<span class="step cont">= u² + 2as: 0</span>
+<span class="step cont">= 400 − 8s</span>
+<span class="step">so s</span>
+<span class="step cont">= 400 ÷ 8</span>
+<span class="step cont ans">= <strong>50 m</strong></span>
+</div>
+            <div class="working">
+<span class="step">From v</span>
+<span class="step cont">= u + at: 0</span>
+<span class="step cont">= 20 − 4t</span>
+<span class="step">so t</span>
+<span class="step cont ans">= <strong>5 s</strong></span>
+</div>
+          </div>
+        </details>
+        <details class="fold">
+          <summary><span class="fold-t">Example 3.3</span><span class="fold-hint">A stone is dropped from a height of 45 m. Taking g = 10 m/s², find the time to reach the…</span><span class="fold-chev" aria-hidden="true">▾</span></summary>
+          <div class="fold-body">
+          <p><strong>Example 3.3:</strong> A stone is dropped from a height of 45 m. Taking g = 10 m/s², find the time to reach the ground and its speed on impact.</p>
+          <div class="working">
+<span class="step">u = 0, a = 10 m/s², s = 45 m</span>
+<span class="step">From s</span>
+<span class="step cont">= ½gt²: 45</span>
+<span class="step cont">= 5t²</span>
+<span class="step">so t²</span>
+<span class="step cont">= 9 and t</span>
+<span class="step cont ans">= <strong>3 s</strong></span>
+</div>
+            <div class="working">
+<span class="step">v</span>
+<span class="step cont">= gt</span>
+<span class="step cont">= 10 × 3</span>
+<span class="step cont ans">= <strong>30 m/s</strong></span>
+</div>
+          </div>
+        </details>
+        <details class="fold">
+          <summary><span class="fold-t">Example 3.4</span><span class="fold-hint">A ball is thrown vertically upward at 20 m/s</span>
+<span class="step">Taking g = 10 m/s², find the greatest height…</span><span class="fold-chev" aria-hidden="true">▾</span></summary>
+          <div class="fold-body">
+          <p><strong>Example 3.4:</strong> A ball is thrown vertically upward at 20 m/s. Taking g = 10 m/s², find the greatest height reached and the time to reach it.</p>
+          <div class="working">
+<span class="step">u = 20 m/s, v = 0, a = −10 m/s²</span>
+<span class="step">From v²</span>
+<span class="step cont">= u² + 2as: 0</span>
+<span class="step cont">= 400 − 20s</span>
+<span class="step">so s</span>
+<span class="step cont ans">= <strong>20 m</strong></span>
+</div>
+            <div class="working">
+<span class="step">From v</span>
+<span class="step cont">= u + at: 0</span>
+<span class="step cont">= 20 − 10t</span>
+<span class="step">so t</span>
+<span class="step cont ans">= <strong>2 s</strong></span>
+<span class="note">It takes another 2 s to fall back.</span>
+</div>
+          </div>
+        </details>
+        <h2 id="common-mistakes-and-examination-notes">3.9 Common Mistakes and Examination Notes</h2>
+        <ul>
+          <li><p>Using the equations when acceleration is not constant.</p></li>
+          <li><p>Forgetting that “from rest” means u = 0 and “comes to rest” means v = 0.</p></li>
+          <li><p>Sign errors: deceleration needs negative a if forward is positive.</p></li>
+          <li><p>Saying acceleration is zero at the top of a throw. Velocity is zero there; acceleration is still g downward.</p></li>
+          <li><p>Mixing up gradient (acceleration) and area (displacement) on velocity–time graphs.</p></li>
+          <li><p>Leaving speeds in km/h. Convert to m/s (divide by 3.6) before substituting, and state g = 10 m/s² when you use it.</p></li>
+        </ul>
+        <h2 id="chapter-summary">3.10 Chapter Summary</h2>
+        <ul>
+          <li><p>For constant acceleration: v = u + at; s = ((u + v) ÷ 2) × t; s = ut + ½at²; s = vt − ½at²; v² = u² + 2as.</p></li>
+          <li><p>Choose the equation containing your knowns and unknown.</p></li>
+          <li><p>In free fall a = g; we take g = 10 m/s². For upward motion with upward positive, a = −g.</p></li>
+          <li><p>On a distance–time graph, gradient = speed; a horizontal line means rest.</p></li>
+          <li><p>On a velocity–time graph, gradient = acceleration and area under the graph = displacement.</p></li>
+        </ul>
+        <h2 id="review-questions">3.11 Review Questions</h2>
+        <p><strong>A. Multiple choice</strong></p>
+        <ol type="1">
+          <li><p>Which equation does not contain displacement s? (a) v = u + at (b) s = ut + ½at² (c) v² = u² + 2as (d) s = vt − ½at²</p></li>
+          <li><p>Which equation does not contain time t? (a) v = u + at (b) v² = u² + 2as (c) s = ut + ½at² (d) s = ((u + v) ÷ 2) × t</p></li>
+          <li><p>The gradient of a distance–time graph represents (a) acceleration (b) speed (c) displacement (d) force</p></li>
+          <li><p>The area under a velocity–time graph represents (a) acceleration (b) speed (c) displacement (d) time</p></li>
+          <li><p>A stone dropped from rest, with g = 10 m/s², has speed after 2 s of (a) 5 m/s (b) 10 m/s (c) 20 m/s (d) 40 m/s</p></li>
+          <li><p>At the highest point of a vertical throw, the ball's (a) velocity and acceleration are both zero (b) velocity is zero but acceleration is g downward (c) velocity is maximum (d) acceleration is zero but velocity is not</p></li>
+        </ol>
+        <p><strong>B. Short answer</strong></p>
+        <ol start="7" type="1">
+          <li><p>State the five SUVAT symbols and what each represents.</p></li>
+          <li><p>What condition must hold for the equations of motion to apply?</p></li>
+          <li><p>What does a horizontal line on a velocity–time graph tell you?</p></li>
+        </ol>
+        <p><strong>C. Theory</strong></p>
+        <ol start="10" type="1">
+          <li><p>Derive v = u + at and s = ut + ½at² from the definitions of acceleration and average velocity.</p></li>
+          <li><p>Explain how acceleration and displacement are obtained from a velocity–time graph.</p></li>
+        </ol>
+        <p><strong>D. Calculation</strong></p>
+        <ol start="12" type="1">
+          <li><p>A body with initial velocity 5 m/s accelerates at 3 m/s² for 4 s. Calculate its final velocity and displacement.</p></li>
+          <li><p>A stone is dropped from a height of 80 m. Taking g = 10 m/s², calculate the time to reach the ground and its speed on impact.</p></li>
+          <li><p>A velocity–time graph rises steadily from 10 m/s to 25 m/s in 6 s. Calculate the acceleration and the displacement in that time.</p></li>
+        </ol>
+        <h2 id="answers">3.12 Answers</h2>
+        <details class="answers">
+          <summary>Show answers and explanations</summary>
+          <p><strong>A.</strong> 1 (a). 2 (b). 3 (b). 4 (c). 5 (c): v = gt = 10 × 2. 6 (b).</p>
+          <p><strong>B.</strong> 7: s = displacement, u = initial velocity, v = final velocity, a = acceleration, t = time. 8: acceleration must be constant. 9: velocity is constant, so acceleration is zero.</p>
+          <p><strong>C.</strong> 10: a = (v − u) ÷ t gives v = u + at; s = ((u + v) ÷ 2) × t with v = u + at substituted gives s = ut + ½at². 11: acceleration is the gradient; displacement is the area under the graph.</p>
+          <p><strong>D.</strong> 12: v = 5 + (3 × 4) = <strong>17 m/s</strong>; s = (5 × 4) + (½ × 3 × 16) = 20 + 24 = <strong>44 m</strong>. 13: 80 = ½ × 10 × t², so t² = 16 and t = <strong>4 s</strong>; v = 10 × 4 = <strong>40 m/s</strong>. 14: acceleration = (25 − 10) ÷ 6 = <strong>2.5 m/s²</strong>; displacement = area of trapezium = ((10 + 25) ÷ 2) × 6 = <strong>105 m</strong>.</p>
+        </details>
+      </div>
+      <section class="side">
+        <div class="card" style="background:var(--t-yellow);box-shadow:none">
+          <div class="sec-h">
+            <h2>Practise this topic</h2>
+            <span class="tag soon">Coming soon</span>
+          </div>
+          <p style="margin:0">Topic quizzes with full solutions are being built. For now, work through the review questions above, then open the answers.</p>
+        </div>
+      </section>
+      <section class="card side">
+        <div class="sec-h"><h2>Related calculators</h2></div>
+        <div class="ct">
+          <a class="pop" href="../../motion-calculator.html" data-name="motion calculator"><span class="ic"><svg class="i" aria-hidden="true"><use href="#zap"/></svg></span><strong>Motion Calculator</strong><small>Solve equations of motion for displacement, velocity, acceleration and time.</small></a><a class="pop" href="../../projectile-motion-calculator.html" data-name="projectile motion calculator"><span class="ic"><svg class="i" aria-hidden="true"><use href="#zap"/></svg></span><strong>Projectile Motion Calculator</strong><small>Find range, maximum height and flight time for a projectile.</small></a><a class="pop" href="../../speed-distance-time-calculator.html" data-name="speed distance time calculator"><span class="ic"><svg class="i" aria-hidden="true"><use href="#zap"/></svg></span><strong>Speed Distance Time Calculator</strong><small>Find speed, distance or time from the other two, with unit conversions.</small></a>
+        </div>
+      </section>
+      <div class="pager"><a href="chapter-2-motion-distance-displacement-speed-and-velocity.html"><small>← Previous</small><strong>Motion: Distance, Displacement, Speed and Velocity</strong></a><a class="nx" href="topic-3-work-energy-and-power.html"><small>Next →</small><strong>Work, Energy and Power</strong></a></div>
+    </article>
+  </div>
+  <div class="foot wrap">
+    <div>
+      <a href="../../learn.html">Learn</a><a href="../../library.html">Library</a><a href="../../calculators.html">Calculators</a><a href="../../mathematics.html">Mathematics tools</a><a href="../../physics.html">Physics tools</a><a href="../../chemistry.html">Chemistry tools</a>
+    </div>
+    <div>
+      <a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy.html">Privacy</a><a href="../../terms.html">Terms</a>
+    </div>
+    <p>
+      © 2026 Phademy, Progress Hub Academy. Learn. Practise. Prepare. Progress.
+    </p>
+    <p class="disc">
+      Disclaimer: Phademy is an independent educational platform. We are not affiliated with, endorsed, or sponsored by JAMB, WAEC, NECO, or any official examination body. All practice materials are provided strictly for study and revision purposes.
+    </p>
+  </div>
+</main>
+<nav class="bnav" aria-label="Primary">
+  <a href="../../index.html"><svg class="i" aria-hidden="true"><use href="#home"/></svg><span>Home</span></a><a href="../../learn.html" aria-current="page"><svg class="i" aria-hidden="true"><use href="#learn"/></svg><span>Learn</span></a><a href="../../practise.html" class="mid"><span class="fab"><svg class="i" aria-hidden="true"><use href="#target"/></svg></span><span>Practise</span></a><a href="../../library.html"><svg class="i" aria-hidden="true"><use href="#lib"/></svg><span>Library</span></a><a href="../../calculators.html"><svg class="i" aria-hidden="true"><use href="#calc"/></svg><span>Calculators</span></a>
+</nav>
+<script src="../../consent.js?v=b6" defer></script>
+<script src="../../platform.js?v=b6" defer></script>
+</body>
+</html>

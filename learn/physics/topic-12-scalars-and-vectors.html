@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en" data-root="../../">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <script>try{var t=localStorage.getItem("theme")||(matchMedia("(prefers-color-scheme:dark)").matches?"dark":"light");document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
+  <title>Scalars and Vectors: Physics SS2 Notes | Phademy</title>
+  <meta name="description" content="Scalar and vector quantities, representing vectors with arrows, triangle and parallelogram laws, resolution into components, resultant by components, relative velocity of a canoe in a river, and equilibrium, with worked examples.">
+  <meta name="robots" content="index,follow">
+  <meta name="theme-color" content="#0A4A50">
+  <link rel="canonical" href="https://www.phademy.com/learn/physics/topic-12-scalars-and-vectors.html">
+  <link rel="icon" href="../../phademy-icon-192.png?v=2">
+  <link rel="apple-touch-icon" href="../../phademy-icon-192.png?v=2">
+  <link rel="manifest" href="../../manifest.webmanifest">
+  <meta property="og:site_name" content="Phademy (Progress Hub Academy)">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Scalars and Vectors: Physics SS2 Notes | Phademy">
+  <meta property="og:description" content="Scalar and vector quantities, representing vectors with arrows, triangle and parallelogram laws, resolution into components, resultant by components, relative velocity of a canoe in a river, and equilibrium, with worked examples.">
+  <meta property="og:url" content="https://www.phademy.com/learn/physics/topic-12-scalars-and-vectors.html">
+  <meta property="og:image" content="https://www.phademy.com/phademy-og.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../platform.css?v=b9">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "LearningResource", "name": "Scalars and Vectors", "description": "Scalar and vector quantities, representing vectors with arrows, triangle and parallelogram laws, resolution into components, resultant by components, relative velocity of a canoe in a river, and equilibrium, with worked examples.", "url": "https://www.phademy.com/learn/physics/topic-12-scalars-and-vectors.html", "inLanguage": "en", "educationalLevel": "Senior Secondary School SS2", "about": "Physics", "isPartOf": {"@type": "Course", "name": "Physics by topic", "url": "https://www.phademy.com/learn/physics/", "provider": {"@type": "Organization", "name": "Progress Hub Academy (Phademy)", "url": "https://www.phademy.com/"}}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.phademy.com/"}, {"@type": "ListItem", "position": 2, "name": "Learn", "item": "https://www.phademy.com/learn.html"}, {"@type": "ListItem", "position": 3, "name": "Physics", "item": "https://www.phademy.com/learn/physics/"}, {"@type": "ListItem", "position": 4, "name": "Scalars and Vectors", "item": "https://www.phademy.com/learn/physics/topic-12-scalars-and-vectors.html"}]}]}</script>
+</head>
+<body data-page="chapter" data-u="learn/physics/topic-12-scalars-and-vectors.html" data-t="Scalars and Vectors" data-s="Physics" data-c="SS2">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+  <symbol id="home" viewBox="0 0 24 24"><path d="M3 11l9-8 9 8v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></symbol>
+  <symbol id="learn" viewBox="0 0 24 24"><path d="M4 5a2 2 0 0 1 2-2h13v15H6a2 2 0 0 0-2 2z"/><path d="M4 20a2 2 0 0 0 2 1h13v-3"/><path d="M9 8h6"/></symbol>
+  <symbol id="target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></symbol>
+  <symbol id="lib" viewBox="0 0 24 24"><path d="M5 4h3v16H5zM10 4h3v16h-3z"/><path d="M15.5 5.5l3-.8 3.2 15-3 .8z"/></symbol>
+  <symbol id="calc" viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="2.5"/><path d="M8 7h8M8.5 12h.01M12 12h.01M15.5 12h.01M8.5 16h.01M12 16h.01M15.5 16h.01"/></symbol>
+  <symbol id="cal" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/></symbol>
+  <symbol id="search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></symbol>
+  <symbol id="menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+  <symbol id="x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+  <symbol id="spark" viewBox="0 0 24 24"><path d="M12 3l2 6 6 2-6 2-2 6-2-6-6-2 6-2z"/></symbol>
+  <symbol id="chev" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></symbol>
+  <symbol id="moon" viewBox="0 0 24 24"><path d="M20 14a8 8 0 1 1-10-10 7 7 0 0 0 10 10z"/></symbol>
+  <symbol id="info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></symbol>
+  <symbol id="mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M3 8l9 6 9-6"/></symbol>
+  <symbol id="doc" viewBox="0 0 24 24"><path d="M6 3h9l4 4v14H6z"/><path d="M14 3v5h5M9 13h7M9 17h7"/></symbol>
+  <symbol id="lock" viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="10" rx="2.5"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></symbol>
+  <symbol id="ok" viewBox="0 0 24 24"><path d="M5 12l5 5 9-10"/></symbol>
+  <symbol id="sigma" viewBox="0 0 24 24"><path d="M18 5H6l6 7-6 7h12"/></symbol>
+  <symbol id="flask" viewBox="0 0 24 24"><path d="M9 3h6M10 3v6l-5 9a2 2 0 0 0 2 3h10a2 2 0 0 0 2-3l-5-9V3M8 14h8"/></symbol>
+  <symbol id="pen" viewBox="0 0 24 24"><path d="M4 20l4-1 11-11-3-3L5 16z"/><path d="M14 6l3 3"/></symbol>
+  <symbol id="leaf" viewBox="0 0 24 24"><path d="M5 19C5 10 10 5 20 5c0 10-5 15-14 15M5 19l8-8"/></symbol>
+  <symbol id="zap" viewBox="0 0 24 24"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></symbol>
+  <symbol id="user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></symbol>
+  <symbol id="users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0M16 4.5a3.5 3.5 0 0 1 0 7M18 14a6 6 0 0 1 3.5 6"/></symbol>
+</defs></svg>
+<a class="skip" href="#main">Skip to content</a>
+<div id="rp"></div>
+<header class="hero slim">
+  <div class="wrap">
+    <div class="topbar">
+      <button class="iconbtn menubtn" id="openMenu" aria-label="Open menu" aria-expanded="false"><svg class="i" aria-hidden="true"><use href="#menu"/></svg></button>
+<a class="logo" href="../../index.html" aria-label="Phademy home"><b>P</b>Phademy</a>
+      <nav class="dnav" aria-label="Main">
+        <a href="../../index.html">Home</a><a href="../../learn.html" aria-current="page">Learn</a><a href="../../practise.html">Practise</a><a href="../../library.html">Library</a><a href="../../calculators.html">Calculators</a>
+      </nav>
+      <span class="sp"></span>
+<a class="iconbtn" href="../../search.html" aria-label="Search"><svg class="i" aria-hidden="true"><use href="#search"/></svg></a><a class="iconbtn" href="../../account.html" aria-label="Account"><svg class="i" aria-hidden="true"><use href="#user"/></svg></a><button class="iconbtn" data-theme-toggle aria-label="Switch light or dark mode"><svg class="i" aria-hidden="true"><use href="#moon"/></svg></button>
+    </div>
+    <div class="ph">
+      <div class="crumbs"><a href="../../index.html">Home</a> / <a href="../../learn.html">Learn</a> / <a href="index.html">Physics</a> / Topic 12</div>
+      <h1>Scalars and Vectors</h1>
+      <p>Physics · Topic 12 · Book Two · SS2 · WAEC · NECO · UTME</p>
+    </div>
+  </div>
+</header>
+<div class="ov">
+</div>
+<aside class="drawer" aria-label="Menu">
+  <div class="head">
+    <span class="logo"><b>P</b>Phademy</span><button id="closeMenu" aria-label="Close menu"><svg class="i" aria-hidden="true"><use href="#x"/></svg></button>
+  </div>
+  <a class="dl" href="../../index.html"><span class="ic"><svg class="i" aria-hidden="true"><use href="#home"/></svg></span>Home<svg class="i chev" aria-hidden="true"><use href="#chev"/></svg></a><a class="dl" href="../../learn.html"><span class="ic"><svg class="i" aria-hidden="true"><use href="#learn"/></svg></span>Learn<svg class="i chev" aria-hidden="true"><use href="#chev"/></svg></a><a class="dl" href="../../practise.html"><span class="ic"><svg class="i" aria-hidden="true"><use href="#target"/></svg></span>Practise<svg class="i chev" aria-hidden="true"><use href="#chev"/></svg></a><a class="dl" href="../../library.html"><span class="ic"><svg class="i" aria-hidden="true"><use href="#lib"/></svg></span>Library<svg class="i chev" aria-hidden="true"><use href="#chev"/></svg></a><a class="dl" href="../../calculators.html"><span class="ic"><svg class="i" aria-hidden="true"><use href="#calc"/></svg></span>Calculators<svg class="i chev" aria-hidden="true"><use href="#chev"/></svg></a><a class="dl" href="../../planner.html"><span class="ic"><svg class="i" aria-hidden="true"><use href="#cal"/></svg></span>Study Planner<svg class="i chev" aria-hidden="true"><use href="#chev"/></svg></a><a class="dl" href="../../account.html"><span class="ic"><svg class="i" aria-hidden="true"><use href="#user"/></svg></span>Account<svg class="i chev" aria-hidden="true"><use href="#chev"/></svg></a><a class="dl" href="../../about.html"><span class="ic"><svg class="i" aria-hidden="true"><use href="#info"/></svg></span>About<svg class="i chev" aria-hidden="true"><use href="#chev"/></svg></a><a class="dl" href="../../contact.html"><span class="ic"><svg class="i" aria-hidden="true"><use href="#mail"/></svg></span>Contact<svg class="i chev" aria-hidden="true"><use href="#chev"/></svg></a><a class="dl" href="../../privacy.html"><span class="ic"><svg class="i" aria-hidden="true"><use href="#lock"/></svg></span>Privacy<svg class="i chev" aria-hidden="true"><use href="#chev"/></svg></a><a class="dl" href="../../terms.html"><span class="ic"><svg class="i" aria-hidden="true"><use href="#doc"/></svg></span>Terms<svg class="i chev" aria-hidden="true"><use href="#chev"/></svg></a>
+</aside>
+<main id="main">
+  <div class="wrap stack pull">
+    <article class="card" style="padding:18px 16px">
+      <div class="tools"><button class="btn out" id="fdn" aria-label="Smaller text">A−</button><button class="btn out" id="fup" aria-label="Larger text">A+</button><button class="btn tl" id="markdone" aria-pressed="false">Mark as completed</button></div>
+      <details class="toc">
+        <summary>On this page (10 sections)</summary>
+        <ol>
+          <li><a href="#introduction">12.1 Introduction</a></li>
+          <li><a href="#scalar-and-vector-quantities">12.2 Scalar and Vector Quantities</a></li>
+          <li><a href="#representation-of-vectors">12.3 Representation of Vectors</a></li>
+          <li><a href="#addition-and-subtraction">12.4 Addition and Subtraction of Vectors</a></li>
+          <li><a href="#resolution-into-components">12.5 Resolution of a Vector into Components</a></li>
+          <li><a href="#resultant-by-components">12.6 Finding a Resultant by Components</a></li>
+          <li><a href="#relative-velocity">12.7 Relative Velocity</a></li>
+          <li><a href="#equilibrium">12.8 Equilibrium: A First Look</a></li>
+          <li><a href="#chapter-summary">12.9 Chapter Summary</a></li>
+          <li><a href="#key-terms">12.10 Key Terms</a></li>
+        </ol>
+      </details>
+      <div class="reader">
+        <details class="fold" id="introduction">
+          <summary><span class="fold-t">12.1 Introduction</span><span class="fold-hint">Tap to read the introduction</span><span class="fold-chev" aria-hidden="true">▾</span></summary>
+          <div class="fold-body">
+          <p>Tell a friend, "Walk 500 metres," and you have not told him enough. Five hundred metres towards the market is one journey; five hundred metres in the opposite direction takes him somewhere else entirely. Some quantities in physics are not fully described until we state both <strong>how much</strong> and <strong>which way</strong>. Others need only "how much". This topic separates the two kinds and, more importantly, shows how to combine the second kind correctly — for you cannot add them as you add ordinary numbers. A canoe paddled straight across a river does not travel straight across, and two boys pulling a rope in different directions do not pull with the simple sum of their strengths. Vectors explain both.</p>
+          </div>
+        </details>
+
+        <h2 id="scalar-and-vector-quantities">12.2 Scalar and Vector Quantities</h2>
+        <p>A <strong>scalar quantity</strong> has <strong>magnitude only</strong> — size with a unit, nothing more. Mass, length, time, temperature, speed, distance, energy and density are scalars, and they follow ordinary arithmetic: 3 kg of garri plus 2 kg is 5 kg, whatever direction you carried them in.</p>
+        <p>A <strong>vector quantity</strong> is a quantity that has both <strong>magnitude and direction</strong>. Displacement, velocity, acceleration, force, momentum and weight are vectors. A force of 50 N is incomplete until we add "to the east", "vertically downwards", or "at 30° to the horizontal". Change the direction and you have changed the quantity itself, even though the number is the same. A footballer who runs 10 m/s towards the opponent's goal is not doing the same thing as one who runs 10 m/s towards his own.</p>
+        <div class="tw">
+          <table>
+            <thead><tr><th>Scalar quantities (magnitude only)</th><th>Vector quantities (magnitude and direction)</th></tr></thead>
+            <tbody>
+              <tr><td>Distance — how far altogether, e.g. 700 m walked</td><td>Displacement — how far, and in which direction, from the start</td></tr>
+              <tr><td>Speed — e.g. 12 m/s</td><td>Velocity — e.g. 12 m/s due north</td></tr>
+              <tr><td>Mass — e.g. 60 kg</td><td>Weight — e.g. 600 N vertically downwards</td></tr>
+              <tr><td>Time, length, area, volume</td><td>Acceleration, force, momentum</td></tr>
+              <tr><td>Temperature, energy, work, power</td><td>Electric field strength, magnetic field</td></tr>
+              <tr><td>Density, pressure, electric current*</td><td>Impulse (change of momentum)</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>*Electric current has a direction of flow in a circuit, but it does not add up by the vector rules, so it is treated as a scalar. Examiners enjoy testing this point.</p>
+        <p><strong>Distance</strong> is the total length of path travelled; <strong>displacement</strong> is the straight-line change of position, with direction. Walk to the market and back and your distance is twice the road's length, but your displacement is zero. Likewise <strong>speed</strong> is distance per unit time, <strong>velocity</strong> displacement per unit time: a bus circling a roundabout at steady speed has continually changing velocity, because its direction changes. The <strong>magnitude</strong> of a vector is its size alone and is never negative; a minus sign means "opposite to the chosen positive direction", so with east positive, −8 m/s is 8 m/s west.</p>
+
+        <h2 id="representation-of-vectors">12.3 Representation of Vectors</h2>
+        <p>A vector is represented on paper by a <strong>straight line with an arrowhead</strong>. The <strong>length</strong> of the line, drawn to a chosen scale, represents the magnitude; the <strong>direction of the arrow</strong> represents the direction of the vector. Thus a force of 40 N to the east may be drawn as an arrow 4 cm long pointing to the right, using the scale 1 cm ≡ 10 N. A force of 40 N to the north is the same length of arrow pointing up the page. Equal vectors have equal length and the same direction, wherever on the page they are drawn; sliding an arrow about without turning or stretching it does not change the vector it represents.</p>
+        <p>In print, a vector is often written in <strong>bold type</strong>, as <strong>F</strong> for a force or <strong>v</strong> for a velocity, or with a small arrow above the letter. When we mean the magnitude only, we write the plain letter, <em>F</em> or <em>v</em>, or enclose the bold letter between vertical bars, |<strong>F</strong>|. In your own writing, where bold type is impossible, underline the letter or put an arrow over it, and examiners will understand you. The <strong>negative</strong> of a vector, −<strong>F</strong>, is a vector of the same magnitude pointing in exactly the opposite direction.</p>
+        <p>Direction must be stated unambiguously: a compass point, a <strong>bearing</strong> (angle clockwise from north, in three figures — east is 090°), or an angle from a named line, such as "30° above the horizontal". "At 30°" by itself says nothing; always say 30° <em>from what</em>. A vector answer without its direction is incomplete. A scale drawing with ruler and protractor can also be measured to find a resultant, and is a good check, but calculation from the triangle's geometry is more accurate.</p>
+
+        <h2 id="addition-and-subtraction">12.4 Addition and Subtraction of Vectors</h2>
+        <p>Several vectors acting together can be replaced by a single vector with the same effect: the <strong>resultant</strong>. Forces of 30 N and 40 N in the same direction give 70 N; in opposite directions, 10 N; at right angles, 50 N at an angle between them. Direction matters.</p>
+        <h3>The triangle law</h3>
+        <p><strong>If two vectors are represented in magnitude and direction by two sides of a triangle taken in order, then their resultant is represented by the third side of the triangle, taken in the opposite order.</strong> In practice: draw the first arrow; from its tip (arrowhead end), draw the second arrow, keeping its length and direction; then join the tail of the first to the tip of the second. That closing arrow, pointing from the start to the finish, is the resultant. It is exactly what happens when you walk: walk 300 m east, then 400 m north, and your displacement is the closing side of the triangle.</p>
+        <details class="fold">
+          <summary><span class="fold-t">Worked example 12.1</span><span class="fold-hint">Walking to the market: distance and displacement</span><span class="fold-chev" aria-hidden="true">▾</span></summary>
+          <div class="fold-body">
+          <p>A student walks 300 m due east from her house, then turns and walks 400 m due north to the market. Find (a) the total distance she walks, (b) her displacement from home, in magnitude and direction.</p>
+          <div class="working">
+<span class="step">(a) Distance = 300 + 400</span>
+<span class="step cont ans">= <strong>700 m</strong></span>
+<span class="step">(b) The two walks are at right angles, so by Pythagoras:</span>
+<span class="step">Displacement<sup>2</sup> = 300<sup>2</sup> + 400<sup>2</sup></span>
+<span class="step cont">= 90 000 + 160 000</span>
+<span class="step cont">= 250 000</span>
+<span class="step">Displacement = √250 000</span>
+<span class="step cont ans">= <strong>500 m</strong></span>
+<span class="step">tan θ = <span class="frac"><span class="num">opposite</span><span class="den">adjacent</span></span> = <span class="frac"><span class="num">400</span><span class="den">300</span></span></span>
+<span class="step cont">= 1.333</span>
+<span class="step">θ = tan<sup>−1</sup>(1.333)</span>
+<span class="step cont ans">= <strong>53° north of east</strong></span>
+</div>
+          <p>She walked 700 m, yet she is only 500 m from home, in the direction 53° north of east (bearing 037°). Distance and displacement are different quantities; do not mix them.</p>
+          </div>
+        </details>
+        <h3>The parallelogram law</h3>
+        <p><strong>If two vectors acting at a point are represented in magnitude and direction by two adjacent sides of a parallelogram, then their resultant is represented by the diagonal of the parallelogram drawn from that point.</strong> Draw both arrows from the same starting point, complete the parallelogram, and draw the diagonal. The triangle law and the parallelogram law are two drawings of the same fact, and they give the same resultant. The parallelogram picture suits forces acting together at a point; the triangle picture suits successive displacements or velocities.</p>
+        <p>When the angle between the two vectors <strong>A</strong> and <strong>B</strong> is θ, the magnitude <em>R</em> of the resultant is given by the cosine rule applied to the triangle:</p>
+        <blockquote><p><strong>R<sup>2</sup> = A<sup>2</sup> + B<sup>2</sup> + 2AB cos θ</strong></p></blockquote>
+        <p>Check it against what you already know. If θ = 0°, cos θ = 1 and R = A + B, as it should. If θ = 180°, cos θ = −1 and R = |A − B|. If θ = 90°, cos θ = 0 and R<sup>2</sup> = A<sup>2</sup> + B<sup>2</sup>, which is Pythagoras, as in example 12.1. The direction of the resultant, the angle φ it makes with <strong>A</strong>, follows from resolving (next section):</p>
+        <blockquote><p><strong>tan φ = <span class="frac"><span class="num">B sin θ</span><span class="den">A + B cos θ</span></span></strong></p></blockquote>
+        <details class="fold">
+          <summary><span class="fold-t">Worked example 12.2</span><span class="fold-hint">Resultant of two forces at 60° to each other</span><span class="fold-chev" aria-hidden="true">▾</span></summary>
+          <div class="fold-body">
+          <p>Two boys pull a loaded cart with ropes. One pulls with a force of 20 N, the other with 30 N, and the angle between the ropes is 60°. Find the resultant force on the cart, in magnitude and direction.</p>
+          <div class="working">
+<span class="step">R<sup>2</sup> = A<sup>2</sup> + B<sup>2</sup> + 2AB cos θ</span>
+<span class="step cont">= 20<sup>2</sup> + 30<sup>2</sup> + 2 × 20 × 30 × cos 60°</span>
+<span class="step cont">= 400 + 900 + 1200 × 0.50</span>
+<span class="step cont">= 400 + 900 + 600</span>
+<span class="step cont">= 1900</span>
+<span class="step">R = √1900</span>
+<span class="step cont ans">= <strong>44 N (approx.)</strong></span>
+<span class="step">tan φ = <span class="frac"><span class="num">B sin θ</span><span class="den">A + B cos θ</span></span></span>
+<span class="step cont">= <span class="frac"><span class="num">30 × sin 60°</span><span class="den">20 + 30 × cos 60°</span></span></span>
+<span class="step cont">= <span class="frac"><span class="num">30 × 0.866</span><span class="den">20 + 15</span></span></span>
+<span class="step cont">= <span class="frac"><span class="num">26.0</span><span class="den">35</span></span> = 0.743</span>
+<span class="step">φ = tan<sup>−1</sup>(0.743)</span>
+<span class="step cont ans">= <strong>37° from the 20 N force, towards the 30 N force</strong></span>
+</div>
+          <p>Note that 44 N is less than 20 + 30 = 50 N. The boys waste some effort pulling partly against each other's sideways pull; the closer together they stand, the more of their strength goes into moving the cart.</p>
+          </div>
+        </details>
+        <h3>Subtraction of vectors</h3>
+        <p>To subtract a vector, add its negative: <strong>A</strong> − <strong>B</strong> = <strong>A</strong> + (−<strong>B</strong>), where −<strong>B</strong> has the same magnitude as <strong>B</strong> but points the opposite way. This is not a piece of algebra for its own sake; it is how we find <em>changes</em>. The change in velocity of a body is Δ<strong>v</strong> = <strong>v</strong> − <strong>u</strong>, final velocity minus initial velocity, and because velocity is a vector, a body can change its velocity by turning, even at constant speed.</p>
+        <details class="fold">
+          <summary><span class="fold-t">Worked example 12.3</span><span class="fold-hint">Change in velocity of a football</span><span class="fold-chev" aria-hidden="true">▾</span></summary>
+          <div class="fold-body">
+          <p>A football rolling east at 10 m/s is kicked so that it moves north at 10 m/s. Find the magnitude and direction of its change in velocity.</p>
+          <div class="working">
+<span class="step">Δ<strong>v</strong> = <strong>v</strong> − <strong>u</strong> = <strong>v</strong> + (−<strong>u</strong>)</span>
+<span class="step">−<strong>u</strong> is 10 m/s towards the west.</span>
+<span class="step">Add 10 m/s north and 10 m/s west (at right angles):</span>
+<span class="step">|Δ<strong>v</strong>|<sup>2</sup> = 10<sup>2</sup> + 10<sup>2</sup></span>
+<span class="step cont">= 100 + 100 = 200</span>
+<span class="step">|Δ<strong>v</strong>| = √200</span>
+<span class="step cont ans">= <strong>14 m/s</strong></span>
+<span class="step">The two parts are equal, so the direction is exactly</span>
+<span class="step cont ans"><strong>north-west (45° west of north)</strong></span>
+</div>
+          <p>The speed did not change at all, yet the velocity changed by 14 m/s. This is why a force is needed to turn a moving body, and why "change in velocity" must always be treated as a vector subtraction.</p>
+          </div>
+        </details>
+
+        <h2 id="resolution-into-components">12.5 Resolution of a Vector into Components</h2>
+        <p>One vector can also be split into two. <strong>Resolution</strong> splits a vector into two <strong>components</strong> at right angles, usually horizontal and vertical, with the same combined effect. A rope pulling a box at an upward angle both drags it forward and lifts it slightly, reducing friction; resolution separates those effects.</p>
+        <p>If a vector of magnitude <em>F</em> makes an angle θ with the horizontal, draw it as the hypotenuse of a right-angled triangle whose other sides are horizontal and vertical. From the definitions of cosine and sine:</p>
+        <blockquote><p><strong>F<sub>x</sub> = F cos θ</strong> &nbsp;&nbsp;and&nbsp;&nbsp; <strong>F<sub>y</sub> = F sin θ</strong></p></blockquote>
+        <p>Here F<sub>x</sub> is the horizontal component and F<sub>y</sub> the vertical component. The component <em>adjacent</em> to the angle takes the cosine; the component <em>opposite</em> the angle takes the sine. If the angle is given from the vertical instead, the two swap over — always draw the triangle and check which side is adjacent. As a check, the components must rebuild the original: F<sub>x</sub><sup>2</sup> + F<sub>y</sub><sup>2</sup> = F<sup>2</sup>, and tan θ = F<sub>y</sub>/F<sub>x</sub>.</p>
+        <details class="fold">
+          <summary><span class="fold-t">Worked example 12.4</span><span class="fold-hint">Components of a pull on a crate</span><span class="fold-chev" aria-hidden="true">▾</span></summary>
+          <div class="fold-body">
+          <p>A trader drags a crate across the floor with a rope inclined at 30° to the horizontal. The tension in the rope is 100 N. Find the horizontal and vertical components of the pull.</p>
+          <div class="working">
+<span class="step">F<sub>x</sub> = F cos θ</span>
+<span class="step cont">= 100 × cos 30°</span>
+<span class="step cont">= 100 × 0.866</span>
+<span class="step cont ans">= <strong>87 N (horizontal, forwards)</strong></span>
+<span class="step">F<sub>y</sub> = F sin θ</span>
+<span class="step cont">= 100 × sin 30°</span>
+<span class="step cont">= 100 × 0.50</span>
+<span class="step cont ans">= <strong>50 N (vertical, upwards)</strong></span>
+</div>
+          <p>Only 87 N of the 100 N pull drags the crate forward. The other component, 50 N upward, partly supports the crate's weight, pressing it less firmly against the floor and so reducing friction. Pulling at too steep an angle wastes effort; that is why a long rope, giving a small angle, is easier to drag with.</p>
+          </div>
+        </details>
+        <p>Resolution is used everywhere: weight on a slope, projectile velocity, lift and drag on a wing are all resolved this way.</p>
+
+        <h2 id="resultant-by-components">12.6 Finding a Resultant by Components</h2>
+        <p>The triangle and parallelogram laws handle two vectors well, but when three or more vectors act at various angles, drawing becomes messy. The method of components is then the reliable road, and it is the method to use in examinations:</p>
+        <ol>
+          <li>Choose two perpendicular directions, usually east (x) and north (y), or horizontal and vertical.</li>
+          <li>Resolve every vector into its x- and y-components, giving a positive sign to components in the chosen positive direction and a negative sign to those against it.</li>
+          <li>Add all the x-components to get R<sub>x</sub>, and all the y-components to get R<sub>y</sub>. Components along the same line are scalars and add by ordinary arithmetic — this is the whole secret of the method.</li>
+          <li>Combine R<sub>x</sub> and R<sub>y</sub> by Pythagoras to get the magnitude of the resultant, and by tan θ = R<sub>y</sub>/R<sub>x</sub> to get its direction.</li>
+        </ol>
+        <details class="fold">
+          <summary><span class="fold-t">Worked example 12.5</span><span class="fold-hint">Resultant by components</span><span class="fold-chev" aria-hidden="true">▾</span></summary>
+          <div class="fold-body">
+          <p>Two forces act on a point: 40 N due east, and 30 N at 60° north of east. Find their resultant by the method of components.</p>
+          <div class="working">
+<span class="step">Take east as x and north as y.</span>
+<span class="step">40 N east: &nbsp;F<sub>x</sub> = 40 N, &nbsp;F<sub>y</sub> = 0</span>
+<span class="step">30 N at 60°: &nbsp;F<sub>x</sub> = 30 cos 60° = 30 × 0.50 = 15 N</span>
+<span class="step cont">F<sub>y</sub> = 30 sin 60° = 30 × 0.866 = 26.0 N</span>
+<span class="step">R<sub>x</sub> = 40 + 15 = 55 N</span>
+<span class="step">R<sub>y</sub> = 0 + 26.0 = 26.0 N</span>
+<span class="step">R<sup>2</sup> = R<sub>x</sub><sup>2</sup> + R<sub>y</sub><sup>2</sup></span>
+<span class="step cont">= 55<sup>2</sup> + 26.0<sup>2</sup></span>
+<span class="step cont">= 3025 + 676 = 3701</span>
+<span class="step">R = √3701</span>
+<span class="step cont ans">= <strong>61 N (approx.)</strong></span>
+<span class="step">tan θ = <span class="frac"><span class="num">R<sub>y</sub></span><span class="den">R<sub>x</sub></span></span> = <span class="frac"><span class="num">26.0</span><span class="den">55</span></span></span>
+<span class="step cont">= 0.473</span>
+<span class="step">θ = tan<sup>−1</sup>(0.473)</span>
+<span class="step cont ans">= <strong>25° north of east</strong></span>
+</div>
+          <p>The resultant, 61 N at 25° north of east, lies between the two forces and closer to the larger one, as it should. Always make this rough check: a resultant outside the angle between its components means a sign or a sine and cosine have been mixed up.</p>
+          </div>
+        </details>
+
+        <h2 id="relative-velocity">12.7 Relative Velocity</h2>
+        <p>Velocity is always measured relative to something, usually the ground. A passenger walking down the aisle of a moving bus has one velocity relative to the bus and a different, larger velocity relative to the roadside. The <strong>relative velocity</strong> of A with respect to B is the velocity of A as observed from B, and it is found by vector subtraction:</p>
+        <blockquote><p><strong>Velocity of A relative to B = velocity of A − velocity of B</strong></p></blockquote>
+        <p>The commonest examination setting is a boat or canoe in a flowing river. The canoe has a velocity relative to the water, given by the paddling; the water itself has a velocity relative to the bank, the current. The velocity of the canoe relative to the bank — the path an observer on the bank actually sees — is the vector sum of the two:</p>
+        <blockquote><p><strong>Velocity over the ground = velocity through the water + velocity of the current</strong></p></blockquote>
+        <details class="fold">
+          <summary><span class="fold-t">Worked example 12.6</span><span class="fold-hint">A canoe crossing a river</span><span class="fold-chev" aria-hidden="true">▾</span></summary>
+          <div class="fold-body">
+          <p>A river 80 m wide flows due east at 3.0 m/s. A canoeist paddles due north, straight across the river, at 4.0 m/s relative to the water. Find (a) the velocity of the canoe relative to the bank, (b) the time taken to cross, and (c) how far downstream the canoe lands from the point directly opposite its start.</p>
+          <div class="working">
+<span class="step">(a) Resultant velocity<sup>2</sup> = 4.0<sup>2</sup> + 3.0<sup>2</sup></span>
+<span class="step cont">= 16 + 9 = 25</span>
+<span class="step">Resultant velocity = √25</span>
+<span class="step cont ans">= <strong>5.0 m/s</strong></span>
+<span class="step">tan θ = <span class="frac"><span class="num">3.0</span><span class="den">4.0</span></span> = 0.75</span>
+<span class="step">θ = tan<sup>−1</sup>(0.75)</span>
+<span class="step cont ans">= <strong>37° east of north</strong></span>
+<span class="step">(b) Only the northward component carries the canoe across:</span>
+<span class="step">Time = <span class="frac"><span class="num">width of river</span><span class="den">northward velocity</span></span></span>
+<span class="step cont">= <span class="frac"><span class="num">80</span><span class="den">4.0</span></span></span>
+<span class="step cont ans">= <strong>20 s</strong></span>
+<span class="step">(c) Drift downstream = current × time</span>
+<span class="step cont">= 3.0 × 20</span>
+<span class="step cont ans">= <strong>60 m downstream</strong></span>
+</div>
+          <p>The canoe points north but travels north-east, landing 60 m downstream. Notice that the current does not change the crossing time at all, because it acts at right angles to the crossing direction. To land directly opposite the start, the canoeist must aim upstream at an angle, so that a component of the paddling cancels the current — the same trick a pilot uses against a side wind.</p>
+          </div>
+        </details>
+        <p>An <strong>aircraft</strong> in a side wind works the same way: the pilot heads partly into the wind to hold the intended track, and ground speed is the resultant. <strong>Rain</strong> falling vertically slants to a moving observer, because relative to that observer it has a horizontal component opposite to the observer's velocity — hence tilting an umbrella forwards as you walk.</p>
+
+        <h2 id="equilibrium">12.8 Equilibrium: A First Look</h2>
+        <p>If the resultant of all the forces acting on a body is zero, the body is in <strong>equilibrium</strong>: if at rest it stays at rest, and if moving it continues with constant velocity. By components, equilibrium means R<sub>x</sub> = 0 and R<sub>y</sub> = 0 separately — the components balance in every direction. Three forces in equilibrium, drawn head-to-tail by the triangle law, form a <strong>closed triangle</strong>, returning to the starting point; this closed-triangle test is a quick way to check equilibrium problems.</p>
+        <p>The single extra force that balances given forces is the <strong>equilibrant</strong>: equal in magnitude to their resultant, opposite in direction. A resultant of 50 N north-east is balanced by 50 N south-west. Equilibrium is vectors cancelling out, component by component.</p>
+
+        <h2 id="chapter-summary">12.9 Chapter Summary</h2>
+        <ul>
+          <li>A scalar has magnitude only (mass, time, speed, distance, energy) and adds by ordinary arithmetic. A vector has magnitude and direction (displacement, velocity, acceleration, force, momentum).</li>
+          <li>Distance is total path length; displacement is straight-line change of position with direction. Speed is scalar, velocity is vector; turning at constant speed still changes velocity.</li>
+          <li>A vector is drawn as an arrow: length to scale gives magnitude, arrow direction gives direction. Bold type or an arrow over the letter denotes a vector; the plain letter denotes its magnitude.</li>
+          <li>Triangle law: place arrows head-to-tail; the resultant closes the triangle. Parallelogram law: arrows from one point; the resultant is the diagonal.</li>
+          <li>Resultant magnitude: R<sup>2</sup> = A<sup>2</sup> + B<sup>2</sup> + 2AB cos θ, with tan φ = B sin θ / (A + B cos θ). At 90° this reduces to Pythagoras.</li>
+          <li>Subtraction: <strong>A</strong> − <strong>B</strong> = <strong>A</strong> + (−<strong>B</strong>). Change in velocity Δ<strong>v</strong> = <strong>v</strong> − <strong>u</strong> is a vector subtraction.</li>
+          <li>Resolution: a vector F at angle θ to the horizontal has components F<sub>x</sub> = F cos θ and F<sub>y</sub> = F sin θ.</li>
+          <li>Resultant by components: add all x-components and all y-components separately, then R = √(R<sub>x</sub><sup>2</sup> + R<sub>y</sub><sup>2</sup>) and tan θ = R<sub>y</sub>/R<sub>x</sub>.</li>
+          <li>Relative velocity: velocity of A relative to B = velocity of A − velocity of B. Canoe over the ground = velocity through water + current; the current causes drift but does not alter crossing time.</li>
+          <li>Equilibrium: resultant force zero, so R<sub>x</sub> = 0 and R<sub>y</sub> = 0; three equilibrating forces form a closed triangle. The equilibrant is equal and opposite to the resultant.</li>
+        </ul>
+
+        <h2 id="key-terms">12.10 Key Terms</h2>
+        <div class="tw">
+          <table>
+            <thead><tr><th>Term</th><th>Meaning</th></tr></thead>
+            <tbody>
+              <tr><td>Scalar quantity</td><td>Quantity with magnitude only, e.g. mass, speed, energy.</td></tr>
+              <tr><td>Vector quantity</td><td>Quantity with magnitude and direction, e.g. velocity, force.</td></tr>
+              <tr><td>Magnitude</td><td>The size of a vector, without its direction; never negative.</td></tr>
+              <tr><td>Displacement</td><td>Straight-line change of position from start to finish, with direction.</td></tr>
+              <tr><td>Bearing</td><td>Direction as an angle measured clockwise from north, in three figures.</td></tr>
+              <tr><td>Resultant</td><td>Single vector with the same effect as two or more vectors combined.</td></tr>
+              <tr><td>Triangle law</td><td>Vectors head-to-tail; resultant closes the triangle.</td></tr>
+              <tr><td>Parallelogram law</td><td>Vectors from one point as adjacent sides; resultant is the diagonal.</td></tr>
+              <tr><td>Resolution</td><td>Splitting a vector into two perpendicular components.</td></tr>
+              <tr><td>Component</td><td>One of the perpendicular parts of a resolved vector: F<sub>x</sub> = F cos θ, F<sub>y</sub> = F sin θ.</td></tr>
+              <tr><td>Relative velocity</td><td>Velocity of one body as observed from another: <strong>v</strong><sub>A</sub> − <strong>v</strong><sub>B</sub>.</td></tr>
+              <tr><td>Equilibrium</td><td>State in which the resultant force is zero; R<sub>x</sub> = 0 and R<sub>y</sub> = 0.</td></tr>
+              <tr><td>Equilibrant</td><td>Single force equal and opposite to a resultant, producing equilibrium.</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+      <section class="side">
+        <div class="card" style="background:var(--t-yellow);box-shadow:none">
+          <div class="sec-h">
+            <h2>Practise this topic</h2>
+            <span class="tag soon">Coming soon</span>
+          </div>
+          <p style="margin:0">Topic learning activities are being developed. Use the chapter summary and key terms to consolidate the ideas covered in this lesson.</p>
+        </div>
+      </section>
+      <section class="card side">
+        <div class="sec-h">
+          <h2>Related calculators</h2>
+        </div>
+        <div class="ct"><a class="pop" data-name="force calculator" href="../../force-calculator.html"><span class="ic"><svg aria-hidden="true" class="i"><use href="#zap"/></svg></span><strong>Force Calculator</strong><small>Calculate force, mass, acceleration, weight, friction and spring force.</small></a><a class="pop" data-name="trigonometry calculator" href="../../trigonometry-calculator.html"><span class="ic"><svg aria-hidden="true" class="i"><use href="#zap"/></svg></span><strong>Trigonometry Calculator</strong><small>Work with triangles, sin, cos, tan and inverse trig for components and resultants.</small></a><a class="pop" data-name="speed distance and time calculator" href="../../speed-distance-time-calculator.html"><span class="ic"><svg aria-hidden="true" class="i"><use href="#zap"/></svg></span><strong>Speed, Distance and Time Calculator</strong><small>Calculate speed, distance and time step by step.</small></a></div>
+      </section>
+      <div class="pager"><a href="topic-11-fluids-at-rest-and-in-motion.html"><small>← Previous</small><strong>Fluids at Rest and in Motion</strong></a><a class="nx" href="topic-13-motion-2.html"><small>Next →</small><strong>Motion 2</strong></a></div>
+    </article>
+  </div>
+  <div class="foot wrap">
+    <div>
+      <a href="../../learn.html">Learn</a><a href="../../library.html">Library</a><a href="../../calculators.html">Calculators</a><a href="../../mathematics.html">Mathematics tools</a><a href="../../physics.html">Physics tools</a><a href="../../chemistry.html">Chemistry tools</a>
+    </div>
+    <div>
+      <a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy.html">Privacy</a><a href="../../terms.html">Terms</a>
+    </div>
+    <p>
+      © 2026 Phademy, Progress Hub Academy. Learn. Practise. Prepare. Progress.
+    </p>
+    <p class="disc">
+      Disclaimer: Phademy is an independent educational platform. We are not affiliated with, endorsed, or sponsored by JAMB, WAEC, NECO, or any official examination body. All practice materials are provided strictly for study and revision purposes.
+    </p>
+  </div>
+</main>
+<nav class="bnav" aria-label="Primary">
+  <a href="../../index.html"><svg class="i" aria-hidden="true"><use href="#home"/></svg><span>Home</span></a><a href="../../learn.html" aria-current="page"><svg class="i" aria-hidden="true"><use href="#learn"/></svg><span>Learn</span></a><a href="../../practise.html" class="mid"><span class="fab"><svg class="i" aria-hidden="true"><use href="#target"/></svg></span><span>Practise</span></a><a href="../../library.html"><svg class="i" aria-hidden="true"><use href="#lib"/></svg><span>Library</span></a><a href="../../calculators.html"><svg class="i" aria-hidden="true"><use href="#calc"/></svg><span>Calculators</span></a>
+</nav>
+<script src="../../consent.js?v=b6" defer></script>
+<script src="../../platform.js?v=b6" defer></script>
+</body>
+</html>
