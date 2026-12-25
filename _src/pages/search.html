@@ -1,0 +1,40 @@
+<!--phademy
+{
+ "output": "search.html",
+ "scripts": [
+  "consent.js?v=b6",
+  "platform.js?v=b6"
+ ],
+ "title": "Search | Phademy",
+ "description": "Search Phademy lessons, calculators and subjects.",
+ "canonical": "https://www.phademy.com/search.html",
+ "robots": "noindex,follow"
+}
+-->
+{{> platform-head}}
+<body data-page="search">
+{{> platform-icons}}
+<a class="skip" href="#main">Skip to content</a>
+<div id="rp"></div>
+<header class="hero slim">
+  <div class="wrap">
+{{> platform-topbar}}
+    <div class="ph">
+      <h1>Search</h1>
+      <p>Find lessons, calculators and subjects.</p>
+    </div>
+  </div>
+</header>
+{{> platform-drawer}}
+<main id="main">
+  <div class="wrap stack pull">
+    <section class="card"><input id="sq" class="sbox" type="search" placeholder="Search lessons, calculators, subjects" aria-label="Search" autocomplete="off" style="margin:0"></section>
+    <div class="filter" id="schips"></div>
+    <div id="sresults" aria-live="polite"></div>
+  </div>
+{{> platform-footer}}
+</main>
+{{> platform-bnav}}
+{{scripts}}
+</body>
+</html>

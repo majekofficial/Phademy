@@ -1,0 +1,393 @@
+{
+ "subject": "Mathematics",
+ "slug": "mathematics",
+ "icon": "sigma",
+ "blurb": "Number, algebra, geometry, trigonometry, statistics and calculus — organised by topic, in textbook order.",
+ "description": "Read Mathematics lessons organised by topic in textbook order, with worked examples, summaries and review questions with answers. Free on Phademy, no sign-up.",
+ "status": "PROVISIONAL order. Ibrahim will share the textbook topic list; reorder/rename areas and lessons here (src/topics/mathematics.json) and rerun src/build_subject_indexes.py + src/build.py. Lesson files/URLs do not change when order changes.",
+ "areas": [
+  {
+   "name": "Number and Algebra",
+   "lessons": [
+    {
+     "title": "Number Bases",
+     "file": "chapter-1-number-bases.html",
+     "level": "SS1",
+     "exams": [
+      "WAEC",
+      "NECO",
+      "UTME"
+     ],
+     "blurb": "Binary, octal and hexadecimal; converting and calculating in other bases"
+    },
+    {
+     "title": "Modular Arithmetic",
+     "file": "chapter-2-modular-arithmetic.html",
+     "level": "SS1",
+     "exams": [
+      "WAEC",
+      "NECO",
+      "UTME"
+     ],
+     "blurb": "Clock arithmetic, congruence and simple modular equations"
+    },
+    {
+     "title": "Indices and Standard Form",
+     "file": "chapter-3-indices-and-standard-form.html",
+     "level": "SS1",
+     "exams": [
+      "WAEC",
+      "NECO",
+      "UTME"
+     ],
+     "blurb": "Laws of indices and writing very large and small numbers"
+    },
+    {
+     "title": "Logarithms",
+     "file": "chapter-4-logarithms.html",
+     "level": "SS1",
+     "exams": [
+      "WAEC",
+      "NECO",
+      "UTME"
+     ],
+     "blurb": "Laws of logarithms and simple equations"
+    },
+    {
+     "title": "Surds",
+     "file": null,
+     "level": "SS2",
+     "exams": [
+      "WAEC",
+      "NECO",
+      "UTME"
+     ],
+     "blurb": "Simplifying surds and rationalising denominators"
+    },
+    {
+     "title": "Sets and Venn Diagrams",
+     "file": null,
+     "level": "SS1",
+     "exams": [
+      "WAEC",
+      "NECO",
+      "UTME"
+     ],
+     "blurb": "Set notation, subsets, union, intersection and word problems"
+    },
+    {
+     "title": "Algebraic Expressions and Factorisation",
+     "file": null,
+     "level": "SS1",
+     "exams": [
+      "WAEC",
+      "NECO",
+      "UTME"
+     ],
+     "blurb": "Expanding brackets, factorising and simplifying fractions"
+    },
+    {
+     "title": "Simple Equations and Inequalities",
+     "file": null,
+     "level": "SS1",
+     "exams": [
+      "WAEC",
+      "NECO",
+      "UTME"
+     ],
+     "blurb": "Linear equations, inequalities and number lines"
+    },
+    {
+     "title": "Change of Subject and Variation",
+     "file": null,
+     "level": "SS1",
+     "exams": [
+      "WAEC",
+      "NECO",
+      "UTME"
+     ],
+     "blurb": "Making a variable the subject; direct, inverse and joint variation"
+    },
+    {
+     "title": "Binary Operations",
+     "file": null,
+     "level": "SS1",
+     "exams": [
+      "WAEC",
+      "NECO",
+      "UTME"
+     ],
+     "blurb": "Closure, commutativity, associativity, identity and inverse"
+    },
+    {
+     "title": "Quadratic Equations",
+     "file": null,
+     "level": "SS2",
+     "exams": [
+      "WAEC",
+      "NECO",
+      "UTME"
+     ],
+     "blurb": "Factorisation, completing the square, formula, roots and graphs"
+    },
+    {
+     "title": "Simultaneous Equations and Linear Programming",
+     "file": null,
+     "level": "SS2",
+     "exams": [
+      "WAEC",
+      "NECO",
+      "UTME"
+     ],
+     "blurb": "Elimination, substitution and graphical inequalities"
+    },
+    {
+     "title": "Polynomials and the Remainder Theorem",
+     "file": null,
+     "level": "SS2",
+     "exams": [
+      "WAEC",
+      "NECO",
+      "UTME"
+     ],
+     "blurb": "Division of polynomials, factors and roots"
+    },
+    {
+     "title": "Sequences: Arithmetic and Geometric Progressions",
+     "file": null,
+     "level": "SS2",
+     "exams": [
+      "WAEC",
+      "NECO",
+      "UTME"
+     ],
+     "blurb": "nth terms and sums of AP and GP"
+    },
+    {
+     "title": "Matrices",
+     "file": null,
+     "level": "SS3",
+     "exams": [
+      "WAEC",
+      "NECO",
+      "UTME"
+     ],
+     "blurb": "Matrix arithmetic, determinants, inverses and transformations"
+    },
+    {
+     "title": "Percentages and Financial Arithmetic",
+     "file": null,
+     "level": "SS2",
+     "exams": [
+      "WAEC",
+      "NECO",
+      "UTME"
+     ],
+     "blurb": "Profit, discount, interest and depreciation"
+    }
+   ]
+  },
+  {
+   "name": "Geometry and Trigonometry",
+   "lessons": [
+    {
+     "title": "Mensuration: Perimeter, Area and Volume",
+     "file": null,
+     "level": "SS1",
+     "exams": [
+      "WAEC",
+      "NECO",
+      "UTME"
+     ],
+     "blurb": "Plane shapes, prisms, cylinders, cones and spheres"
+    },
+    {
+     "title": "Trigonometry: Ratios and Angles",
+     "file": null,
+     "level": "SS2",
+     "exams": [
+      "WAEC",
+      "NECO",
+      "UTME"
+     ],
+     "blurb": "Sine, cosine and tangent; angles of elevation and depression"
+    },
+    {
+     "title": "Sine and Cosine Rules, Bearings",
+     "file": null,
+     "level": "SS3",
+     "exams": [
+      "WAEC",
+      "NECO",
+      "UTME"
+     ],
+     "blurb": "Solving triangles and bearings"
+    },
+    {
+     "title": "Coordinate Geometry",
+     "file": null,
+     "level": "SS2",
+     "exams": [
+      "WAEC",
+      "NECO",
+      "UTME"
+     ],
+     "blurb": "Gradient, midpoint, distance and equations of straight lines"
+    },
+    {
+     "title": "Circle Geometry",
+     "file": null,
+     "level": "SS2",
+     "exams": [
+      "WAEC",
+      "NECO",
+      "UTME"
+     ],
+     "blurb": "Angles in circles, chords, tangents and cyclic quadrilaterals"
+    },
+    {
+     "title": "Longitude and Latitude",
+     "file": null,
+     "level": "SS3",
+     "exams": [
+      "WAEC",
+      "NECO",
+      "UTME"
+     ],
+     "blurb": "Distances on the earth and time differences"
+    },
+    {
+     "title": "Vectors",
+     "file": null,
+     "level": "SS3",
+     "exams": [
+      "WAEC",
+      "NECO",
+      "UTME"
+     ],
+     "blurb": "Vector addition, components and position vectors"
+    },
+    {
+     "title": "Transformation Geometry",
+     "file": null,
+     "level": "SS3",
+     "exams": [
+      "WAEC",
+      "NECO",
+      "UTME"
+     ],
+     "blurb": "Translation, reflection, rotation, enlargement and shear"
+    }
+   ]
+  },
+  {
+   "name": "Statistics and Probability",
+   "lessons": [
+    {
+     "title": "Data Presentation and Averages",
+     "file": null,
+     "level": "SS1",
+     "exams": [
+      "WAEC",
+      "NECO",
+      "UTME"
+     ],
+     "blurb": "Frequency tables, charts, mean, median and mode"
+    },
+    {
+     "title": "Grouped Data",
+     "file": null,
+     "level": "SS2",
+     "exams": [
+      "WAEC",
+      "NECO",
+      "UTME"
+     ],
+     "blurb": "Histograms, ogives, quartiles and percentiles"
+    },
+    {
+     "title": "Measures of Dispersion",
+     "file": null,
+     "level": "SS3",
+     "exams": [
+      "WAEC",
+      "NECO",
+      "UTME"
+     ],
+     "blurb": "Range, variance and standard deviation"
+    },
+    {
+     "title": "Probability",
+     "file": null,
+     "level": "SS2",
+     "exams": [
+      "WAEC",
+      "NECO",
+      "UTME"
+     ],
+     "blurb": "Sample spaces, combined and conditional events"
+    },
+    {
+     "title": "Permutations and Combinations",
+     "file": null,
+     "level": "SS3",
+     "exams": [
+      "WAEC",
+      "NECO",
+      "UTME"
+     ],
+     "blurb": "Counting arrangements and selections"
+    }
+   ]
+  },
+  {
+   "name": "Calculus and Examination Practice",
+   "lessons": [
+    {
+     "title": "Differentiation",
+     "file": null,
+     "level": "SS3",
+     "exams": [
+      "WAEC",
+      "NECO",
+      "UTME"
+     ],
+     "blurb": "Gradient of a curve, rules of differentiation and applications"
+    },
+    {
+     "title": "Integration",
+     "file": null,
+     "level": "SS3",
+     "exams": [
+      "WAEC",
+      "NECO",
+      "UTME"
+     ],
+     "blurb": "Indefinite and definite integrals; area under a curve"
+    },
+    {
+     "title": "Logic and Sets in Problem Solving",
+     "file": null,
+     "level": "SS3",
+     "exams": [
+      "WAEC",
+      "NECO",
+      "UTME"
+     ],
+     "blurb": "Statements, truth tables and set applications"
+    },
+    {
+     "title": "Examination Skills and Revision",
+     "file": null,
+     "level": "SS3",
+     "exams": [
+      "WAEC",
+      "NECO",
+      "UTME"
+     ],
+     "blurb": "WAEC, NECO and UTME strategy with mixed practice"
+    }
+   ]
+  }
+ ]
+}

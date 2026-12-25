@@ -1,0 +1,1029 @@
+{
+ "subject": "Chemistry",
+ "slug": "chemistry",
+ "icon": "flask",
+ "blurb": "Atoms, the mole, acids and bases, rates, equilibrium, electrolysis, organic chemistry and practical skills — in textbook topic order, Book One to Book Three.",
+ "description": "Read Chemistry lessons in textbook topic order (Book One, Book Two and Book Three) with worked examples, summaries and key terms. Free on Phademy, no sign-up.",
+ "intro": "Lessons follow <strong>textbook topic order</strong> — Book One (topics 1–9), Book Two (10–26) and Book Three (27–36) — not class levels. Class (SS1–SS3) and WAEC/NECO/UTME are shown as small tags on each topic. <strong>All 36 topics are live now.</strong> Where a topic is taught inside a combined lesson, the link takes you straight to that section.",
+ "source": "Ibrahim's textbook contents pages (Book One, Book Two, Book Three)",
+ "status": "APPLIED 2026-12-24: Ibrahim approved applying his textbook order. Hub generated from this file by _src/build_subject_indexes.py; lesson URLs unchanged; Phosphorus (22) and Chemistry of Earth & Space (36) lessons written and linked.",
+ "topics": [
+  {
+   "book": "Book One",
+   "existing": [
+    "chapter-1-introduction-to-chemistry-and-laboratory-practice.html"
+   ],
+   "match": "full",
+   "n": 1,
+   "subtopics": [
+    "Introduction",
+    "Chemistry in our Life",
+    "Scientific Method",
+    "Uses of Chemistry",
+    "Adverse Effects of Chemistry",
+    "Careers in Chemistry"
+   ],
+   "title": "Introduction to Chemistry",
+   "level": "SS1",
+   "exams": [
+    "WAEC",
+    "NECO",
+    "UTME"
+   ]
+  },
+  {
+   "book": "Book One",
+   "existing": [
+    "chapter-3-separation-and-purification-of-substances.html",
+    "chapter-4-elements-compounds-mixtures-symbols-and-formulae.html"
+   ],
+   "match": "full",
+   "n": 2,
+   "subtopics": [
+    "Matter",
+    "Properties of Matter",
+    "Types of Change",
+    "Elements, Compounds and Mixture",
+    "Separation Techniques",
+    "Pure and Impure Substances"
+   ],
+   "title": "Matter and Separation Techniques",
+   "level": "SS1",
+   "exams": [
+    "WAEC",
+    "NECO",
+    "UTME"
+   ]
+  },
+  {
+   "book": "Book One",
+   "existing": [
+    "chapter-2-nature-of-matter-and-the-kinetic-theory.html"
+   ],
+   "match": "full",
+   "n": 3,
+   "subtopics": [
+    "History of the Atom",
+    "Concept of Atoms, Molecules and Ions",
+    "Dalton's Atomic Theory",
+    "Modification of Dalton's Atomic Theory",
+    "Constituents of the Atom",
+    "The Arrangement of Electrons Around the Nucleus",
+    "Atomic Number and Mass Number",
+    "Isotopes",
+    "Relative Atomic Mass",
+    "Relative Molecular Mass",
+    "Mole",
+    "Percentage by Mass"
+   ],
+   "title": "Particulate Nature of Matter",
+   "level": "SS1",
+   "exams": [
+    "WAEC",
+    "NECO",
+    "UTME"
+   ]
+  },
+  {
+   "book": "Book One",
+   "existing": [
+    "chapter-4-elements-compounds-mixtures-symbols-and-formulae.html",
+    "chapter-12-stoichiometry-and-chemical-equations.html"
+   ],
+   "match": "full",
+   "n": 4,
+   "subtopics": [
+    "Chemical Symbols",
+    "Chemical Formulae",
+    "Writing Chemical Formulae",
+    "Naming of Compounds Using IUPAC Nomenclature",
+    "Empirical Formulae and Molecular Formulae",
+    "Law of Chemical Combination",
+    "Chemical Equation",
+    "Balancing of Equation",
+    "Calculations from Chemical Equations"
+   ],
+   "title": "Symbols, Formulae and Equations",
+   "level": "SS1",
+   "exams": [
+    "WAEC",
+    "NECO",
+    "UTME"
+   ]
+  },
+  {
+   "book": "Book One",
+   "existing": [
+    "chapter-5-atomic-structure.html",
+    "chapter-7-chemical-bonding.html"
+   ],
+   "match": "full",
+   "n": 5,
+   "subtopics": [
+    "Atomic Structure",
+    "Discovery of Electron",
+    "Discovery of Proton",
+    "Thomson's Atomic Model",
+    "Rutherford's Atomic Model",
+    "Discovery of Neutrons",
+    "The Four Quantum Numbers",
+    "Principles or Rules Governing the Filling of Electron into Orbital",
+    "Chemical Combination"
+   ],
+   "title": "Atomic Structure / Chemical Combination",
+   "level": "SS1",
+   "exams": [
+    "WAEC",
+    "NECO",
+    "UTME"
+   ]
+  },
+  {
+   "book": "Book One",
+   "existing": [
+    "chapter-13-the-gas-laws.html",
+    "chapter-2-nature-of-matter-and-the-kinetic-theory.html"
+   ],
+   "match": "full",
+   "n": 6,
+   "subtopics": [
+    "Kinetic Theory of Matter",
+    "States of Matter",
+    "Change of State",
+    "Phenomena Supporting Kinetic Theory",
+    "Study of Gases",
+    "Postulates of the Kinetic Theory of Gases",
+    "Gas Laws",
+    "Standard Temperature and Pressure",
+    "Boyle's Law",
+    "Charles' Law",
+    "General Gas Equation",
+    "Dalton's Law of Partial Pressure",
+    "Ideal Gas Equation",
+    "Gay Lussac's Law of Combining Volumes",
+    "Avogadro's Hypothesis",
+    "Avogadro's Number and the Mole Concept",
+    "Vapour Density of Gases",
+    "Graham's Law of Diffusion of Gases"
+   ],
+   "title": "Kinetic Theory of Matter and Gas Laws",
+   "level": "SS1",
+   "exams": [
+    "WAEC",
+    "NECO",
+    "UTME"
+   ]
+  },
+  {
+   "book": "Book One",
+   "existing": [
+    "chapter-14-acids-bases-and-salts.html"
+   ],
+   "match": "full",
+   "n": 7,
+   "subtopics": [
+    "Acids",
+    "Bases and Alkalis",
+    "Measurement of Acidity and Alkalinity",
+    "Salts",
+    "Water of Crystallization",
+    "Characteristics of Some Salts"
+   ],
+   "title": "Acid, Bases, Salts",
+   "level": "SS1",
+   "exams": [
+    "WAEC",
+    "NECO",
+    "UTME"
+   ]
+  },
+  {
+   "book": "Book One",
+   "existing": [
+    "chapter-23-non-metals-ii-halogens-carbon-and-the-noble-gases.html"
+   ],
+   "match": "partial",
+   "n": 8,
+   "subtopics": [
+    "Carbon",
+    "Allotropes of Carbon",
+    "Coal",
+    "Fuel Gases",
+    "Properties of Carbon",
+    "Oxides of Carbon",
+    "Trioxocarbonates",
+    "Carbon Cycle"
+   ],
+   "title": "Carbon and Its Compounds",
+   "anchors": {
+    "chapter-23-non-metals-ii-halogens-carbon-and-the-noble-gases.html": "carbon-and-its-allotropes"
+   },
+   "level": "SS1",
+   "exams": [
+    "WAEC",
+    "NECO",
+    "UTME"
+   ]
+  },
+  {
+   "book": "Book One",
+   "existing": [
+    "chapter-34-chemistry-in-industry-practical-chemistry-and-examination-skills.html"
+   ],
+   "match": "partial",
+   "n": 9,
+   "subtopics": [
+    "Industrial Chemistry",
+    "Raw Materials for Chemical Industry",
+    "Divisions of Chemical Industry",
+    "Importance of Industrial Chemistry in Nigeria"
+   ],
+   "title": "Industrial Chemistry",
+   "anchors": {
+    "chapter-34-chemistry-in-industry-practical-chemistry-and-examination-skills.html": "factors-affecting-the-location-of-a-chemical-industry"
+   },
+   "level": "SS1",
+   "exams": [
+    "WAEC",
+    "NECO",
+    "UTME"
+   ]
+  },
+  {
+   "book": "Book Two",
+   "existing": [
+    "chapter-6-the-periodic-table-and-periodicity.html"
+   ],
+   "match": "full",
+   "n": 10,
+   "subtopics": [
+    "Periodic Table",
+    "Periodic Law",
+    "Electronic Configuration of Elements in the Periodic Table",
+    "Metals, Non-Metals and Periodic Table",
+    "Atomic Properties and Periodicity",
+    "Families of Elements",
+    "Diagonal Relationship",
+    "Lanthanides",
+    "Actinides and the Artificial Elements"
+   ],
+   "title": "Periodic Table",
+   "level": "SS2",
+   "exams": [
+    "WAEC",
+    "NECO",
+    "UTME"
+   ]
+  },
+  {
+   "book": "Book Two",
+   "existing": [
+    "chapter-20-rates-of-chemical-reactions.html"
+   ],
+   "match": "full",
+   "n": 11,
+   "subtopics": [
+    "Rates of Chemical Reactions",
+    "Collision Theory",
+    "Factors Affecting Rate of Chemical Reactions"
+   ],
+   "title": "Rates of Chemical Reactions",
+   "level": "SS2",
+   "exams": [
+    "WAEC",
+    "NECO",
+    "UTME"
+   ]
+  },
+  {
+   "book": "Book Two",
+   "existing": [
+    "chapter-19-energy-changes-in-chemical-reactions.html"
+   ],
+   "match": "full",
+   "n": 12,
+   "subtopics": [
+    "Energy and Chemical Reaction",
+    "Heat Content and Heat of Reaction",
+    "Exothermic and Endothermic Reaction",
+    "Standard Conditions for Energy Changes",
+    "Types of Heat Change in Chemical Reaction",
+    "Calculations Involving Heat of Reaction",
+    "Spontaneous Reaction",
+    "Standard Free Energy of Formation"
+   ],
+   "title": "Energy and Chemical Reaction",
+   "level": "SS2",
+   "exams": [
+    "WAEC",
+    "NECO",
+    "UTME"
+   ]
+  },
+  {
+   "book": "Book Two",
+   "existing": [
+    "chapter-21-chemical-equilibrium.html"
+   ],
+   "match": "full",
+   "n": 13,
+   "subtopics": [
+    "Chemical Equilibrium",
+    "Equilibrium in Reversible Reaction",
+    "Equilibrium Constant",
+    "Writing Equilibrium Constant as Calculations",
+    "Le Chatelier's Principle",
+    "Factors Affecting Equilibrium",
+    "Equilibrium Constant, Free Energy and Electrode Potentials",
+    "Industrial Application of Chemical Equilibrium",
+    "Acid-Base Equilibrium"
+   ],
+   "title": "Chemical Equilibrium",
+   "level": "SS2",
+   "exams": [
+    "WAEC",
+    "NECO",
+    "UTME"
+   ]
+  },
+  {
+   "book": "Book Two",
+   "existing": [
+    "chapter-11-the-mole-concept-and-chemical-calculations.html",
+    "chapter-12-stoichiometry-and-chemical-equations.html"
+   ],
+   "match": "full",
+   "n": 14,
+   "subtopics": [
+    "Mass and Volume Relationship",
+    "Stoichiometry of Chemical Reaction",
+    "Avogadro's Number",
+    "Calculations Involving Equations",
+    "Calculations Involving Masses",
+    "Calculations Involving Gas Volume"
+   ],
+   "title": "Mass and Volume Relationship",
+   "level": "SS2",
+   "exams": [
+    "WAEC",
+    "NECO",
+    "UTME"
+   ]
+  },
+  {
+   "book": "Book Two",
+   "existing": [
+    "chapter-9-water-and-hydrogen.html",
+    "chapter-10-solutions-solubility-and-colloids.html"
+   ],
+   "match": "full",
+   "n": 15,
+   "subtopics": [
+    "Water",
+    "Types of Water",
+    "Hardness of Water",
+    "Types of Hardness",
+    "Unique Properties of Water",
+    "Water Pollution",
+    "Control of Water Pollution",
+    "Solutions",
+    "Suspension",
+    "Colloids",
+    "Solubility",
+    "Solubility of Gases"
+   ],
+   "title": "Water, Solution and Solubility",
+   "level": "SS2",
+   "exams": [
+    "WAEC",
+    "NECO",
+    "UTME"
+   ]
+  },
+  {
+   "book": "Book Two",
+   "existing": [
+    "chapter-8-air-oxygen-and-combustion.html",
+    "chapter-33-environmental-chemistry-and-radioactivity.html"
+   ],
+   "match": "full",
+   "n": 16,
+   "subtopics": [
+    "Composition of Air",
+    "Atmospheric Oxygen",
+    "Combustion of Substances in Air",
+    "Flames",
+    "Corrosion of Metals",
+    "Atmospheric Nitrogen",
+    "Atmospheric Carbon (IV) Oxide",
+    "The Noble Gases",
+    "Water Vapour",
+    "Dissolved Air",
+    "Air Pollution"
+   ],
+   "title": "Air and Air Pollution",
+   "level": "SS2",
+   "exams": [
+    "WAEC",
+    "NECO",
+    "UTME"
+   ]
+  },
+  {
+   "book": "Book Two",
+   "existing": [
+    "chapter-9-water-and-hydrogen.html"
+   ],
+   "match": "partial",
+   "n": 17,
+   "subtopics": [
+    "Hydrogen",
+    "Position of Hydrogen in the Periodic Table",
+    "Isotopes of Hydrogen",
+    "Hydrides"
+   ],
+   "title": "Hydrogen and Its Compounds",
+   "anchors": {
+    "chapter-9-water-and-hydrogen.html": "hydrogen"
+   },
+   "level": "SS2",
+   "exams": [
+    "WAEC",
+    "NECO",
+    "UTME"
+   ]
+  },
+  {
+   "book": "Book Two",
+   "existing": [
+    "chapter-8-air-oxygen-and-combustion.html"
+   ],
+   "match": "partial",
+   "n": 18,
+   "subtopics": [
+    "Oxygen",
+    "Bonding Capacity of Oxygen",
+    "Laboratory Preparation of Oxygen",
+    "Industrial Preparation of Oxygen",
+    "Uses of Oxygen",
+    "Oxides",
+    "Ozone"
+   ],
+   "title": "Oxygen and Its Compounds",
+   "anchors": {
+    "chapter-8-air-oxygen-and-combustion.html": "laboratory-preparation-of-oxygen"
+   },
+   "level": "SS2",
+   "exams": [
+    "WAEC",
+    "NECO",
+    "UTME"
+   ]
+  },
+  {
+   "book": "Book Two",
+   "existing": [
+    "chapter-23-non-metals-ii-halogens-carbon-and-the-noble-gases.html"
+   ],
+   "match": "partial",
+   "n": 19,
+   "subtopics": [
+    "Halogen as an Element",
+    "Electronic Configuration and Properties of Halogens",
+    "Fluorine",
+    "Chlorine",
+    "Hydrogen Chloride",
+    "Hydrochloric Acid",
+    "Chlorides",
+    "Bromine",
+    "Iodine",
+    "Comparing the Properties of Chlorine, Bromine and Iodine"
+   ],
+   "title": "The Halogens",
+   "anchors": {
+    "chapter-23-non-metals-ii-halogens-carbon-and-the-noble-gases.html": "the-halogens-compared-tests-for-halide-ions"
+   },
+   "level": "SS2",
+   "exams": [
+    "WAEC",
+    "NECO",
+    "UTME"
+   ]
+  },
+  {
+   "book": "Book Two",
+   "existing": [
+    "chapter-22-non-metals-i-nitrogen-sulphur-and-their-compounds.html"
+   ],
+   "match": "partial",
+   "n": 20,
+   "subtopics": [
+    "Nitrogen as an Element",
+    "Facts about Nitrogen",
+    "Laboratory Preparation of Nitrogen",
+    "Industrial Preparation of Nitrogen",
+    "Ammonia",
+    "Ammonia Salts",
+    "Oxides of Nitrogen",
+    "Trioxonitrate (V) Acid",
+    "Trioxonitrates (V) Salts",
+    "Nitrogen Cycle"
+   ],
+   "title": "Nitrogen and Its Compounds",
+   "anchors": {
+    "chapter-22-non-metals-i-nitrogen-sulphur-and-their-compounds.html": "nitrogen"
+   },
+   "level": "SS2",
+   "exams": [
+    "WAEC",
+    "NECO",
+    "UTME"
+   ]
+  },
+  {
+   "book": "Book Two",
+   "existing": [
+    "chapter-22-non-metals-i-nitrogen-sulphur-and-their-compounds.html"
+   ],
+   "match": "partial",
+   "n": 21,
+   "subtopics": [
+    "Sulphur as an Element",
+    "Extraction of Sulphur",
+    "Allotropes of Sulphur",
+    "Compounds of Sulphur",
+    "Sulphides",
+    "Sulphur (IV) Oxide",
+    "Sulphur (VI) Oxide",
+    "Trioxosulphate (IV) Acid",
+    "Trioxosulphate (IV) Compounds",
+    "Tetraoxosulphate (VI) Acid",
+    "Tetraoxosulphate (VI) Compounds"
+   ],
+   "title": "Sulphur and Its Compounds",
+   "anchors": {
+    "chapter-22-non-metals-i-nitrogen-sulphur-and-their-compounds.html": "sulphur"
+   },
+   "level": "SS2",
+   "exams": [
+    "WAEC",
+    "NECO",
+    "UTME"
+   ]
+  },
+  {
+   "book": "Book Two",
+   "existing": [
+    "topic-22-phosphorus-and-its-compounds.html"
+   ],
+   "match": "full",
+   "n": 22,
+   "subtopics": [
+    "Phosphorus as an Element",
+    "Allotropes of Phosphorus",
+    "Chemical Properties of Phosphorus",
+    "Uses of Phosphorus",
+    "Phosphine",
+    "Phosphorus (III) Chloride",
+    "Phosphorus (V) Chloride",
+    "Phosphorus (III) Oxide",
+    "Phosphorus (V) Oxide",
+    "Trioxophosphate (III) Acid",
+    "Tetraoxophosphate (V) Acid"
+   ],
+   "title": "Phosphorus and Its Compounds",
+   "level": "SS2",
+   "exams": [
+    "WAEC",
+    "NECO",
+    "UTME"
+   ]
+  },
+  {
+   "book": "Book Two",
+   "existing": [
+    "chapter-23-non-metals-ii-halogens-carbon-and-the-noble-gases.html"
+   ],
+   "match": "partial",
+   "n": 23,
+   "subtopics": [
+    "Silicon as an Element",
+    "Preparation of Silicon",
+    "Properties of Silicon",
+    "Uses of Silicon",
+    "Compounds of Silicon",
+    "Glass",
+    "Clay"
+   ],
+   "title": "Silicon and Its Compound",
+   "anchors": {
+    "chapter-23-non-metals-ii-halogens-carbon-and-the-noble-gases.html": "silicon-and-phosphorus"
+   },
+   "level": "SS2",
+   "exams": [
+    "WAEC",
+    "NECO",
+    "UTME"
+   ]
+  },
+  {
+   "book": "Book Two",
+   "existing": [
+    "chapter-16-oxidation-and-reduction.html"
+   ],
+   "match": "full",
+   "n": 24,
+   "subtopics": [
+    "Types of Reaction",
+    "Combination",
+    "Decomposition",
+    "Double Decomposition",
+    "Displacement",
+    "Catalytic Reaction",
+    "Characteristics of a Catalyst",
+    "Types of Catalyst",
+    "Enzymes",
+    "Reversible Reaction",
+    "Thermal Dissociation",
+    "Oxidation and Reduction",
+    "Electron Transfer in Redox Reaction",
+    "Determination of Oxidation Number",
+    "Summary of Definitions for Oxidation and Reduction, Oxidising and Reducing Agent",
+    "Balancing Redox Equation"
+   ],
+   "title": "Types of Reactions (Redox)",
+   "level": "SS2",
+   "exams": [
+    "WAEC",
+    "NECO",
+    "UTME"
+   ]
+  },
+  {
+   "book": "Book Two",
+   "existing": [
+    "chapter-17-electrolysis.html",
+    "chapter-18-electrochemical-cells.html"
+   ],
+   "match": "full",
+   "n": 25,
+   "subtopics": [
+    "Introduction",
+    "Meaning of Electrolysis",
+    "Ionic Theory",
+    "Conductors and Electrolytes",
+    "Non-Electrolytes and Insulators",
+    "Selective or Preferential Discharge of Ions During Electrolysis",
+    "Electrolysis of Some Common Electrolytes",
+    "Laws of Electrolysis",
+    "Uses of Electrolysis",
+    "Extraction and Purification of Metals",
+    "Electrode Potential",
+    "The E.M.F. of a Cell",
+    "Electrochemical Cells",
+    "Recharging Process",
+    "Limitations of the Electrochemical Series",
+    "Corrosion as an Electrochemical Process"
+   ],
+   "title": "Electrolysis",
+   "level": "SS2",
+   "exams": [
+    "WAEC",
+    "NECO",
+    "UTME"
+   ]
+  },
+  {
+   "book": "Book Two",
+   "existing": [
+    "chapter-27-introduction-to-organic-chemistry-and-the-alkanes.html",
+    "chapter-28-alkenes-and-alkynes.html",
+    "chapter-29-aromatic-hydrocarbons-and-alkanols.html"
+   ],
+   "match": "full",
+   "n": 26,
+   "subtopics": [
+    "Introduction",
+    "Unique Characteristics of Organic Compounds",
+    "Hybridization in Carbon Atoms",
+    "Homologous Series",
+    "Saturated and Unsaturated Compound",
+    "Formulae of Organic Compounds",
+    "IUPAC Nomenclature of Organic Compounds",
+    "Isomerism",
+    "Classification of Organic Compounds",
+    "Hydrocarbons",
+    "Petrochemicals",
+    "Conservation of Petroleum",
+    "Alkanes",
+    "Alkenes",
+    "Alkynes",
+    "Aromatic Hydrocarbon",
+    "Alkanols"
+   ],
+   "title": "Organic Chemistry 1",
+   "level": "SS2",
+   "exams": [
+    "WAEC",
+    "NECO",
+    "UTME"
+   ]
+  },
+  {
+   "book": "Book Three",
+   "existing": [
+    "chapter-15-volumetric-analysis.html",
+    "chapter-26-qualitative-analysis.html"
+   ],
+   "match": "full",
+   "n": 27,
+   "subtopics": [
+    "Introduction",
+    "Titration",
+    "Standard Solution",
+    "Purity of Substances",
+    "Qualitative Analysis"
+   ],
+   "title": "Volumetric and Qualitative Analysis",
+   "level": "SS3",
+   "exams": [
+    "WAEC",
+    "NECO",
+    "UTME"
+   ]
+  },
+  {
+   "book": "Book Three",
+   "existing": [
+    "chapter-32-polymers-and-petroleum.html"
+   ],
+   "match": "partial",
+   "n": 28,
+   "subtopics": [
+    "Hydrocarbons",
+    "Crude Oil",
+    "Exploration of Crude Oil",
+    "Fractional Distillation of Crude Oil",
+    "Cracking and Reforming",
+    "Octane Number or Rating"
+   ],
+   "title": "Hydrocarbons and Crude Oil",
+   "anchors": {
+    "chapter-32-polymers-and-petroleum.html": "petroleum-crude-oil"
+   },
+   "level": "SS3",
+   "exams": [
+    "WAEC",
+    "NECO",
+    "UTME"
+   ]
+  },
+  {
+   "book": "Book Three",
+   "existing": [
+    "chapter-24-metals-properties-reactivity-and-extraction.html",
+    "chapter-25-metals-and-their-compounds.html"
+   ],
+   "match": "full",
+   "n": 29,
+   "subtopics": [
+    "Metals and Its Compounds",
+    "Physical Properties of Metals",
+    "Chemical Properties of Metals",
+    "Activity Series and the Electrochemical Series",
+    "Principles of Metal Extraction",
+    "Alkali Metals (Group 1 Elements)",
+    "Sodium",
+    "Compounds of Sodium",
+    "Alkaline Earth Metals (Group II Elements)",
+    "Calcium",
+    "Compounds of Calcium",
+    "Magnesium",
+    "Compounds of Magnesium",
+    "Group III Element",
+    "Extraction of Aluminium",
+    "Compounds of Aluminium",
+    "Group IV Elements",
+    "Tin",
+    "Compounds of Tin",
+    "Lead",
+    "Compounds of Lead"
+   ],
+   "title": "Metals and Its Compounds I",
+   "level": "SS3",
+   "exams": [
+    "WAEC",
+    "NECO",
+    "UTME"
+   ]
+  },
+  {
+   "book": "Book Three",
+   "existing": [
+    "chapter-24-metals-properties-reactivity-and-extraction.html",
+    "chapter-25-metals-and-their-compounds.html"
+   ],
+   "match": "full",
+   "n": 30,
+   "subtopics": [
+    "Transition Metals",
+    "Iron",
+    "Compounds of Iron",
+    "Copper",
+    "Compounds of Copper",
+    "Zinc",
+    "Compounds of Zinc",
+    "Alloys",
+    "Steel Making Process"
+   ],
+   "title": "Metals and Its Compound 2",
+   "level": "SS3",
+   "exams": [
+    "WAEC",
+    "NECO",
+    "UTME"
+   ]
+  },
+  {
+   "book": "Book Three",
+   "existing": [
+    "chapter-30-alkanoic-acids-esters-alkanals-and-alkanones.html",
+    "chapter-31-fats-oils-soaps-carbohydrates-and-proteins.html",
+    "chapter-32-polymers-and-petroleum.html"
+   ],
+   "match": "full",
+   "n": 31,
+   "subtopics": [
+    "Alkanoic Acid",
+    "Alkanoates / Esters",
+    "Fats and Oils",
+    "Alkanals and Alkanones",
+    "Amines",
+    "Amides",
+    "Amino Acids",
+    "Carbohydrates",
+    "Proteins",
+    "Polymers"
+   ],
+   "title": "Organic Chemistry 2",
+   "level": "SS3",
+   "exams": [
+    "WAEC",
+    "NECO",
+    "UTME"
+   ]
+  },
+  {
+   "book": "Book Three",
+   "existing": [
+    "chapter-33-environmental-chemistry-and-radioactivity.html",
+    "chapter-34-chemistry-in-industry-practical-chemistry-and-examination-skills.html"
+   ],
+   "match": "partial",
+   "n": 32,
+   "subtopics": [
+    "Introduction",
+    "Disadvantages of Chemistry as Applied to the Environment",
+    "Implications of Wrong Application of Chemistry",
+    "Role of Government in Preventing Chemical Degradation"
+   ],
+   "title": "Ethical, Legal and Social Issues",
+   "anchors": {
+    "chapter-33-environmental-chemistry-and-radioactivity.html": "air-pollution",
+    "chapter-34-chemistry-in-industry-practical-chemistry-and-examination-skills.html": "know-the-examination"
+   },
+   "level": "SS3",
+   "exams": [
+    "WAEC",
+    "NECO",
+    "UTME"
+   ]
+  },
+  {
+   "book": "Book Three",
+   "existing": [
+    "chapter-5-atomic-structure.html"
+   ],
+   "match": "partial",
+   "n": 33,
+   "subtopics": [
+    "Atomic Structure",
+    "Electronic Structure of an Atom",
+    "The Dual Nature of Light",
+    "Atomic Spectra",
+    "The Hydrogen Spectrum",
+    "Bohr's Model of the Atom",
+    "Quantum Numbers"
+   ],
+   "title": "Orbitals and Electronic Structure of Atom",
+   "anchors": {
+    "chapter-5-atomic-structure.html": "electron-arrangement-electronic-configuration"
+   },
+   "level": "SS3",
+   "exams": [
+    "WAEC",
+    "NECO",
+    "UTME"
+   ]
+  },
+  {
+   "book": "Book Three",
+   "existing": [
+    "chapter-33-environmental-chemistry-and-radioactivity.html"
+   ],
+   "match": "partial",
+   "n": 34,
+   "subtopics": [
+    "Introduction",
+    "Radioactivity",
+    "Types of Radioactivity",
+    "Detection of Nuclear Radiation",
+    "Radioactive Changes",
+    "Radioactive Decay Series",
+    "Rate of Radioactive Decay",
+    "Nuclear Stability and Radioactive Decay",
+    "Nuclear Reactions",
+    "Uses of Radioisotopes",
+    "Nuclear Energy",
+    "Biological Effect of Radiation"
+   ],
+   "title": "Nuclear Chemistry and Radioactivity",
+   "anchors": {
+    "chapter-33-environmental-chemistry-and-radioactivity.html": "radioactivity"
+   },
+   "level": "SS3",
+   "exams": [
+    "WAEC",
+    "NECO",
+    "UTME"
+   ]
+  },
+  {
+   "book": "Book Three",
+   "existing": [
+    "chapter-7-chemical-bonding.html"
+   ],
+   "match": "partial",
+   "n": 35,
+   "subtopics": [
+    "Chemical Bonding",
+    "Atomic Properties and Periodicity",
+    "Energy Involved in Chemical Bonding",
+    "Hybridisation",
+    "Shapes of Simple Molecules",
+    "Properties and Structure of Solids"
+   ],
+   "title": "Chemical Bonding",
+   "anchors": {
+    "chapter-7-chemical-bonding.html": "why-atoms-form-bonds"
+   },
+   "level": "SS3",
+   "exams": [
+    "WAEC",
+    "NECO",
+    "UTME"
+   ]
+  },
+  {
+   "book": "Book Three",
+   "existing": [
+    "topic-36-chemistry-of-earth-and-space.html"
+   ],
+   "match": "full",
+   "n": 36,
+   "subtopics": [
+    "Earth",
+    "Age of Earth",
+    "Structure of Earth",
+    "Application of Spectroscopy to the Study of Planets and Stars",
+    "The Solar System",
+    "Space Exploration"
+   ],
+   "title": "Chemistry of Earth & Space",
+   "level": "SS3",
+   "exams": [
+    "WAEC",
+    "NECO",
+    "UTME"
+   ]
+  }
+ ],
+ "extras": [
+  {
+   "existing": [
+    "chapter-34-chemistry-in-industry-practical-chemistry-and-examination-skills.html"
+   ],
+   "match": "partial",
+   "note": "Listed after topic 36 in the textbook, before Answers.",
+   "title": "Practicals and Alternative to Practicals",
+   "anchors": {
+    "chapter-34-chemistry-in-industry-practical-chemistry-and-examination-skills.html": "general-laboratory-skills"
+   },
+   "level": "SS3",
+   "exams": [
+    "WAEC",
+    "NECO"
+   ]
+  }
+ ]
+}
