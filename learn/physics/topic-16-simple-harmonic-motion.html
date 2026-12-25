@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="en" data-root="../../">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <script>try{var t=localStorage.getItem("theme")||(matchMedia("(prefers-color-scheme:dark)").matches?"dark":"light");document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
+  <title>Simple Harmonic Motion (S.H.M): Physics SS2 Notes | Phademy</title>
+  <meta name="description" content="Oscillation, amplitude, period and frequency, the defining equation a = −ω²x, displacement, velocity, acceleration and energy in S.H.M, the simple pendulum, mass on a spring, determination of g, resonance and damping, with worked examples.">
+  <meta name="robots" content="index,follow">
+  <meta name="theme-color" content="#0A4A50">
+  <link rel="canonical" href="https://www.phademy.com/learn/physics/topic-16-simple-harmonic-motion.html">
+  <link rel="icon" href="../../phademy-icon-192.png?v=2">
+  <link rel="apple-touch-icon" href="../../phademy-icon-192.png?v=2">
+  <link rel="manifest" href="../../manifest.webmanifest">
+  <meta property="og:site_name" content="Phademy (Progress Hub Academy)">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Simple Harmonic Motion (S.H.M): Physics SS2 Notes | Phademy">
+  <meta property="og:description" content="Oscillation, amplitude, period and frequency, the defining equation a = −ω²x, displacement, velocity, acceleration and energy in S.H.M, the simple pendulum, mass on a spring, determination of g, resonance and damping, with worked examples.">
+  <meta property="og:url" content="https://www.phademy.com/learn/physics/topic-16-simple-harmonic-motion.html">
+  <meta property="og:image" content="https://www.phademy.com/phademy-og.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../platform.css?v=b9">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "LearningResource", "name": "Simple Harmonic Motion (S.H.M)", "description": "Oscillation, amplitude, period and frequency, the defining equation a = −ω²x, displacement, velocity, acceleration and energy in S.H.M, the simple pendulum, mass on a spring, determination of g, resonance and damping, with worked examples.", "url": "https://www.phademy.com/learn/physics/topic-16-simple-harmonic-motion.html", "inLanguage": "en", "educationalLevel": "Senior Secondary School SS2", "about": "Physics", "isPartOf": {"@type": "Course", "name": "Physics by topic", "url": "https://www.phademy.com/learn/physics/", "provider": {"@type": "Organization", "name": "Progress Hub Academy (Phademy)", "url": "https://www.phademy.com/"}}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.phademy.com/"}, {"@type": "ListItem", "position": 2, "name": "Learn", "item": "https://www.phademy.com/learn.html"}, {"@type": "ListItem", "position": 3, "name": "Physics", "item": "https://www.phademy.com/learn/physics/"}, {"@type": "ListItem", "position": 4, "name": "Simple Harmonic Motion (S.H.M)", "item": "https://www.phademy.com/learn/physics/topic-16-simple-harmonic-motion.html"}]}]}</script>
+</head>
+<body data-page="chapter" data-u="learn/physics/topic-16-simple-harmonic-motion.html" data-t="Simple Harmonic Motion (S.H.M)" data-s="Physics" data-c="SS2">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+  <symbol id="home" viewBox="0 0 24 24"><path d="M3 11l9-8 9 8v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></symbol>
+  <symbol id="learn" viewBox="0 0 24 24"><path d="M4 5a2 2 0 0 1 2-2h13v15H6a2 2 0 0 0-2 2z"/><path d="M4 20a2 2 0 0 0 2 1h13v-3"/><path d="M9 8h6"/></symbol>
+  <symbol id="target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></symbol>
+  <symbol id="lib" viewBox="0 0 24 24"><path d="M5 4h3v16H5zM10 4h3v16h-3z"/><path d="M15.5 5.5l3-.8 3.2 15-3 .8z"/></symbol>
+  <symbol id="calc" viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="2.5"/><path d="M8 7h8M8.5 12h.01M12 12h.01M15.5 12h.01M8.5 16h.01M12 16h.01M15.5 16h.01"/></symbol>
+  <symbol id="cal" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/></symbol>
+  <symbol id="search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></symbol>
+  <symbol id="menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+  <symbol id="x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+  <symbol id="spark" viewBox="0 0 24 24"><path d="M12 3l2 6 6 2-6 2-2 6-2-6-6-2 6-2z"/></symbol>
+  <symbol id="chev" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></symbol>
+  <symbol id="moon" viewBox="0 0 24 24"><path d="M20 14a8 8 0 1 1-10-10 7 7 0 0 0 10 10z"/></symbol>
+  <symbol id="info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></symbol>
+  <symbol id="mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M3 8l9 6 9-6"/></symbol>
+  <symbol id="doc" viewBox="0 0 24 24"><path d="M6 3h9l4 4v14H6z"/><path d="M14 3v5h5M9 13h7M9 17h7"/></symbol>
+  <symbol id="lock" viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="10" rx="2.5"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></symbol>
+  <symbol id="ok" viewBox="0 0 24 24"><path d="M5 12l5 5 9-10"/></symbol>
+  <symbol id="sigma" viewBox="0 0 24 24"><path d="M18 5H6l6 7-6 7h12"/></symbol>
+  <symbol id="flask" viewBox="0 0 24 24"><path d="M9 3h6M10 3v6l-5 9a2 2 0 0 0 2 3h10a2 2 0 0 0 2-3l-5-9V3M8 14h8"/></symbol>
+  <symbol id="pen" viewBox="0 0 24 24"><path d="M4 20l4-1 11-11-3-3L5 16z"/><path d="M14 6l3 3"/></symbol>
+  <symbol id="leaf" viewBox="0 0 24 24"><path d="M5 19C5 10 10 5 20 5c0 10-5 15-14 15M5 19l8-8"/></symbol>
+  <symbol id="zap" viewBox="0 0 24 24"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></symbol>
+  <symbol id="user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></symbol>
+  <symbol id="users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0M16 4.5a3.5 3.5 0 0 1 0 7M18 14a6 6 0 0 1 3.5 6"/></symbol>
+</defs></svg>
+<a class="skip" href="#main">Skip to content</a>
+<div id="rp"></div>
+<header class="hero slim">
+  <div class="wrap">
+    <div class="topbar">
+      <button class="iconbtn menubtn" id="openMenu" aria-label="Open menu" aria-expanded="false"><svg class="i" aria-hidden="true"><use href="#menu"/></svg></button>
+<a class="logo" href="../../index.html" aria-label="Phademy home"><b>P</b>Phademy</a>
+      <nav class="dnav" aria-label="Main">
+        <a href="../../index.html">Home</a><a href="../../learn.html" aria-current="page">Learn</a><a href="../../practise.html">Practise</a><a href="../../library.html">Library</a><a href="../../calculators.html">Calculators</a>
+      </nav>
+      <span class="sp"></span>
+<a class="iconbtn" href="../../search.html" aria-label="Search"><svg class="i" aria-hidden="true"><use href="#search"/></svg></a><a class="iconbtn" href="../../account.html" aria-label="Account"><svg class="i" aria-hidden="true"><use href="#user"/></svg></a><button class="iconbtn" data-theme-toggle aria-label="Switch light or dark mode"><svg class="i" aria-hidden="true"><use href="#moon"/></svg></button>
+    </div>
+    <div class="ph">
+      <div class="crumbs"><a href="../../index.html">Home</a> / <a href="../../learn.html">Learn</a> / <a href="index.html">Physics</a> / Topic 16</div>
+      <h1>Simple Harmonic Motion (S.H.M)</h1>
+      <p>Physics · Topic 16 · Book Two · SS2 · WAEC · NECO · UTME</p>
+    </div>
+  </div>
+</header>
+<div class="ov">
+</div>
+<aside class="drawer" aria-label="Menu">
+  <div class="head">
+    <span class="logo"><b>P</b>Phademy</span><button id="closeMenu" aria-label="Close menu"><svg class="i" aria-hidden="true"><use href="#x"/></svg></button>
+  </div>
+  <a class="dl" href="../../index.html"><span class="ic"><svg class="i" aria-hidden="true"><use href="#home"/></svg></span>Home<svg class="i chev" aria-hidden="true"><use href="#chev"/></svg></a><a class="dl" href="../../learn.html"><span class="ic"><svg class="i" aria-hidden="true"><use href="#learn"/></svg></span>Learn<svg class="i chev" aria-hidden="true"><use href="#chev"/></svg></a><a class="dl" href="../../practise.html"><span class="ic"><svg class="i" aria-hidden="true"><use href="#target"/></svg></span>Practise<svg class="i chev" aria-hidden="true"><use href="#chev"/></svg></a><a class="dl" href="../../library.html"><span class="ic"><svg class="i" aria-hidden="true"><use href="#lib"/></svg></span>Library<svg class="i chev" aria-hidden="true"><use href="#chev"/></svg></a><a class="dl" href="../../calculators.html"><span class="ic"><svg class="i" aria-hidden="true"><use href="#calc"/></svg></span>Calculators<svg class="i chev" aria-hidden="true"><use href="#chev"/></svg></a><a class="dl" href="../../planner.html"><span class="ic"><svg class="i" aria-hidden="true"><use href="#cal"/></svg></span>Study Planner<svg class="i chev" aria-hidden="true"><use href="#chev"/></svg></a><a class="dl" href="../../account.html"><span class="ic"><svg class="i" aria-hidden="true"><use href="#user"/></svg></span>Account<svg class="i chev" aria-hidden="true"><use href="#chev"/></svg></a><a class="dl" href="../../about.html"><span class="ic"><svg class="i" aria-hidden="true"><use href="#info"/></svg></span>About<svg class="i chev" aria-hidden="true"><use href="#chev"/></svg></a><a class="dl" href="../../contact.html"><span class="ic"><svg class="i" aria-hidden="true"><use href="#mail"/></svg></span>Contact<svg class="i chev" aria-hidden="true"><use href="#chev"/></svg></a><a class="dl" href="../../privacy.html"><span class="ic"><svg class="i" aria-hidden="true"><use href="#lock"/></svg></span>Privacy<svg class="i chev" aria-hidden="true"><use href="#chev"/></svg></a><a class="dl" href="../../terms.html"><span class="ic"><svg class="i" aria-hidden="true"><use href="#doc"/></svg></span>Terms<svg class="i chev" aria-hidden="true"><use href="#chev"/></svg></a>
+</aside>
+<main id="main">
+  <div class="wrap stack pull">
+    <article class="card" style="padding:18px 16px">
+      <div class="tools"><button class="btn out" id="fdn" aria-label="Smaller text">A−</button><button class="btn out" id="fup" aria-label="Larger text">A+</button><button class="btn tl" id="markdone" aria-pressed="false">Mark as completed</button></div>
+      <details class="toc">
+        <summary>On this page (13 sections)</summary>
+        <ol>
+          <li><a href="#introduction">16.1 Introduction</a></li>
+          <li><a href="#oscillatory-motion">16.2 Oscillatory Motion: Amplitude, Period and Frequency</a></li>
+          <li><a href="#definition-of-shm">16.3 What Is Simple Harmonic Motion?</a></li>
+          <li><a href="#displacement-velocity-acceleration">16.4 Displacement, Velocity and Acceleration</a></li>
+          <li><a href="#energy-in-shm">16.5 Energy in Simple Harmonic Motion</a></li>
+          <li><a href="#simple-pendulum">16.6 The Simple Pendulum</a></li>
+          <li><a href="#mass-on-a-spring">16.7 Mass on a Spring</a></li>
+          <li><a href="#determination-of-g">16.8 Determination of g with a Pendulum</a></li>
+          <li><a href="#resonance">16.9 Resonance</a></li>
+          <li><a href="#damping">16.10 Damping</a></li>
+          <li><a href="#applications">16.11 Applications of S.H.M</a></li>
+          <li><a href="#chapter-summary">16.12 Chapter Summary</a></li>
+          <li><a href="#key-terms">16.13 Key Terms</a></li>
+        </ol>
+      </details>
+      <div class="reader">
+        <details class="fold" id="introduction">
+          <summary><span class="fold-t">16.1 Introduction</span><span class="fold-hint">Tap to read the introduction</span><span class="fold-chev" aria-hidden="true">▾</span></summary>
+          <div class="fold-body">
+          <p>A child on a swing, a load bouncing on the spring of a bus, the pendulum of an old wall clock, a guitar string after it is plucked, a fishing float bobbing on water — all these move to and fro about a fixed position. Such to-and-fro movement is called <strong>oscillation</strong>, and the simplest and most important kind of it is <strong>simple harmonic motion</strong>, shortened to <strong>S.H.M</strong>.</p>
+          <p>S.H.M is not a topic to fear. Once you understand one equation, <strong>a = −ω<sup>2</sup>x</strong>, the pendulum, the spring, the clock and even the vibration of atoms all fall into place. As usual in WAEC, NECO and UTME questions, we take <strong>g = 10 m/s<sup>2</sup></strong> and <strong>π = 3.142</strong> unless a question says otherwise.</p>
+          </div>
+        </details>
+
+        <h2 id="oscillatory-motion">16.2 Oscillatory Motion: Amplitude, Period and Frequency</h2>
+        <p>An <strong>oscillation</strong> (or <strong>vibration</strong>) is a repeated to-and-fro motion about a fixed point called the <strong>equilibrium position</strong> or <strong>mean position</strong> — the position where the body would rest if left alone. One complete to-and-fro journey, ending back at the starting point moving in the same direction, is one <strong>complete oscillation</strong> or <strong>cycle</strong>.</p>
+        <p>Four quantities describe every oscillation:</p>
+        <ul>
+          <li><strong>Amplitude (A):</strong> the maximum displacement from the equilibrium position. Its unit is the metre (m). Amplitude tells us how <em>far</em> the body swings, not how fast.</li>
+          <li><strong>Period (T):</strong> the time taken for one complete oscillation. Its unit is the second (s).</li>
+          <li><strong>Frequency (f):</strong> the number of complete oscillations made in one second. Its unit is the <strong>hertz (Hz)</strong>, where 1 Hz = 1 oscillation per second.</li>
+          <li><strong>Angular frequency (ω):</strong> the rate of change of phase, in radians per second (rad/s). It is the quantity that appears in the S.H.M equations.</li>
+        </ul>
+        <blockquote><p><strong>f = <span class="frac"><span class="num">1</span><span class="den">T</span></span> &nbsp;&nbsp; and &nbsp;&nbsp; T = <span class="frac"><span class="num">1</span><span class="den">f</span></span> &nbsp;&nbsp; and &nbsp;&nbsp; ω = 2πf = <span class="frac"><span class="num">2π</span><span class="den">T</span></span></strong></p></blockquote>
+        <p>Period and frequency are reciprocals. In the laboratory we never time just one oscillation — reaction time would spoil the result. Instead we time 20 or 30 oscillations and divide. Examiners love to test this.</p>
+        <details class="fold">
+          <summary><span class="fold-t">Worked example 16.1</span><span class="fold-hint">Period, frequency and angular frequency of a swing</span><span class="fold-chev" aria-hidden="true">▾</span></summary>
+          <div class="fold-body">
+          <p>A child on a playground swing makes 24 complete oscillations in 48 s. Find (a) the period, (b) the frequency and (c) the angular frequency of the swing.</p>
+          <div class="working">
+<span class="step">(a) T = <span class="frac"><span class="num">total time</span><span class="den">number of oscillations</span></span></span>
+<span class="step cont">= <span class="frac"><span class="num">48</span><span class="den">24</span></span></span>
+<span class="step cont ans">T = <strong>2.0 s</strong></span>
+<span class="step">(b) f = <span class="frac"><span class="num">1</span><span class="den">T</span></span></span>
+<span class="step cont">= <span class="frac"><span class="num">1</span><span class="den">2.0</span></span></span>
+<span class="step cont ans">f = <strong>0.50 Hz</strong></span>
+<span class="step">(c) ω = <span class="frac"><span class="num">2π</span><span class="den">T</span></span></span>
+<span class="step cont">= <span class="frac"><span class="num">2 × 3.142</span><span class="den">2.0</span></span></span>
+<span class="step cont ans">ω = <strong>3.142 rad/s</strong></span>
+</div>
+          <p>The swing takes 2.0 s for each complete to-and-fro journey, so it makes half an oscillation every second.</p>
+          </div>
+        </details>
+
+        <h2 id="definition-of-shm">16.3 What Is Simple Harmonic Motion?</h2>
+        <p>Not every oscillation is simple harmonic. A bouncing ball oscillates, but it is not S.H.M. There is a precise test.</p>
+        <blockquote><p><strong>Definition:</strong> Simple harmonic motion is motion in which the acceleration of a body is directly proportional to its displacement from a fixed point, and is always directed towards that fixed point.</p></blockquote>
+        <blockquote><p><strong>a = −ω<sup>2</sup>x</strong></p></blockquote>
+        <p>Here <em>x</em> is the displacement from the equilibrium position, <em>a</em> is the acceleration, and ω is a constant for the given oscillator (its angular frequency). Read the equation carefully, because every symbol is telling you something:</p>
+        <ul>
+          <li>The <strong>proportionality</strong> (a grows as x grows) means the farther the body is pulled from the centre, the stronger the pull back. This restoring effect is what keeps the motion going to and fro.</li>
+          <li>The <strong>minus sign</strong> means the acceleration is always opposite in direction to the displacement — always towards the equilibrium position. Displace the body to the right and it accelerates to the left; displace it to the left and it accelerates to the right.</li>
+          <li>At the equilibrium position x = 0, so a = 0. The acceleration is greatest at the extremes, where x = ±A.</li>
+        </ul>
+        <p>By Newton's second law, F = ma, so the restoring force in S.H.M is also proportional to displacement and directed towards the centre: <strong>F = −mω<sup>2</sup>x</strong>. A spring obeys exactly this law (Hooke's law, F = −kx), which is why a mass on a spring is the perfect example of S.H.M. A pendulum swinging through a <em>small</em> angle also obeys it very nearly, as we shall see.</p>
+        
+        <h2 id="displacement-velocity-acceleration">16.4 Displacement, Velocity and Acceleration</h2>
+        <p>If a body starts from the equilibrium position at time t = 0, its displacement at time t is:</p>
+        <blockquote><p><strong>x = A sin ωt</strong></p></blockquote>
+        <p>The displacement varies sinusoidally — hence the name <em>harmonic</em>. (If the body starts from an extreme position, x = A cos ωt is used instead; the physics is the same, only the starting point differs.)</p>
+        <p>The velocity and acceleration follow from this. You do not need calculus at this level; WAEC and UTME expect you to use these results:</p>
+        <blockquote><p><strong>v = ±ω√(A<sup>2</sup> − x<sup>2</sup>)</strong><br><strong>a = −ω<sup>2</sup>x</strong></p></blockquote>
+        <p>The ± sign shows the body passes each position twice per cycle, once in each direction, with the same speed.</p>
+        <p>Now think about where each quantity is greatest. At the <strong>equilibrium position</strong> (x = 0) the body is moving fastest but is not accelerating:</p>
+        <blockquote><p><strong>v<sub>max</sub> = ωA</strong> &nbsp; at the centre, where a = 0</p></blockquote>
+        <p>At the <strong>extremes</strong> (x = ±A) the body momentarily stops before turning back, but the restoring pull — and therefore the acceleration — is greatest:</p>
+        <blockquote><p><strong>a<sub>max</sub> = ω<sup>2</sup>A</strong> &nbsp; at the extremes, where v = 0</p></blockquote>
+        <div class="tw">
+          <table>
+            <thead><tr><th>Position</th><th>Displacement x</th><th>Speed</th><th>Acceleration</th></tr></thead>
+            <tbody>
+              <tr><td>Equilibrium (centre)</td><td>0</td><td>Maximum, ωA</td><td>0</td></tr>
+              <tr><td>Between centre and extreme</td><td>Between 0 and A</td><td>ω√(A<sup>2</sup> − x<sup>2</sup>)</td><td>−ω<sup>2</sup>x</td></tr>
+              <tr><td>Extreme</td><td>±A</td><td>0</td><td>Maximum, ω<sup>2</sup>A, towards centre</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>Picture the swing: at the top the child is momentarily at rest, then accelerates back down; at the bottom the child rushes through at top speed. Velocity and acceleration are never greatest together — forgetting this causes many wrong answers.</p>
+        <details class="fold">
+          <summary><span class="fold-t">Worked example 16.2</span><span class="fold-hint">Maximum speed and acceleration in S.H.M</span><span class="fold-chev" aria-hidden="true">▾</span></summary>
+          <div class="fold-body">
+          <p>A particle performs S.H.M of amplitude 0.10 m and period 2.0 s. Find (a) its maximum speed, (b) its maximum acceleration, and (c) its speed and acceleration when its displacement is 0.060 m.</p>
+          <div class="working">
+<span class="step">ω = <span class="frac"><span class="num">2π</span><span class="den">T</span></span> = <span class="frac"><span class="num">2 × 3.142</span><span class="den">2.0</span></span> = 3.142 rad/s</span>
+<span class="step">(a) v<sub>max</sub> = ωA</span>
+<span class="step cont">= 3.142 × 0.10</span>
+<span class="step cont ans">v<sub>max</sub> = <strong>0.314 m/s</strong></span>
+<span class="step">(b) a<sub>max</sub> = ω<sup>2</sup>A</span>
+<span class="step cont">= (3.142)<sup>2</sup> × 0.10</span>
+<span class="step cont">= 9.872 × 0.10</span>
+<span class="step cont ans">a<sub>max</sub> = <strong>0.987 m/s<sup>2</sup></strong></span>
+<span class="step">(c) v = ω√(A<sup>2</sup> − x<sup>2</sup>)</span>
+<span class="step cont">= 3.142 × √(0.10<sup>2</sup> − 0.060<sup>2</sup>)</span>
+<span class="step cont">= 3.142 × √(0.0100 − 0.0036)</span>
+<span class="step cont">= 3.142 × √0.0064</span>
+<span class="step cont">= 3.142 × 0.080</span>
+<span class="step cont ans">v = <strong>0.251 m/s</strong></span>
+<span class="step">a = −ω<sup>2</sup>x</span>
+<span class="step cont">= −9.872 × 0.060</span>
+<span class="step cont ans">a = <strong>−0.592 m/s<sup>2</sup></strong></span>
+</div>
+          <p>The negative sign shows the acceleration points back towards the equilibrium position, opposite to the displacement. The speed, 0.251 m/s, is less than the maximum 0.314 m/s because the particle is away from the centre.</p>
+          </div>
+        </details>
+
+        <h2 id="energy-in-shm">16.5 Energy in Simple Harmonic Motion</h2>
+        <p>As a body oscillates, its energy changes continually between <strong>kinetic energy</strong> (energy of motion) and <strong>potential energy</strong> (stored energy — elastic potential energy in a spring, gravitational potential energy in a pendulum). If there is no friction, the <strong>total energy stays constant</strong>; it only changes form.</p>
+        <p>At the extremes the body is at rest, so all the energy is potential. At the centre the potential energy (measured from the centre) is zero and all the energy is kinetic. For a mass <em>m</em> oscillating with amplitude A:</p>
+        <blockquote><p><strong>Total energy E = <span class="frac"><span class="num">1</span><span class="den">2</span></span>mω<sup>2</sup>A<sup>2</sup> = <span class="frac"><span class="num">1</span><span class="den">2</span></span>mv<sub>max</sub><sup>2</sup></strong></p></blockquote>
+        <p>At a displacement x, the two forms share the total between them:</p>
+        <blockquote><p><strong>Potential energy = <span class="frac"><span class="num">1</span><span class="den">2</span></span>mω<sup>2</sup>x<sup>2</sup> &nbsp;&nbsp; and &nbsp;&nbsp; Kinetic energy = <span class="frac"><span class="num">1</span><span class="den">2</span></span>mω<sup>2</sup>(A<sup>2</sup> − x<sup>2</sup>)</strong></p></blockquote>
+        <p>Notice the total energy depends on the <em>square</em> of the amplitude: double the amplitude and the energy becomes four times as great.</p>
+        <p>For a spring of force constant k, since k = mω<sup>2</sup>, these become the familiar forms E = ½kA<sup>2</sup>, potential energy = ½kx<sup>2</sup> and kinetic energy = ½k(A<sup>2</sup> − x<sup>2</sup>).</p>
+        <details class="fold">
+          <summary><span class="fold-t">Worked example 16.3</span><span class="fold-hint">Energy of a mass oscillating on a spring</span><span class="fold-chev" aria-hidden="true">▾</span></summary>
+          <div class="fold-body">
+          <p>A mass of 0.50 kg attached to a spring of force constant 200 N/m oscillates with amplitude 0.10 m on a smooth horizontal surface. Find (a) the total energy, (b) the maximum speed, and (c) the kinetic and potential energies when the displacement is 0.060 m.</p>
+          <div class="working">
+<span class="step">(a) E = <span class="frac"><span class="num">1</span><span class="den">2</span></span>kA<sup>2</sup></span>
+<span class="step cont">= <span class="frac"><span class="num">1</span><span class="den">2</span></span> × 200 × (0.10)<sup>2</sup></span>
+<span class="step cont">= 100 × 0.010</span>
+<span class="step cont ans">E = <strong>1.0 J</strong></span>
+<span class="step">(b) At the centre all the energy is kinetic:</span>
+<span class="step"><span class="frac"><span class="num">1</span><span class="den">2</span></span>mv<sub>max</sub><sup>2</sup> = 1.0</span>
+<span class="step">v<sub>max</sub><sup>2</sup> = <span class="frac"><span class="num">2 × 1.0</span><span class="den">0.50</span></span> = 4.0</span>
+<span class="step cont ans">v<sub>max</sub> = <strong>2.0 m/s</strong></span>
+<span class="step">(c) Potential energy = <span class="frac"><span class="num">1</span><span class="den">2</span></span>kx<sup>2</sup></span>
+<span class="step cont">= <span class="frac"><span class="num">1</span><span class="den">2</span></span> × 200 × (0.060)<sup>2</sup></span>
+<span class="step cont">= 100 × 0.0036</span>
+<span class="step cont ans">Potential energy = <strong>0.36 J</strong></span>
+<span class="step">Kinetic energy = E − potential energy</span>
+<span class="step cont">= 1.0 − 0.36</span>
+<span class="step cont ans">Kinetic energy = <strong>0.64 J</strong></span>
+</div>
+          <p>The two energies add up to the total, 1.0 J, as they must. At the centre the kinetic energy would be the whole 1.0 J; at the extremes the potential energy would be.</p>
+          </div>
+        </details>
+
+        <h2 id="simple-pendulum">16.6 The Simple Pendulum</h2>
+        <p>A <strong>simple pendulum</strong> is a small heavy bob suspended by a light, inextensible string from a fixed support, free to swing in a vertical plane. Pull the bob aside through a <em>small</em> angle and release it: it swings to and fro in (very nearly) simple harmonic motion.</p>
+        <p>When displaced, a component of the bob's weight pulls it back towards the lowest point. For small angles this restoring force is proportional to the displacement — exactly the S.H.M condition — giving:</p>
+        <blockquote><p><strong>T = 2π√(<span class="frac"><span class="num">L</span><span class="den">g</span></span>)</strong></p></blockquote>
+        <p>where L is the length of the pendulum — measured from the support to the <strong>centre of the bob</strong> — and g is the acceleration due to gravity. Study what the formula says and, just as importantly, what it does <em>not</em> say:</p>
+        <ul>
+          <li>The period depends on the <strong>length</strong>: a longer pendulum swings more slowly. To double the period, the length must be made four times as great, because T depends on √L.</li>
+          <li>The period depends on <strong>g</strong>: on the Moon, where g is smaller, the same pendulum swings more slowly.</li>
+          <li>The period does <strong>not</strong> depend on the <strong>mass</strong> of the bob: heavy and light bobs on equal strings swing together.</li>
+          <li>For <strong>small</strong> swings the period does not depend on amplitude either (<strong>isochronism</strong>) — what makes the pendulum useful for keeping time. Keep experimental swings below about 10°.</li>
+        </ul>
+        <details class="fold">
+          <summary><span class="fold-t">Worked example 16.4</span><span class="fold-hint">Period of a pendulum and length for a one-second beat</span><span class="fold-chev" aria-hidden="true">▾</span></summary>
+          <div class="fold-body">
+          <p>(a) Find the period and frequency of a simple pendulum of length 1.0 m. (b) What length of pendulum has a period of exactly 1.0 s? Take g = 10 m/s<sup>2</sup>.</p>
+          <div class="working">
+<span class="step">(a) T = 2π√(<span class="frac"><span class="num">L</span><span class="den">g</span></span>)</span>
+<span class="step cont">= 2 × 3.142 × √(<span class="frac"><span class="num">1.0</span><span class="den">10</span></span>)</span>
+<span class="step cont">= 6.284 × √0.10</span>
+<span class="step cont">= 6.284 × 0.316</span>
+<span class="step cont ans">T = <strong>1.99 s</strong></span>
+<span class="step">f = <span class="frac"><span class="num">1</span><span class="den">T</span></span> = <span class="frac"><span class="num">1</span><span class="den">1.99</span></span></span>
+<span class="step cont ans">f = <strong>0.50 Hz</strong></span>
+<span class="step">(b) T = 2π√(<span class="frac"><span class="num">L</span><span class="den">g</span></span>) &nbsp; gives &nbsp; L = <span class="frac"><span class="num">gT<sup>2</sup></span><span class="den">4π<sup>2</sup></span></span></span>
+<span class="step">L = <span class="frac"><span class="num">10 × (1.0)<sup>2</sup></span><span class="den">4 × (3.142)<sup>2</sup></span></span></span>
+<span class="step cont">= <span class="frac"><span class="num">10</span><span class="den">4 × 9.872</span></span></span>
+<span class="step cont">= <span class="frac"><span class="num">10</span><span class="den">39.49</span></span></span>
+<span class="step cont ans">L = <strong>0.253 m</strong></span>
+</div>
+          <p>A pendulum about 25 cm long beats once every second, and one about 1.0 m long takes about 2 s for a complete swing — one second each way. Old grandfather clocks use the metre pendulum for this reason.</p>
+          </div>
+        </details>
+
+        <h2 id="mass-on-a-spring">16.7 Mass on a Spring</h2>
+        <p>Hang a mass on a spring, or place it on a smooth horizontal surface attached to a spring, pull it aside and release it. The spring force obeys Hooke's law, F = −kx, where k is the <strong>force constant</strong> (stiffness) of the spring in N/m. Comparing F = −kx with F = −mω<sup>2</sup>x gives ω<sup>2</sup> = k/m, and so:</p>
+        <blockquote><p><strong>T = 2π√(<span class="frac"><span class="num">m</span><span class="den">k</span></span>) &nbsp;&nbsp; and &nbsp;&nbsp; f = <span class="frac"><span class="num">1</span><span class="den">2π</span></span>√(<span class="frac"><span class="num">k</span><span class="den">m</span></span>)</strong></p></blockquote>
+        <p>A heavier mass oscillates more slowly; a stiffer spring faster. Contrast the pendulum: here mass matters and gravity does not appear — a mass-spring oscillator keeps the same period on the Moon, while a pendulum would not. The period is independent of amplitude, provided the elastic limit is not exceeded. The same formula describes a car suspension, a diving board, and atoms vibrating in a solid.</p>
+        <details class="fold">
+          <summary><span class="fold-t">Worked example 16.5</span><span class="fold-hint">Period of a mass on a spring</span><span class="fold-chev" aria-hidden="true">▾</span></summary>
+          <div class="fold-body">
+          <p>A mass of 0.40 kg is attached to a spring of force constant 160 N/m and set oscillating. Find (a) the period, (b) the frequency, and (c) the new period if the mass is increased to 1.6 kg.</p>
+          <div class="working">
+<span class="step">(a) T = 2π√(<span class="frac"><span class="num">m</span><span class="den">k</span></span>)</span>
+<span class="step cont">= 2 × 3.142 × √(<span class="frac"><span class="num">0.40</span><span class="den">160</span></span>)</span>
+<span class="step cont">= 6.284 × √0.0025</span>
+<span class="step cont">= 6.284 × 0.050</span>
+<span class="step cont ans">T = <strong>0.314 s</strong></span>
+<span class="step">(b) f = <span class="frac"><span class="num">1</span><span class="den">T</span></span> = <span class="frac"><span class="num">1</span><span class="den">0.314</span></span></span>
+<span class="step cont ans">f = <strong>3.18 Hz</strong></span>
+<span class="step">(c) New mass 1.6 kg is 4 times the old mass.</span>
+<span class="step">T ∝ √m, so T becomes √4 = 2 times as great.</span>
+<span class="step cont ans">New T = 2 × 0.314 = <strong>0.628 s</strong></span>
+</div>
+          <p>Quadrupling the mass only doubles the period, because of the square root. The same square-root behaviour appears in the pendulum formula with length.</p>
+          </div>
+        </details>
+
+        <h2 id="determination-of-g">16.8 Determination of g with a Pendulum</h2>
+        <p>Turn the pendulum formula around and it becomes a measuring instrument. If we measure L and T carefully, we can calculate g:</p>
+        <blockquote><p><strong>g = <span class="frac"><span class="num">4π<sup>2</sup>L</span><span class="den">T<sup>2</sup></span></span></strong></p></blockquote>
+        <p>This is a standard WAEC practical. Measure L from the support to the centre of the bob (string length plus bob radius). Displace the bob through a small angle, release without pushing, and time 20 complete oscillations, counting "zero" as it passes the equilibrium position. Divide by 20 to get T. Repeat for several lengths and plot T<sup>2</sup> against L: since T<sup>2</sup> = (4π<sup>2</sup>/g)L, the graph is a straight line through the origin of slope 4π<sup>2</sup>/g. Several lengths and a graph average out errors far better than one measurement.</p>
+        <p>Common errors: measuring L to the top of the bob, too large an amplitude, and miscounting. Because T is squared, a small timing error produces about twice the percentage error in g.</p>
+        <details class="fold">
+          <summary><span class="fold-t">Worked example 16.6</span><span class="fold-hint">Finding g from pendulum timing</span><span class="fold-chev" aria-hidden="true">▾</span></summary>
+          <div class="fold-body">
+          <p>In a school laboratory in Lagos, a student finds that a simple pendulum of length 0.80 m makes 20 complete oscillations in 36 s. Calculate the value of g from her results.</p>
+          <div class="working">
+<span class="step">T = <span class="frac"><span class="num">36</span><span class="den">20</span></span> = 1.8 s</span>
+<span class="step">g = <span class="frac"><span class="num">4π<sup>2</sup>L</span><span class="den">T<sup>2</sup></span></span></span>
+<span class="step cont">= <span class="frac"><span class="num">4 × (3.142)<sup>2</sup> × 0.80</span><span class="den">(1.8)<sup>2</sup></span></span></span>
+<span class="step cont">= <span class="frac"><span class="num">4 × 9.872 × 0.80</span><span class="den">3.24</span></span></span>
+<span class="step cont">= <span class="frac"><span class="num">31.59</span><span class="den">3.24</span></span></span>
+<span class="step cont ans">g = <strong>9.75 m/s<sup>2</sup></strong></span>
+</div>
+          <p>The accepted value is about 9.81 m/s<sup>2</sup>, so the student's result is close. A slightly longer timing or a length measured to the centre of the bob would bring it closer still.</p>
+          </div>
+        </details>
+
+        <h2 id="resonance">16.9 Resonance</h2>
+        <p>Every oscillator has a <strong>natural frequency</strong> — the frequency at which it vibrates freely when disturbed and left alone, given by the formulae above. If an outside periodic force pushes it, the oscillation is <strong>forced</strong>. When the frequency of the pushes matches the natural frequency, something dramatic happens: the amplitude builds up to a large value. This is <strong>resonance</strong>.</p>
+        <blockquote><p><strong>Resonance occurs when a system is forced to oscillate at its natural frequency, producing a maximum amplitude.</strong></p></blockquote>
+        <p>You already know this from the swing. Small pushes, given at the right moment in each cycle, build up a large swing; pushes at the wrong frequency do almost nothing, however hard they are. The energy of each push adds to the energy already there instead of fighting it.</p>
+        <p>Resonance is sometimes a servant, sometimes a danger. A radio is tuned by matching its natural frequency to the station wanted, building up that weak signal. Musical instruments use resonant air columns to make notes loud. But a bridge driven by marching feet at its natural frequency can vibrate dangerously — soldiers break step when crossing bridges for this reason. An unbalanced car wheel can shake the whole car at a particular speed.</p>
+
+        <h2 id="damping">16.10 Damping</h2>
+        <p>No real oscillation goes on for ever. Friction and air resistance steadily remove energy, so the amplitude decreases with time. This is <strong>damping</strong>. The period stays almost the same; it is the amplitude that dies away.</p>
+        <ul>
+          <li><strong>Light damping:</strong> the amplitude falls slowly over many oscillations — a pendulum swinging in air, a plucked guitar string. Such a system can resonate strongly.</li>
+          <li><strong>Heavy damping:</strong> the amplitude falls quickly — a pendulum swinging in thick oil, or a door closer that shuts without swinging.</li>
+          <li><strong>Critical damping:</strong> the special amount of damping that lets the system return to equilibrium in the shortest possible time without oscillating at all.</li>
+        </ul>
+        <p>Damping is often what we want: car shock absorbers stop the suspension bouncing after a pothole, and a moving-coil meter is critically damped so its needle settles quickly. A clock pendulum, by contrast, needs very light damping so its oscillations last.</p>
+        <p>Note the link with resonance: the lighter the damping, the larger the amplitude at resonance. Heavy damping both kills free oscillations quickly and prevents dangerous resonant build-up.</p>
+
+        <h2 id="applications">16.11 Applications of S.H.M</h2>
+        <p><strong>Clocks.</strong> A pendulum clock works because the period depends only on length (for small swings): shorten the pendulum and the clock runs fast, lengthen it and it runs slow. Quartz watches use a crystal vibrating at a steady natural frequency — the same principle: count oscillations to measure time.</p>
+        <p><strong>The seismograph</strong> detects earthquakes: a heavy suspended mass tends to stay still while the ground and instrument frame shake beneath it, and the relative motion is recorded. It is a carefully damped oscillator.</p>
+        <p><strong>Vehicle suspension:</strong> springs support the car or bus over bumps and shock absorbers provide damping, chosen so bouncing dies away quickly. <strong>Measuring g:</strong> precise pendulum timing reveals small changes in g that can indicate dense rock or minerals underground. <strong>Sound and music:</strong> strings, air columns and loudspeaker cones vibrate in or near S.H.M; their natural frequencies decide the notes, and resonance makes them loud.</p>
+        <p>From the child's swing to the quartz watch, one idea runs through this topic: when acceleration is proportional to displacement and directed back to the centre, the motion is simple harmonic, its period is fixed by the system itself, and its energy swaps steadily between kinetic and potential forms.</p>
+
+        <h2 id="chapter-summary">16.12 Chapter Summary</h2>
+        <ul>
+          <li>Oscillation: repeated to-and-fro motion about an equilibrium position. Amplitude A = maximum displacement; period T = time for one complete oscillation; frequency f = oscillations per second, in hertz.</li>
+          <li>f = 1/T, T = 1/f, ω = 2πf = 2π/T. Time many oscillations and divide to get T accurately.</li>
+          <li>Definition of S.H.M: acceleration proportional to displacement and directed towards a fixed point: <strong>a = −ω<sup>2</sup>x</strong>. Restoring force F = −mω<sup>2</sup>x.</li>
+          <li>Displacement x = A sin ωt. Velocity v = ±ω√(A<sup>2</sup> − x<sup>2</sup>). Maximum speed ωA at the centre; maximum acceleration ω<sup>2</sup>A at the extremes.</li>
+          <li>Energy: total E = ½mω<sup>2</sup>A<sup>2</sup>, constant without friction; potential energy ½mω<sup>2</sup>x<sup>2</sup>, kinetic energy ½mω<sup>2</sup>(A<sup>2</sup> − x<sup>2</sup>). Energy ∝ A<sup>2</sup>.</li>
+          <li>Simple pendulum (small angles): T = 2π√(L/g). Depends on L and g only — not on mass or (small) amplitude.</li>
+          <li>Mass on a spring: T = 2π√(m/k). Depends on m and k only.</li>
+          <li>Determination of g: g = 4π<sup>2</sup>L/T<sup>2</sup>; plot T<sup>2</sup> against L, slope = 4π<sup>2</sup>/g. Measure L to the centre of the bob; keep the amplitude small.</li>
+          <li>Resonance: forced oscillation at the natural frequency gives maximum amplitude. Useful in tuning and music; dangerous in bridges and buildings.</li>
+          <li>Damping: friction removes energy and the amplitude decays. Critical damping returns the system to rest fastest without oscillating. Light damping gives strong resonance.</li>
+          <li>Applications: pendulum and quartz clocks, seismograph, vehicle suspension, measurement of g, musical instruments.</li>
+        </ul>
+
+        <h2 id="key-terms">16.13 Key Terms</h2>
+        <div class="tw">
+          <table>
+            <thead><tr><th>Term</th><th>Meaning</th></tr></thead>
+            <tbody>
+              <tr><td>Oscillation</td><td>Repeated to-and-fro motion about an equilibrium position.</td></tr>
+              <tr><td>Equilibrium (mean) position</td><td>Position where the body would rest; displacement is measured from here.</td></tr>
+              <tr><td>Amplitude (A)</td><td>Maximum displacement from the equilibrium position; unit metre.</td></tr>
+              <tr><td>Period (T)</td><td>Time for one complete oscillation; unit second.</td></tr>
+              <tr><td>Frequency (f)</td><td>Complete oscillations per second; unit hertz (Hz). f = 1/T.</td></tr>
+              <tr><td>Angular frequency (ω)</td><td>ω = 2πf = 2π/T; unit rad/s.</td></tr>
+              <tr><td>Simple harmonic motion</td><td>Acceleration proportional to displacement and directed towards a fixed point: a = −ω<sup>2</sup>x.</td></tr>
+              <tr><td>Restoring force</td><td>Force pulling the body back to the centre, F = −mω<sup>2</sup>x.</td></tr>
+              <tr><td>Simple pendulum</td><td>Small heavy bob on a light inextensible string; T = 2π√(L/g) for small swings.</td></tr>
+              <tr><td>Isochronism</td><td>Period independent of (small) amplitude; basis of the pendulum clock.</td></tr>
+              <tr><td>Force constant (k)</td><td>Stiffness of a spring, force per unit extension; unit N/m.</td></tr>
+              <tr><td>Natural frequency</td><td>Frequency at which a system vibrates freely when disturbed.</td></tr>
+              <tr><td>Forced oscillation</td><td>Oscillation driven by an outside periodic force.</td></tr>
+              <tr><td>Resonance</td><td>Maximum amplitude when the driving frequency equals the natural frequency.</td></tr>
+              <tr><td>Damping</td><td>Loss of energy by friction, causing the amplitude to decay.</td></tr>
+              <tr><td>Critical damping</td><td>Damping that returns the system to equilibrium fastest without oscillating.</td></tr>
+              <tr><td>Seismograph</td><td>Instrument using a suspended mass to detect and record earth tremors.</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+      <section class="side">
+        <div class="card" style="background:var(--t-yellow);box-shadow:none">
+          <div class="sec-h">
+            <h2>Practise this topic</h2>
+            <span class="tag soon">Coming soon</span>
+          </div>
+          <p style="margin:0">Topic learning activities are being developed. Use the chapter summary and key terms to consolidate the ideas covered in this lesson.</p>
+        </div>
+      </section>
+      <section class="card side">
+        <div class="sec-h">
+          <h2>Related calculators</h2>
+        </div>
+        <div class="ct"><a class="pop" data-name="wave calculator" href="../../wave-calculator.html"><span class="ic"><svg aria-hidden="true" class="i"><use href="#zap"/></svg></span><strong>Wave Speed Calculator</strong><small>Find wave speed, frequency, period and wavelength from v = fλ.</small></a><a class="pop" data-name="force calculator" href="../../force-calculator.html"><span class="ic"><svg aria-hidden="true" class="i"><use href="#zap"/></svg></span><strong>Force Calculator</strong><small>Calculate force, mass, acceleration, weight, friction and spring force.</small></a></div>
+      </section>
+      <div class="pager"><a href="topic-15-equilibrium-of-forces.html"><small>← Previous</small><strong>Equilibrium of Forces</strong></a><a href="topic-17-linear-momentum.html"><small>Next →</small><strong>Linear Momentum</strong></a></div>
+    </article>
+  </div>
+  <div class="foot wrap">
+    <div>
+      <a href="../../learn.html">Learn</a><a href="../../library.html">Library</a><a href="../../calculators.html">Calculators</a><a href="../../mathematics.html">Mathematics tools</a><a href="../../physics.html">Physics tools</a><a href="../../chemistry.html">Chemistry tools</a>
+    </div>
+    <div>
+      <a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy.html">Privacy</a><a href="../../terms.html">Terms</a>
+    </div>
+    <p>
+      © 2026 Phademy, Progress Hub Academy. Learn. Practise. Prepare. Progress.
+    </p>
+    <p class="disc">
+      Disclaimer: Phademy is an independent educational platform. We are not affiliated with, endorsed, or sponsored by JAMB, WAEC, NECO, or any official examination body. All practice materials are provided strictly for study and revision purposes.
+    </p>
+  </div>
+</main>
+<nav class="bnav" aria-label="Primary">
+  <a href="../../index.html"><svg class="i" aria-hidden="true"><use href="#home"/></svg><span>Home</span></a><a href="../../learn.html" aria-current="page"><svg class="i" aria-hidden="true"><use href="#learn"/></svg><span>Learn</span></a><a href="../../practise.html" class="mid"><span class="fab"><svg class="i" aria-hidden="true"><use href="#target"/></svg></span><span>Practise</span></a><a href="../../library.html"><svg class="i" aria-hidden="true"><use href="#lib"/></svg><span>Library</span></a><a href="../../calculators.html"><svg class="i" aria-hidden="true"><use href="#calc"/></svg><span>Calculators</span></a>
+</nav>
+<script src="../../consent.js?v=b6" defer></script>
+<script src="../../platform.js?v=b6" defer></script>
+</body>
+</html>

@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en" data-root="../../">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <script>try{var t=localStorage.getItem("theme")||(matchMedia("(prefers-color-scheme:dark)").matches?"dark":"light");document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
+  <title>Waves: Physics SS2 Notes | Phademy</title>
+  <meta name="description" content="Wave motion and energy transfer, transverse and longitudinal waves, amplitude, wavelength, frequency, period and v = fλ, phase, reflection, refraction, diffraction, interference, superposition, standing waves and the ripple tank, with worked examples.">
+  <meta name="robots" content="index,follow">
+  <meta name="theme-color" content="#0A4A50">
+  <link rel="canonical" href="https://www.phademy.com/learn/physics/topic-22-waves.html">
+  <link rel="icon" href="../../phademy-icon-192.png?v=2">
+  <link rel="apple-touch-icon" href="../../phademy-icon-192.png?v=2">
+  <link rel="manifest" href="../../manifest.webmanifest">
+  <meta property="og:site_name" content="Phademy (Progress Hub Academy)">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Waves: Physics SS2 Notes | Phademy">
+  <meta property="og:description" content="Wave motion and energy transfer, transverse and longitudinal waves, amplitude, wavelength, frequency, period and v = fλ, phase, reflection, refraction, diffraction, interference, superposition, standing waves and the ripple tank, with worked examples.">
+  <meta property="og:url" content="https://www.phademy.com/learn/physics/topic-22-waves.html">
+  <meta property="og:image" content="https://www.phademy.com/phademy-og.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../platform.css?v=b9">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "LearningResource", "name": "Waves", "description": "Wave motion and energy transfer, transverse and longitudinal waves, amplitude, wavelength, frequency, period and v = fλ, phase, reflection, refraction, diffraction, interference, superposition, standing waves and the ripple tank, with worked examples.", "url": "https://www.phademy.com/learn/physics/topic-22-waves.html", "inLanguage": "en", "educationalLevel": "Senior Secondary School SS2", "about": "Physics", "isPartOf": {"@type": "Course", "name": "Physics by topic", "url": "https://www.phademy.com/learn/physics/", "provider": {"@type": "Organization", "name": "Progress Hub Academy (Phademy)", "url": "https://www.phademy.com/"}}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.phademy.com/"}, {"@type": "ListItem", "position": 2, "name": "Learn", "item": "https://www.phademy.com/learn.html"}, {"@type": "ListItem", "position": 3, "name": "Physics", "item": "https://www.phademy.com/learn/physics/"}, {"@type": "ListItem", "position": 4, "name": "Waves", "item": "https://www.phademy.com/learn/physics/topic-22-waves.html"}]}]}</script>
+</head>
+<body data-page="chapter" data-u="learn/physics/topic-22-waves.html" data-t="Waves" data-s="Physics" data-c="SS2">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+  <symbol id="home" viewBox="0 0 24 24"><path d="M3 11l9-8 9 8v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></symbol>
+  <symbol id="learn" viewBox="0 0 24 24"><path d="M4 5a2 2 0 0 1 2-2h13v15H6a2 2 0 0 0-2 2z"/><path d="M4 20a2 2 0 0 0 2 1h13v-3"/><path d="M9 8h6"/></symbol>
+  <symbol id="target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></symbol>
+  <symbol id="lib" viewBox="0 0 24 24"><path d="M5 4h3v16H5zM10 4h3v16h-3z"/><path d="M15.5 5.5l3-.8 3.2 15-3 .8z"/></symbol>
+  <symbol id="calc" viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="2.5"/><path d="M8 7h8M8.5 12h.01M12 12h.01M15.5 12h.01M8.5 16h.01M12 16h.01M15.5 16h.01"/></symbol>
+  <symbol id="cal" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/></symbol>
+  <symbol id="search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></symbol>
+  <symbol id="menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+  <symbol id="x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+  <symbol id="spark" viewBox="0 0 24 24"><path d="M12 3l2 6 6 2-6 2-2 6-2-6-6-2 6-2z"/></symbol>
+  <symbol id="chev" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></symbol>
+  <symbol id="moon" viewBox="0 0 24 24"><path d="M20 14a8 8 0 1 1-10-10 7 7 0 0 0 10 10z"/></symbol>
+  <symbol id="info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></symbol>
+  <symbol id="mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M3 8l9 6 9-6"/></symbol>
+  <symbol id="doc" viewBox="0 0 24 24"><path d="M6 3h9l4 4v14H6z"/><path d="M14 3v5h5M9 13h7M9 17h7"/></symbol>
+  <symbol id="lock" viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="10" rx="2.5"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></symbol>
+  <symbol id="ok" viewBox="0 0 24 24"><path d="M5 12l5 5 9-10"/></symbol>
+  <symbol id="sigma" viewBox="0 0 24 24"><path d="M18 5H6l6 7-6 7h12"/></symbol>
+  <symbol id="flask" viewBox="0 0 24 24"><path d="M9 3h6M10 3v6l-5 9a2 2 0 0 0 2 3h10a2 2 0 0 0 2-3l-5-9V3M8 14h8"/></symbol>
+  <symbol id="pen" viewBox="0 0 24 24"><path d="M4 20l4-1 11-11-3-3L5 16z"/><path d="M14 6l3 3"/></symbol>
+  <symbol id="leaf" viewBox="0 0 24 24"><path d="M5 19C5 10 10 5 20 5c0 10-5 15-14 15M5 19l8-8"/></symbol>
+  <symbol id="zap" viewBox="0 0 24 24"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></symbol>
+  <symbol id="user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></symbol>
+  <symbol id="users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0M16 4.5a3.5 3.5 0 0 1 0 7M18 14a6 6 0 0 1 3.5 6"/></symbol>
+</defs></svg>
+<a class="skip" href="#main">Skip to content</a>
+<div id="rp"></div>
+<header class="hero slim">
+  <div class="wrap">
+    <div class="topbar">
+      <button class="iconbtn menubtn" id="openMenu" aria-label="Open menu" aria-expanded="false"><svg class="i" aria-hidden="true"><use href="#menu"/></svg></button>
+<a class="logo" href="../../index.html" aria-label="Phademy home"><b>P</b>Phademy</a>
+      <nav class="dnav" aria-label="Main">
+        <a href="../../index.html">Home</a><a href="../../learn.html" aria-current="page">Learn</a><a href="../../practise.html">Practise</a><a href="../../library.html">Library</a><a href="../../calculators.html">Calculators</a>
+      </nav>
+      <span class="sp"></span>
+<a class="iconbtn" href="../../search.html" aria-label="Search"><svg class="i" aria-hidden="true"><use href="#search"/></svg></a><a class="iconbtn" href="../../account.html" aria-label="Account"><svg class="i" aria-hidden="true"><use href="#user"/></svg></a><button class="iconbtn" data-theme-toggle aria-label="Switch light or dark mode"><svg class="i" aria-hidden="true"><use href="#moon"/></svg></button>
+    </div>
+    <div class="ph">
+      <div class="crumbs"><a href="../../index.html">Home</a> / <a href="../../learn.html">Learn</a> / <a href="index.html">Physics</a> / Topic 22</div>
+      <h1>Waves</h1>
+      <p>Physics · Topic 22 · Book Two · SS2 · WAEC · NECO · UTME</p>
+    </div>
+  </div>
+</header>
+<div class="ov">
+</div>
+<aside class="drawer" aria-label="Menu">
+  <div class="head">
+    <span class="logo"><b>P</b>Phademy</span><button id="closeMenu" aria-label="Close menu"><svg class="i" aria-hidden="true"><use href="#x"/></svg></button>
+  </div>
+  <a class="dl" href="../../index.html"><span class="ic"><svg class="i" aria-hidden="true"><use href="#home"/></svg></span>Home<svg class="i chev" aria-hidden="true"><use href="#chev"/></svg></a><a class="dl" href="../../learn.html"><span class="ic"><svg class="i" aria-hidden="true"><use href="#learn"/></svg></span>Learn<svg class="i chev" aria-hidden="true"><use href="#chev"/></svg></a><a class="dl" href="../../practise.html"><span class="ic"><svg class="i" aria-hidden="true"><use href="#target"/></svg></span>Practise<svg class="i chev" aria-hidden="true"><use href="#chev"/></svg></a><a class="dl" href="../../library.html"><span class="ic"><svg class="i" aria-hidden="true"><use href="#lib"/></svg></span>Library<svg class="i chev" aria-hidden="true"><use href="#chev"/></svg></a><a class="dl" href="../../calculators.html"><span class="ic"><svg class="i" aria-hidden="true"><use href="#calc"/></svg></span>Calculators<svg class="i chev" aria-hidden="true"><use href="#chev"/></svg></a><a class="dl" href="../../planner.html"><span class="ic"><svg class="i" aria-hidden="true"><use href="#cal"/></svg></span>Study Planner<svg class="i chev" aria-hidden="true"><use href="#chev"/></svg></a><a class="dl" href="../../account.html"><span class="ic"><svg class="i" aria-hidden="true"><use href="#user"/></svg></span>Account<svg class="i chev" aria-hidden="true"><use href="#chev"/></svg></a><a class="dl" href="../../about.html"><span class="ic"><svg class="i" aria-hidden="true"><use href="#info"/></svg></span>About<svg class="i chev" aria-hidden="true"><use href="#chev"/></svg></a><a class="dl" href="../../contact.html"><span class="ic"><svg class="i" aria-hidden="true"><use href="#mail"/></svg></span>Contact<svg class="i chev" aria-hidden="true"><use href="#chev"/></svg></a><a class="dl" href="../../privacy.html"><span class="ic"><svg class="i" aria-hidden="true"><use href="#lock"/></svg></span>Privacy<svg class="i chev" aria-hidden="true"><use href="#chev"/></svg></a><a class="dl" href="../../terms.html"><span class="ic"><svg class="i" aria-hidden="true"><use href="#doc"/></svg></span>Terms<svg class="i chev" aria-hidden="true"><use href="#chev"/></svg></a>
+</aside>
+<main id="main">
+  <div class="wrap stack pull">
+    <article class="card" style="padding:18px 16px">
+      <div class="tools"><button class="btn out" id="fdn" aria-label="Smaller text">A−</button><button class="btn out" id="fup" aria-label="Larger text">A+</button><button class="btn tl" id="markdone" aria-pressed="false">Mark as completed</button></div>
+      <details class="toc">
+        <summary>On this page (14 sections)</summary>
+        <ol>
+          <li><a href="#introduction">22.1 Introduction</a></li>
+          <li><a href="#wave-motion">22.2 Wave Motion and Energy Transfer</a></li>
+          <li><a href="#types-of-waves">22.3 Transverse and Longitudinal Waves</a></li>
+          <li><a href="#wave-terms">22.4 Terms Used in Describing a Wave</a></li>
+          <li><a href="#wave-equation">22.5 The Wave Equation, v = fλ</a></li>
+          <li><a href="#phase">22.6 Phase</a></li>
+          <li><a href="#reflection">22.7 Reflection of Waves</a></li>
+          <li><a href="#refraction">22.8 Refraction of Waves</a></li>
+          <li><a href="#diffraction">22.9 Diffraction of Waves</a></li>
+          <li><a href="#interference">22.10 Superposition and Interference</a></li>
+          <li><a href="#standing-waves">22.11 Standing Waves</a></li>
+          <li><a href="#ripple-tank">22.12 The Ripple Tank</a></li>
+          <li><a href="#chapter-summary">22.13 Chapter Summary</a></li>
+          <li><a href="#key-terms">22.14 Key Terms</a></li>
+        </ol>
+      </details>
+      <div class="reader">
+        <details class="fold" id="introduction">
+          <summary><span class="fold-t">22.1 Introduction</span><span class="fold-hint">Tap to read the introduction</span><span class="fold-chev" aria-hidden="true">▾</span></summary>
+          <div class="fold-body">
+          <p>Drop a stone into a quiet pond and rings spread out from the splash. Shake one end of a rope and a hump travels to the far end. A drum is beaten in the next compound and the sound reaches your ear, though no air has travelled from the drum to you. In each case something is travelling, yet the material itself — water, rope, air — stays roughly where it was.</p>
+          <p>That travelling disturbance is a wave. Light, sound, radio signals and earthquake shaking are all waves, described by one set of ideas: what a wave is, how we measure it, and how it behaves at a barrier, a change of medium, a narrow gap, or when it meets another wave.</p>
+          </div>
+        </details>
+        <h2 id="wave-motion">22.2 Wave Motion and Energy Transfer</h2>
+        <p>Fix one end of a rope and move the other end up and down steadily. A train of humps travels along the rope. Yet a piece of tape tied to the rope only moves up and down about its resting position; it does not travel with the humps. Each part of the rope vibrates about its equilibrium position and disturbs the part next to it, which disturbs the next. The disturbance travels; the rope does not.</p>
+        <blockquote><p>A <strong>wave</strong> is a disturbance which travels through a medium (or through empty space) transferring energy from one point to another, without transferring the material of the medium itself.</p></blockquote>
+        <p>The material through which a mechanical wave travels is the <strong>medium</strong> — rope, water, air. The energy supplied at the source (hand, stone, drum skin, loudspeaker) is handed on from particle to particle. That is why a cork on a pond bobs up and down as ripples pass but is not carried to the bank, and why a voice is heard across a room although the air near the speaker never reaches your ear. In wave motion, energy moves but matter does not.</p>
+        <p>Most waves need a material medium and are called <strong>mechanical waves</strong>: water waves, sound, waves on a string. <strong>Electromagnetic waves</strong> — light, radio, microwaves, X-rays — need no medium and travel through a vacuum, as sunlight does. A single disturbance produces a <strong>pulse</strong>; a regularly repeated disturbance produces a continuous periodic wave.</p>
+        <h2 id="types-of-waves">22.3 Transverse and Longitudinal Waves</h2>
+        <p>Waves are divided into two kinds according to the direction in which the particles of the medium vibrate compared with the direction in which the wave travels.</p>
+        <blockquote><p>In a <strong>transverse wave</strong>, the particles of the medium vibrate at right angles (perpendicular) to the direction of travel of the wave.</p></blockquote>
+        <p>The rope wave is transverse: the wave travels along the rope while each part moves up and down. Water surface waves are approximately transverse, and so are light and all electromagnetic waves. A transverse wave shows <strong>crests</strong> (highest points) and <strong>troughs</strong> (lowest points).</p>
+        <blockquote><p>In a <strong>longitudinal wave</strong>, the particles of the medium vibrate to and fro along the same line as the direction of travel of the wave.</p></blockquote>
+        <p>Push and pull the end of a stretched slinky along its length and squeezings and stretchings travel along it. Where coils are crowded is a <strong>compression</strong>; where they are spread apart, a <strong>rarefaction</strong>. Sound in air is longitudinal: the source alternately compresses and rarefies the air, and these travel outwards while the air particles only oscillate over tiny distances.</p>
+        <div class="tw">
+          <table>
+            <thead><tr><th></th><th>Transverse wave</th><th>Longitudinal wave</th></tr></thead>
+            <tbody>
+              <tr><td>Particle vibration</td><td>Perpendicular to direction of travel</td><td>Parallel to direction of travel</td></tr>
+              <tr><td>Features</td><td>Crests and troughs</td><td>Compressions and rarefactions</td></tr>
+              <tr><td>Examples</td><td>Wave on a rope, water surface waves, light, radio waves</td><td>Sound in air, wave on a slinky pushed end-on</td></tr>
+              <tr><td>Medium needed</td><td>Electromagnetic waves need none; others do</td><td>Always needs a material medium</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>Longitudinal waves cannot travel through a vacuum — there are no particles to compress — so explosions in space make no sound. They travel through solids, liquids and gases; transverse mechanical waves need a medium that springs back when pulled sideways, so they travel through solids and along surfaces, not through the body of a gas or liquid.</p>
+        <h2 id="wave-terms">22.4 Terms Used in Describing a Wave</h2>
+        <p>Five quantities describe a periodic wave completely. Learn each definition together with its unit; examiners ask for them directly.</p>
+        <p><strong>Amplitude</strong> is the maximum displacement of a particle from its equilibrium position — the height of a crest above the undisturbed level, not crest-to-trough, which is twice the amplitude. It is measured in metres. Greater amplitude means more energy carried: a loud sound, a bright light. Amplitude does not decide speed; small and large ripples on the same pond travel at about the same speed.</p>
+        <p><strong>Wavelength</strong>, symbol λ (lambda), is the distance between two successive points in the same state of vibration — crest to next crest, trough to next trough, or compression to next compression. Unit: metre.</p>
+        <p><strong>Frequency</strong>, f, is the number of complete waves produced per second, measured in hertz (Hz); 1 Hz = 1 wave per second. Frequency is fixed by the source: shake the rope faster and the frequency rises.</p>
+        <p><strong>Period.</strong> The period, T, is the time taken for one complete wave to pass a point, or for one particle to make one complete vibration. It is measured in seconds, and it is the reciprocal of the frequency:</p>
+        <blockquote><p><strong>T = <span class="frac"><span class="num">1</span><span class="den">f</span></span></strong> &nbsp; and &nbsp; <strong>f = <span class="frac"><span class="num">1</span><span class="den">T</span></span></strong></p></blockquote>
+        <p><strong>Wave speed</strong>, v, is the distance travelled by the wave in one second (m/s). Speed is fixed by the medium, not the source: sound travels at about 340 m/s in air whatever note is played, but much faster in water or steel.</p>
+        <p>A <strong>wavefront</strong> joins points in the same state of vibration, e.g. all points on one crest; successive wavefronts are one wavelength apart. A <strong>ray</strong>, drawn at right angles to the wavefronts, shows the direction of travel.</p>
+        <h2 id="wave-equation">22.5 The Wave Equation, v = fλ</h2>
+        <p>The speed, frequency and wavelength of a wave are not independent. In one period T, exactly one wavelength of the wave passes a fixed point; that is, the wave advances a distance λ in time T. Since speed is distance divided by time:</p>
+        <div class="working">
+<span class="step">v = <span class="frac"><span class="num">distance travelled</span><span class="den">time taken</span></span></span>
+<span class="step cont">= <span class="frac"><span class="num">λ</span><span class="den">T</span></span></span>
+<span class="step cont ans">= <strong>fλ</strong> &nbsp; (since f = 1/T)</span>
+</div>
+        <blockquote><p><strong>v = fλ</strong> — wave speed (m/s) = frequency (Hz) × wavelength (m).</p></blockquote>
+        <p>This holds for every wave — water, sound, light, radio. Rearranged, f = v/λ and λ = v/f. Since speed is set by the medium, increasing the frequency decreases the wavelength in proportion.</p>
+        <details class="fold">
+          <summary><span class="fold-t">Worked example 22.1</span><span class="fold-hint">Speed of a wave on a rope</span><span class="fold-chev" aria-hidden="true">▾</span></summary>
+          <div class="fold-body">
+          <p>A student shakes the end of a rope 5 times per second. The crests of the wave produced are 0.40 m apart. Find the speed of the wave along the rope.</p>
+          <div class="working">
+<span class="step">Frequency, f = 5 Hz</span>
+<span class="step">Wavelength, λ = 0.40 m</span>
+<span class="step">v = fλ</span>
+<span class="step cont">= 5 × 0.40</span>
+<span class="step cont ans">= <strong>2.0 m/s</strong></span>
+</div>
+          <p>Five wavelengths, each 0.40 m long, pass any point every second, so the wave advances 2.0 m each second.</p>
+          </div>
+        </details>
+        <details class="fold">
+          <summary><span class="fold-t">Worked example 22.2</span><span class="fold-hint">Wavelength and period of a sound wave</span><span class="fold-chev" aria-hidden="true">▾</span></summary>
+          <div class="fold-body">
+          <p>A loudspeaker produces a note of frequency 170 Hz. Taking the speed of sound in air as 340 m/s, find (a) the wavelength of the sound, (b) the period of the vibration.</p>
+          <div class="working">
+<span class="step">(a) v = fλ</span>
+<span class="step cont">λ = <span class="frac"><span class="num">v</span><span class="den">f</span></span></span>
+<span class="step cont">= <span class="frac"><span class="num">340</span><span class="den">170</span></span></span>
+<span class="step cont ans">= <strong>2.0 m</strong></span>
+<span class="step">(b) T = <span class="frac"><span class="num">1</span><span class="den">f</span></span></span>
+<span class="step cont">= <span class="frac"><span class="num">1</span><span class="den">170</span></span></span>
+<span class="step cont ans">= <strong>0.0059 s</strong> &nbsp; (about 5.9 ms)</span>
+</div>
+          <p>Each compression is 2.0 m from the next, and the loudspeaker cone completes one full vibration in a little under six thousandths of a second.</p>
+          </div>
+        </details>
+        <details class="fold">
+          <summary><span class="fold-t">Worked example 22.3</span><span class="fold-hint">Wavelength from the distance between crests</span><span class="fold-chev" aria-hidden="true">▾</span></summary>
+          <div class="fold-body">
+          <p>On a pond, the distance from the first crest to the sixth crest of a train of waves is 3.0 m. The waves travel at 3.0 m/s. Find (a) the wavelength, (b) the frequency of the waves.</p>
+          <p>Take care: from the first crest to the sixth there are five complete wavelengths, not six. This is a favourite examination trap.</p>
+          <div class="working">
+<span class="step">(a) 5λ = 3.0 m</span>
+<span class="step cont">λ = <span class="frac"><span class="num">3.0</span><span class="den">5</span></span></span>
+<span class="step cont ans">= <strong>0.60 m</strong></span>
+<span class="step">(b) v = fλ</span>
+<span class="step cont">f = <span class="frac"><span class="num">v</span><span class="den">λ</span></span></span>
+<span class="step cont">= <span class="frac"><span class="num">3.0</span><span class="den">0.60</span></span></span>
+<span class="step cont ans">= <strong>5.0 Hz</strong></span>
+</div>
+          <p>Five crests pass a floating leaf every second.</p>
+          </div>
+        </details>
+        <h2 id="phase">22.6 Phase</h2>
+        <p>Two points are <strong>in phase</strong> if they are at the same stage of vibration — both at a crest, both passing equilibrium moving upwards. All crests are in phase with each other, as are all troughs. Points a whole number of wavelengths apart are in phase.</p>
+        <p>Points at opposite stages are in <strong>antiphase</strong>: a crest and the neighbouring trough, half a wavelength apart. Phase difference is measured as a fraction of a cycle or in degrees (one cycle = 360°): half a wavelength is 180°, a quarter is 90°. Phase decides what happens when waves meet (section 22.10).</p>
+        <p>Phase matters because it decides what happens when waves meet, as section 22.10 shows: waves arriving in phase reinforce each other, waves arriving in antiphase cancel.</p>
+        <h2 id="reflection">22.7 Reflection of Waves</h2>
+        <p>When a wave meets a barrier it cannot pass, it is turned back: <strong>reflection</strong>. A pulse sent along a rope tied to a wall returns along the rope; straight waves in a ripple tank bounce off a straight barrier. The law is the same as for light:</p>
+        <blockquote><p>The angle of incidence equals the angle of reflection, both angles being measured from the normal — the line at right angles to the barrier.</p></blockquote>
+        <p>On reflection, frequency, wavelength and speed are unchanged — the wave is still in the same medium — only direction changes; amplitude may fall slightly. A pulse reflected from a fixed end returns inverted, crest as trough, because the fixed end cannot move.</p>
+        <p>Reflected sound is an <strong>echo</strong>. Water waves reflecting from harbour walls, and radio waves from the ionosphere, allowing reception far beyond the horizon, are other examples.</p>
+        <h2 id="refraction">22.8 Refraction of Waves</h2>
+        <p>When a wave enters a medium where its speed differs, its direction generally changes: <strong>refraction</strong>. In a ripple tank, waves crossing into shallow water slow down, the wavefronts swing round, and the wavelength shortens. The frequency, set by the source, stays the same, so by v = fλ a smaller speed means a smaller wavelength.</p>
+        <p>The rule to remember is:</p>
+        <ul>
+          <li>Entering a medium where it travels more slowly, the wave bends <strong>towards</strong> the normal and its wavelength decreases.</li>
+          <li>Entering a medium where it travels faster, the wave bends <strong>away from</strong> the normal and its wavelength increases.</li>
+          <li>Meeting the boundary head-on (along the normal), the wave changes speed and wavelength but does not bend.</li>
+          <li>The frequency never changes on refraction; it is fixed by the source.</li>
+        </ul>
+        <p>Hence sea waves approaching a sloping beach swing until their crests are almost parallel to the shore: the part in shallower water slows first.</p>
+        <h2 id="diffraction">22.9 Diffraction of Waves</h2>
+        <p>Waves spread out through a gap or round an obstacle: <strong>diffraction</strong>. Straight waves through a narrow gap in a ripple tank emerge as circular waves spreading into the shadow region; waves also bend round the ends of a barrier.</p>
+        <p>How much spreading occurs depends on the size of the gap compared with the wavelength:</p>
+        <ul>
+          <li>If the gap is much wider than the wavelength, the waves pass through almost straight, with only slight bending at the edges.</li>
+          <li>If the gap is about as wide as the wavelength, or narrower, the spreading is very marked and the waves emerge almost as semicircles.</li>
+        </ul>
+        <p>Sound, with wavelengths of about a metre, diffracts round doorways, so we hear someone in the next room without seeing them. Light, of wavelength under a millionth of a metre, diffracts so little at ordinary openings that shadows are sharp. Long radio waves bend round hills and buildings. Diffraction spreads the energy, so amplitude falls, but frequency, wavelength and speed are unchanged.</p>
+        <p>Note that diffraction changes the direction and the amplitude of the wave — the energy is spread over a wider region, so the amplitude falls — but the frequency, wavelength and speed are unchanged.</p>
+        <h2 id="interference">22.10 Superposition and Interference</h2>
+        <p>Two waves can occupy the same region at once. They do not bounce off each other like trolleys; they pass through each other. While they overlap, each particle’s displacement is the sum of the displacements from the two waves separately — the <strong>principle of superposition</strong>:</p>
+        <blockquote><p>When two or more waves meet at a point, the resultant displacement is the sum of the displacements of the individual waves.</p></blockquote>
+        <p>Crest meeting crest on a rope gives, for an instant, a crest of double amplitude; crest meeting an equal trough gives a momentarily straight rope. Each pulse then reappears unchanged on the far side.</p>
+        <p>When two continuous waves of the same frequency overlap, the superposition produces a steady pattern called <strong>interference</strong>:</p>
+        <ul>
+          <li><strong>Constructive interference</strong> occurs where the waves arrive in phase — crest on crest, trough on trough. The amplitudes add, giving a wave of larger amplitude. This happens where the path difference from the two sources is a whole number of wavelengths: 0, λ, 2λ, …</li>
+          <li><strong>Destructive interference</strong> occurs where the waves arrive in antiphase — crest on trough. The amplitudes subtract; if the amplitudes are equal, the result is no vibration at all. This happens where the path difference is an odd number of half-wavelengths: λ/2, 3λ/2, …</li>
+        </ul>
+        <p>Two dippers in a ripple tank show the pattern clearly: lines of large disturbance where crest meets crest, quiet lines where crest meets trough. Interference is a property of waves only — particles cannot cancel so — so observing it is strong evidence of wave behaviour. It explains soap-film colours and dead spots in radio reception.</p>
+        <h2 id="standing-waves">22.11 Standing Waves</h2>
+        <p>When a wave reflects back along its own path, it superposes with the incoming wave of the same frequency. The result may be a <strong>standing wave</strong> (stationary wave): a pattern that does not travel along the medium, as on a plucked guitar string.</p>
+        <p>Some points never move: <strong>nodes</strong>. Midway between them are points of maximum vibration, <strong>antinodes</strong>. Neighbouring nodes are half a wavelength apart; node to next antinode is a quarter wavelength. No energy is transferred along a standing wave.</p>
+        <p>The simplest standing wave on a string fixed at both ends has a node at each end and one antinode in the middle, so the string length is half a wavelength. This <strong>fundamental</strong> mode is the lowest frequency of the string and fixes the note. Faster patterns with more loops are harmonics; standing waves also occur in air columns, as in organ pipes.</p>
+        <details class="fold">
+          <summary><span class="fold-t">Worked example 22.4</span><span class="fold-hint">Fundamental of a stretched string</span><span class="fold-chev" aria-hidden="true">▾</span></summary>
+          <div class="fold-body">
+          <p>A string 0.60 m long, fixed at both ends, vibrates in its fundamental mode at 50 Hz. Find (a) the wavelength of the wave on the string, (b) the speed of waves along the string.</p>
+          <div class="working">
+<span class="step">(a) In the fundamental mode, length of string = <span class="frac"><span class="num">λ</span><span class="den">2</span></span></span>
+<span class="step cont">λ = 2 × 0.60</span>
+<span class="step cont ans">= <strong>1.2 m</strong></span>
+<span class="step">(b) v = fλ</span>
+<span class="step cont">= 50 × 1.2</span>
+<span class="step cont ans">= <strong>60 m/s</strong></span>
+</div>
+          <p>Tightening the string increases this wave speed, and so raises the frequency — which is how a guitar is tuned.</p>
+          </div>
+        </details>
+        <h2 id="ripple-tank">22.12 The Ripple Tank</h2>
+        <p>These behaviours are demonstrated with a <strong>ripple tank</strong>: a shallow tray of water with a glass bottom, lit from above so ripple shadows fall on a screen below. A vibrating bar makes straight waves, a dipping ball circular waves. Barriers, gaps and submerged blocks can be placed in the water.</p>
+        <p>With this one apparatus the student can see, and measure, everything in this topic:</p>
+        <ul>
+          <li><strong>Reflection</strong> — straight waves bounce off a straight barrier with angle of incidence equal to angle of reflection.</li>
+          <li><strong>Refraction</strong> — waves crossing into a shallow region over a glass block slow down, their wavelength shortens, and the wavefronts bend.</li>
+          <li><strong>Diffraction</strong> — waves through a narrow gap spread out as semicircles; the narrower the gap compared with the wavelength, the greater the spreading.</li>
+          <li><strong>Interference</strong> — two dippers produce the pattern of reinforcement and cancellation lines.</li>
+        </ul>
+        <p>Wavelength is measured from the projected image across several wavefronts, dividing by the number of wavelengths and allowing for magnification. Frequency is that of the vibrator, counted against time or found with a stroboscope; speed follows from v = fλ.</p>
+        <details class="fold">
+          <summary><span class="fold-t">Worked example 22.5</span><span class="fold-hint">Frequency and speed in a ripple tank</span><span class="fold-chev" aria-hidden="true">▾</span></summary>
+          <div class="fold-body">
+          <p>In a ripple tank, 30 waves pass a fixed point in 6.0 s. The distance between neighbouring crests is 2.0 cm. Find (a) the frequency, (b) the speed of the waves.</p>
+          <div class="working">
+<span class="step">(a) f = <span class="frac"><span class="num">number of waves</span><span class="den">time taken</span></span></span>
+<span class="step cont">= <span class="frac"><span class="num">30</span><span class="den">6.0</span></span></span>
+<span class="step cont ans">= <strong>5.0 Hz</strong></span>
+<span class="step">(b) λ = 2.0 cm = 0.020 m</span>
+<span class="step">v = fλ</span>
+<span class="step cont">= 5.0 × 0.020</span>
+<span class="step cont ans">= <strong>0.10 m/s</strong></span>
+</div>
+          <p>Convert the wavelength to metres before substituting; mixing centimetres with hertz gives a speed in cm/s, a common source of lost marks.</p>
+          </div>
+        </details>
+        <p>Because water waves behave as light and sound do, the tank gives visible evidence for the wave nature of things we cannot see. Whatever reflects, refracts, diffracts and interferes is behaving as a wave.</p>
+        <h2 id="chapter-summary">22.13 Chapter Summary</h2>
+        <ul>
+          <li>A wave is a travelling disturbance that transfers energy without transferring matter. The particles of the medium vibrate about their equilibrium positions.</li>
+          <li>Mechanical waves need a medium; electromagnetic waves (light, radio) travel through a vacuum.</li>
+          <li>Transverse wave: particles vibrate perpendicular to the direction of travel; crests and troughs. E.g. rope, water surface, light.</li>
+          <li>Longitudinal wave: particles vibrate parallel to the direction of travel; compressions and rarefactions. E.g. sound.</li>
+          <li>Amplitude: maximum displacement from equilibrium (m); greater amplitude, more energy carried.</li>
+          <li>Wavelength λ: distance between successive points in the same state of vibration, e.g. crest to crest (m).</li>
+          <li>Frequency f: number of complete waves per second (Hz), fixed by the source. Period T = 1/f (s).</li>
+          <li>Wave speed v is fixed by the medium. Wave equation: v = fλ.</li>
+          <li>Points a whole number of wavelengths apart are in phase; half a wavelength apart, in antiphase (180°).</li>
+          <li>Reflection: angle of incidence = angle of reflection; f, λ and v unchanged. Echo is reflected sound.</li>
+          <li>Refraction: speed and wavelength change at a boundary, direction bends (towards the normal if slowing down); frequency unchanged.</li>
+          <li>Diffraction: spreading through a gap or round an obstacle, greatest when the gap is about one wavelength wide.</li>
+          <li>Superposition: resultant displacement is the sum of the individual displacements. Interference: constructive where waves arrive in phase (path difference 0, λ, 2λ…), destructive where in antiphase (path difference λ/2, 3λ/2…).</li>
+          <li>Standing wave: superposition of a wave with its reflection; nodes (no motion) and antinodes (maximum motion), node to node = λ/2. Fundamental of a string fixed at both ends: length = λ/2.</li>
+          <li>The ripple tank demonstrates reflection, refraction, diffraction and interference, and allows λ, f and v to be measured.</li>
+        </ul>
+        <h2 id="key-terms">22.14 Key Terms</h2>
+        <div class="tw">
+          <table>
+            <thead><tr><th>Term</th><th>Meaning</th></tr></thead>
+            <tbody>
+              <tr><td>Wave</td><td>Travelling disturbance transferring energy without transferring matter.</td></tr>
+              <tr><td>Medium</td><td>Material through which a mechanical wave travels.</td></tr>
+              <tr><td>Transverse wave</td><td>Particles vibrate perpendicular to the direction of travel; crests and troughs.</td></tr>
+              <tr><td>Longitudinal wave</td><td>Particles vibrate parallel to the direction of travel; compressions and rarefactions.</td></tr>
+              <tr><td>Crest / trough</td><td>Highest / lowest point of a transverse wave.</td></tr>
+              <tr><td>Compression / rarefaction</td><td>Region of crowding / spreading of particles in a longitudinal wave.</td></tr>
+              <tr><td>Amplitude</td><td>Maximum displacement of a particle from its equilibrium position.</td></tr>
+              <tr><td>Wavelength (λ)</td><td>Distance between successive points in the same state of vibration, e.g. crest to crest.</td></tr>
+              <tr><td>Frequency (f)</td><td>Number of complete waves per second; unit hertz (Hz).</td></tr>
+              <tr><td>Period (T)</td><td>Time for one complete wave; T = 1/f.</td></tr>
+              <tr><td>Wavefront</td><td>Line joining points of a wave in the same state of vibration.</td></tr>
+              <tr><td>Phase</td><td>Stage of vibration of a point in its cycle; in phase = same stage, antiphase = opposite.</td></tr>
+              <tr><td>Reflection</td><td>Bouncing of a wave off a barrier; angle of incidence = angle of reflection.</td></tr>
+              <tr><td>Refraction</td><td>Bending of a wave as its speed changes between media; frequency unchanged.</td></tr>
+              <tr><td>Diffraction</td><td>Spreading of waves through a gap or round an obstacle.</td></tr>
+              <tr><td>Superposition</td><td>Resultant displacement where waves meet is the sum of the individual displacements.</td></tr>
+              <tr><td>Interference</td><td>Pattern of reinforcement and cancellation where waves of the same frequency overlap.</td></tr>
+              <tr><td>Standing wave</td><td>Stationary pattern from a wave superposing with its reflection; nodes and antinodes.</td></tr>
+              <tr><td>Node / antinode</td><td>Point of no vibration / maximum vibration in a standing wave.</td></tr>
+              <tr><td>Ripple tank</td><td>Shallow water tray used to demonstrate and measure wave behaviour.</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+      <section class="side">
+        <div class="card" style="background:var(--t-yellow);box-shadow:none">
+          <div class="sec-h">
+            <h2>Practise this topic</h2>
+            <span class="tag soon">Coming soon</span>
+          </div>
+          <p style="margin:0">Topic learning activities are being developed. Use the chapter summary and key terms to consolidate the ideas covered in this lesson.</p>
+        </div>
+      </section>
+      <section class="card side">
+        <div class="sec-h">
+          <h2>Related calculators</h2>
+        </div>
+        <div class="ct"><a class="pop" data-name="wave calculator" href="../../wave-calculator.html"><span class="ic"><svg aria-hidden="true" class="i"><use href="#zap"/></svg></span><strong>Wave Calculator</strong><small>Use the wave speed formula v = fλ to find speed, frequency or wavelength, with unit conversion and sound and wave examples.</small></a><a class="pop" data-name="sound echo calculator" href="../../sound-echo-calculator.html"><span class="ic"><svg aria-hidden="true" class="i"><use href="#zap"/></svg></span><strong>Sound and Echo Calculator</strong><small>Calculate echo distance, the speed of sound at any temperature, thunder distance, the Doppler effect, decibel levels, resonance in pipes and beat frequency.</small></a></div>
+      </section>
+      <div class="pager"><a href="topic-21-the-gas-laws.html"><small>← Previous</small><strong>The Gas Laws</strong></a><a href="topic-23-light-waves.html"><small>Next →</small><strong>Light Waves</strong></a></div>
+    </article>
+  </div>
+  <div class="foot wrap">
+    <div>
+      <a href="../../learn.html">Learn</a><a href="../../library.html">Library</a><a href="../../calculators.html">Calculators</a><a href="../../mathematics.html">Mathematics tools</a><a href="../../physics.html">Physics tools</a><a href="../../chemistry.html">Chemistry tools</a>
+    </div>
+    <div>
+      <a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy.html">Privacy</a><a href="../../terms.html">Terms</a>
+    </div>
+    <p>
+      © 2026 Phademy, Progress Hub Academy. Learn. Practise. Prepare. Progress.
+    </p>
+    <p class="disc">
+      Disclaimer: Phademy is an independent educational platform. We are not affiliated with, endorsed, or sponsored by JAMB, WAEC, NECO, or any official examination body. All practice materials are provided strictly for study and revision purposes.
+    </p>
+  </div>
+</main>
+<nav class="bnav" aria-label="Primary">
+  <a href="../../index.html"><svg class="i" aria-hidden="true"><use href="#home"/></svg><span>Home</span></a><a href="../../learn.html" aria-current="page"><svg class="i" aria-hidden="true"><use href="#learn"/></svg><span>Learn</span></a><a href="../../practise.html" class="mid"><span class="fab"><svg class="i" aria-hidden="true"><use href="#target"/></svg></span><span>Practise</span></a><a href="../../library.html"><svg class="i" aria-hidden="true"><use href="#lib"/></svg><span>Library</span></a><a href="../../calculators.html"><svg class="i" aria-hidden="true"><use href="#calc"/></svg><span>Calculators</span></a>
+</nav>
+<script src="../../consent.js?v=b6" defer></script>
+<script src="../../platform.js?v=b6" defer></script>
+</body>
+</html>

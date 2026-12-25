@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en" data-root="../../">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <script>try{var t=localStorage.getItem("theme")||(matchMedia("(prefers-color-scheme:dark)").matches?"dark":"light");document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
+  <title>Simple Alternating Current (A.C.) Circuits: Physics SS3 Notes | Phademy</title>
+  <meta name="description" content="Alternating current and direct current, peak and r.m.s. values, inductive and capacitive reactance, impedance of a series R-L-C circuit, phase, resonance, power factor and applications, with worked examples.">
+  <meta name="robots" content="index,follow">
+  <meta name="theme-color" content="#0A4A50">
+  <link rel="canonical" href="https://www.phademy.com/learn/physics/topic-35-simple-alternating-current-circuits.html">
+  <link rel="icon" href="../../phademy-icon-192.png?v=2">
+  <link rel="apple-touch-icon" href="../../phademy-icon-192.png?v=2">
+  <link rel="manifest" href="../../manifest.webmanifest">
+  <meta property="og:site_name" content="Phademy (Progress Hub Academy)">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Simple Alternating Current (A.C.) Circuits: Physics SS3 Notes | Phademy">
+  <meta property="og:description" content="Alternating current and direct current, peak and r.m.s. values, inductive and capacitive reactance, impedance of a series R-L-C circuit, phase, resonance, power factor and applications, with worked examples.">
+  <meta property="og:url" content="https://www.phademy.com/learn/physics/topic-35-simple-alternating-current-circuits.html">
+  <meta property="og:image" content="https://www.phademy.com/phademy-og.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../platform.css?v=b9">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "LearningResource", "name": "Simple Alternating Current (A.C.) Circuits", "description": "Alternating current and direct current, peak and r.m.s. values, inductive and capacitive reactance, impedance of a series R-L-C circuit, phase, resonance, power factor and applications, with worked examples.", "url": "https://www.phademy.com/learn/physics/topic-35-simple-alternating-current-circuits.html", "inLanguage": "en", "educationalLevel": "Senior Secondary School SS3", "about": "Physics", "isPartOf": {"@type": "Course", "name": "Physics by topic", "url": "https://www.phademy.com/learn/physics/", "provider": {"@type": "Organization", "name": "Progress Hub Academy (Phademy)", "url": "https://www.phademy.com/"}}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.phademy.com/"}, {"@type": "ListItem", "position": 2, "name": "Learn", "item": "https://www.phademy.com/learn.html"}, {"@type": "ListItem", "position": 3, "name": "Physics", "item": "https://www.phademy.com/learn/physics/"}, {"@type": "ListItem", "position": 4, "name": "Simple Alternating Current (A.C.) Circuits", "item": "https://www.phademy.com/learn/physics/topic-35-simple-alternating-current-circuits.html"}]}]}</script>
+</head>
+<body data-page="chapter" data-u="learn/physics/topic-35-simple-alternating-current-circuits.html" data-t="Simple Alternating Current (A.C.) Circuits" data-s="Physics" data-c="SS3">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+  <symbol id="home" viewBox="0 0 24 24"><path d="M3 11l9-8 9 8v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></symbol>
+  <symbol id="learn" viewBox="0 0 24 24"><path d="M4 5a2 2 0 0 1 2-2h13v15H6a2 2 0 0 0-2 2z"/><path d="M4 20a2 2 0 0 0 2 1h13v-3"/><path d="M9 8h6"/></symbol>
+  <symbol id="target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></symbol>
+  <symbol id="lib" viewBox="0 0 24 24"><path d="M5 4h3v16H5zM10 4h3v16h-3z"/><path d="M15.5 5.5l3-.8 3.2 15-3 .8z"/></symbol>
+  <symbol id="calc" viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="2.5"/><path d="M8 7h8M8.5 12h.01M12 12h.01M15.5 12h.01M8.5 16h.01M12 16h.01M15.5 16h.01"/></symbol>
+  <symbol id="cal" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/></symbol>
+  <symbol id="search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></symbol>
+  <symbol id="menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+  <symbol id="x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+  <symbol id="spark" viewBox="0 0 24 24"><path d="M12 3l2 6 6 2-6 2-2 6-2-6-6-2 6-2z"/></symbol>
+  <symbol id="chev" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></symbol>
+  <symbol id="moon" viewBox="0 0 24 24"><path d="M20 14a8 8 0 1 1-10-10 7 7 0 0 0 10 10z"/></symbol>
+  <symbol id="info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></symbol>
+  <symbol id="mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M3 8l9 6 9-6"/></symbol>
+  <symbol id="doc" viewBox="0 0 24 24"><path d="M6 3h9l4 4v14H6z"/><path d="M14 3v5h5M9 13h7M9 17h7"/></symbol>
+  <symbol id="lock" viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="10" rx="2.5"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></symbol>
+  <symbol id="ok" viewBox="0 0 24 24"><path d="M5 12l5 5 9-10"/></symbol>
+  <symbol id="sigma" viewBox="0 0 24 24"><path d="M18 5H6l6 7-6 7h12"/></symbol>
+  <symbol id="flask" viewBox="0 0 24 24"><path d="M9 3h6M10 3v6l-5 9a2 2 0 0 0 2 3h10a2 2 0 0 0 2-3l-5-9V3M8 14h8"/></symbol>
+  <symbol id="pen" viewBox="0 0 24 24"><path d="M4 20l4-1 11-11-3-3L5 16z"/><path d="M14 6l3 3"/></symbol>
+  <symbol id="leaf" viewBox="0 0 24 24"><path d="M5 19C5 10 10 5 20 5c0 10-5 15-14 15M5 19l8-8"/></symbol>
+  <symbol id="zap" viewBox="0 0 24 24"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></symbol>
+  <symbol id="user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></symbol>
+  <symbol id="users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0M16 4.5a3.5 3.5 0 0 1 0 7M18 14a6 6 0 0 1 3.5 6"/></symbol>
+</defs></svg>
+<a class="skip" href="#main">Skip to content</a>
+<div id="rp"></div>
+<header class="hero slim">
+  <div class="wrap">
+    <div class="topbar">
+      <button class="iconbtn menubtn" id="openMenu" aria-label="Open menu" aria-expanded="false"><svg class="i" aria-hidden="true"><use href="#menu"/></svg></button>
+<a class="logo" href="../../index.html" aria-label="Phademy home"><b>P</b>Phademy</a>
+      <nav class="dnav" aria-label="Main">
+        <a href="../../index.html">Home</a><a href="../../learn.html" aria-current="page">Learn</a><a href="../../practise.html">Practise</a><a href="../../library.html">Library</a><a href="../../calculators.html">Calculators</a>
+      </nav>
+      <span class="sp"></span>
+<a class="iconbtn" href="../../search.html" aria-label="Search"><svg class="i" aria-hidden="true"><use href="#search"/></svg></a><a class="iconbtn" href="../../account.html" aria-label="Account"><svg class="i" aria-hidden="true"><use href="#user"/></svg></a><button class="iconbtn" data-theme-toggle aria-label="Switch light or dark mode"><svg class="i" aria-hidden="true"><use href="#moon"/></svg></button>
+    </div>
+    <div class="ph">
+      <div class="crumbs"><a href="../../index.html">Home</a> / <a href="../../learn.html">Learn</a> / <a href="index.html">Physics</a> / Topic 35</div>
+      <h1>Simple Alternating Current (A.C.) Circuits</h1>
+      <p>Physics · Topic 35 · Book Three · SS3 · WAEC · NECO · UTME</p>
+    </div>
+  </div>
+</header>
+<div class="ov">
+</div>
+<aside class="drawer" aria-label="Menu">
+  <div class="head">
+    <span class="logo"><b>P</b>Phademy</span><button id="closeMenu" aria-label="Close menu"><svg class="i" aria-hidden="true"><use href="#x"/></svg></button>
+  </div>
+  <a class="dl" href="../../index.html"><span class="ic"><svg class="i" aria-hidden="true"><use href="#home"/></svg></span>Home<svg class="i chev" aria-hidden="true"><use href="#chev"/></svg></a><a class="dl" href="../../learn.html"><span class="ic"><svg class="i" aria-hidden="true"><use href="#learn"/></svg></span>Learn<svg class="i chev" aria-hidden="true"><use href="#chev"/></svg></a><a class="dl" href="../../practise.html"><span class="ic"><svg class="i" aria-hidden="true"><use href="#target"/></svg></span>Practise<svg class="i chev" aria-hidden="true"><use href="#chev"/></svg></a><a class="dl" href="../../library.html"><span class="ic"><svg class="i" aria-hidden="true"><use href="#lib"/></svg></span>Library<svg class="i chev" aria-hidden="true"><use href="#chev"/></svg></a><a class="dl" href="../../calculators.html"><span class="ic"><svg class="i" aria-hidden="true"><use href="#calc"/></svg></span>Calculators<svg class="i chev" aria-hidden="true"><use href="#chev"/></svg></a><a class="dl" href="../../planner.html"><span class="ic"><svg class="i" aria-hidden="true"><use href="#cal"/></svg></span>Study Planner<svg class="i chev" aria-hidden="true"><use href="#chev"/></svg></a><a class="dl" href="../../account.html"><span class="ic"><svg class="i" aria-hidden="true"><use href="#user"/></svg></span>Account<svg class="i chev" aria-hidden="true"><use href="#chev"/></svg></a><a class="dl" href="../../about.html"><span class="ic"><svg class="i" aria-hidden="true"><use href="#info"/></svg></span>About<svg class="i chev" aria-hidden="true"><use href="#chev"/></svg></a><a class="dl" href="../../contact.html"><span class="ic"><svg class="i" aria-hidden="true"><use href="#mail"/></svg></span>Contact<svg class="i chev" aria-hidden="true"><use href="#chev"/></svg></a><a class="dl" href="../../privacy.html"><span class="ic"><svg class="i" aria-hidden="true"><use href="#lock"/></svg></span>Privacy<svg class="i chev" aria-hidden="true"><use href="#chev"/></svg></a><a class="dl" href="../../terms.html"><span class="ic"><svg class="i" aria-hidden="true"><use href="#doc"/></svg></span>Terms<svg class="i chev" aria-hidden="true"><use href="#chev"/></svg></a>
+</aside>
+<main id="main">
+  <div class="wrap stack pull">
+    <article class="card" style="padding:18px 16px">
+      <div class="tools"><button class="btn out" id="fdn" aria-label="Smaller text">A−</button><button class="btn out" id="fup" aria-label="Larger text">A+</button><button class="btn tl" id="markdone" aria-pressed="false">Mark as completed</button></div>
+      <details class="toc">
+        <summary>On this page (11 sections)</summary>
+        <ol>
+          <li><a href="#introduction">35.1 Introduction</a></li>
+          <li><a href="#ac-and-dc">35.2 Alternating Current and Direct Current</a></li>
+          <li><a href="#peak-and-rms">35.3 Peak Values and R.M.S. Values</a></li>
+          <li><a href="#r-l-c-behaviour">35.4 Resistor, Inductor and Capacitor in an A.C. Circuit</a></li>
+          <li><a href="#reactance">35.5 Reactance</a></li>
+          <li><a href="#impedance">35.6 Impedance of a Series R-L-C Circuit</a></li>
+          <li><a href="#resonance">35.7 Resonance</a></li>
+          <li><a href="#power-factor">35.8 Power in an A.C. Circuit and Power Factor</a></li>
+          <li><a href="#applications">35.9 Applications of A.C. Circuits</a></li>
+          <li><a href="#chapter-summary">35.10 Chapter Summary</a></li>
+          <li><a href="#key-terms">35.11 Key Terms</a></li>
+        </ol>
+      </details>
+      <div class="reader">
+        <details class="fold" id="introduction">
+          <summary><span class="fold-t">35.1 Introduction</span><span class="fold-hint">Tap to read the introduction</span><span class="fold-chev" aria-hidden="true">▾</span></summary>
+          <div class="fold-body">
+          <p>The current from a torch battery flows one way only, but the current that NEPA supplies to our homes, and that the small generator produces when the light goes, keeps changing direction — fifty times every second. This is <strong>alternating current</strong>, and it behaves in some ways quite differently from the steady current of Topic 31. A coil of wire or a capacitor, which do little in a steady d.c. circuit, oppose an alternating current in a way that depends on its frequency, and they push the current out of step with the voltage. This topic explains peak and r.m.s. values, reactance, impedance, phase, resonance and power factor, the ideas behind radio tuning, fluorescent lamps and the electricity meter.</p>
+          </div>
+        </details>
+
+        <h2 id="ac-and-dc">35.2 Alternating Current and Direct Current</h2>
+        <p>In <strong>direct current (d.c.)</strong> the charge flows in one direction only. A cell, a battery, a solar panel and a phone charger after rectification all supply d.c. The current may be steady, as from a torch battery, or it may rise and fall, but it never reverses. On a graph of current against time, d.c. stays on one side of the time axis.</p>
+        <p>In <strong>alternating current (a.c.)</strong> the current repeatedly reverses its direction, and its magnitude rises and falls in a regular pattern. A rotating-coil generator naturally produces a.c.: as the coil turns in the magnetic field, the induced e.m.f. grows, falls to zero, reverses, grows the other way, and so on. The graph of voltage or current against time is a <strong>sine wave</strong>. If the peak (maximum) voltage is V<sub>0</sub>, the voltage at time t is</p>
+        <blockquote><p><strong>V = V<sub>0</sub> sin 2πft</strong> &nbsp; and similarly &nbsp; <strong>I = I<sub>0</sub> sin 2πft</strong></p></blockquote>
+        <p>where f is the <strong>frequency</strong>, the number of complete cycles per second, measured in hertz (Hz). The Nigerian mains supply has a frequency of <strong>50 Hz</strong>: the current goes through 50 complete cycles every second, reversing direction 100 times a second. One cycle takes the <strong>periodic time</strong> T = 1/f = 1/50 = 0.020 s. A bulb on the mains is therefore actually flashing 100 times a second, far too fast for the eye to notice, and its hot filament hardly cools between peaks.</p>
+        <p>Why is a.c. used for the mains instead of d.c.? The chief reason is the <strong>transformer</strong>. A transformer works only with a changing current, and it can step the voltage up to hundreds of thousands of volts for transmission along the national grid — so that the current, and with it the I<sup>2</sup>R heating loss in the cables, is small — and step it down again to about 240 V for safe use in the home. Generators also produce a.c. naturally, and a.c. motors are simple and rugged. D.c. is still needed where chemistry or electronics demand one-way flow: batteries, electrolysis, radios, computers and phone charging, which is why chargers contain rectifiers to convert a.c. to d.c.</p>
+        <p>An oscilloscope connected across an a.c. supply shows the sine wave directly, and from the trace the peak voltage and the periodic time (hence the frequency) can be measured. An ordinary moving-coil meter, however, cannot follow the rapid reversals; its pointer would merely tremble about zero. A.c. meters are therefore made to read a special average value, the r.m.s. value, to which we now turn.</p>
+
+        <h2 id="peak-and-rms">35.3 Peak Values and R.M.S. Values</h2>
+        <p>The <strong>peak value</strong> of an alternating voltage or current is its maximum value in either direction, V<sub>0</sub> or I<sub>0</sub>. The simple average over a whole cycle is zero, since the positive half cancels the negative half, so it tells us nothing about the heating effect. What matters for a heater or a bulb is the average of the <em>square</em>, because power depends on V<sup>2</sup> and I<sup>2</sup>, which are positive in both halves of the cycle.</p>
+        <p>The <strong>root-mean-square (r.m.s.) value</strong> is defined as the steady d.c. value which would produce the same heating effect in the same resistor in the same time. For a sine wave, working out the mean of the square gives the simple result</p>
+        <blockquote><p><strong>V<sub>rms</sub> = V<sub>0</sub>/√2 ≈ 0.707 V<sub>0</sub></strong> &nbsp; and &nbsp; <strong>I<sub>rms</sub> = I<sub>0</sub>/√2 ≈ 0.707 I<sub>0</sub></strong></p></blockquote>
+        <p>Equally, V<sub>0</sub> = √2 × V<sub>rms</sub> ≈ 1.414 V<sub>rms</sub>. Whenever an a.c. voltage or current is quoted without qualification — "240 V mains", "a 5 A fuse", the rating plate of a generator — it is the r.m.s. value that is meant. A.c. ammeters and voltmeters read r.m.s. values. Thus a 240 V, 60 W bulb on the mains behaves exactly as it would on a steady 240 V d.c. supply: it takes 0.25 A (r.m.s.) and dissipates 60 W, even though the voltage across it is actually swinging between about +340 V and −340 V. This equivalence is the whole point of the r.m.s. value, and it lets us use the familiar d.c. formulae P = VI, V = IR and so on with r.m.s. values, provided we are careful about phase (35.8).</p>
+        <details class="fold">
+          <summary><span class="fold-t">Worked example 35.1</span><span class="fold-hint">Peak voltage of the mains</span><span class="fold-chev" aria-hidden="true">▾</span></summary>
+          <div class="fold-body">
+          <p>The mains supply is quoted as 240 V, 50 Hz. Calculate (a) the peak voltage, (b) the periodic time, (c) the peak current taken by a 240 V, 960 W electric iron.</p>
+          <div class="working">
+<span class="step">(a) V<sub>0</sub> = √2 × V<sub>rms</sub></span>
+<span class="step cont">= 1.414 × 240</span>
+<span class="step cont ans">≈ <strong>339 V</strong></span>
+<span class="step">(b) T = <span class="frac"><span class="num">1</span><span class="den">f</span></span></span>
+<span class="step cont">= <span class="frac"><span class="num">1</span><span class="den">50</span></span></span>
+<span class="step cont ans">= <strong>0.020 s</strong></span>
+<span class="step">(c) I<sub>rms</sub> = <span class="frac"><span class="num">P</span><span class="den">V<sub>rms</sub></span></span></span>
+<span class="step cont">= <span class="frac"><span class="num">960</span><span class="den">240</span></span></span>
+<span class="step cont">= 4.0 A</span>
+<span class="step cont">I<sub>0</sub> = √2 × I<sub>rms</sub> = 1.414 × 4.0</span>
+<span class="step cont ans">≈ <strong>5.7 A</strong></span>
+</div>
+          <p>The insulation of mains cables and appliances must withstand the 339 V peak, not merely 240 V.</p>
+          </div>
+        </details>
+
+        <h2 id="r-l-c-behaviour">35.4 Resistor, Inductor and Capacitor in an A.C. Circuit</h2>
+        <p>Three components behave in three different ways when an alternating voltage is applied across them. The difference lies in <strong>phase</strong>: whether the current peaks at the same instant as the voltage, or earlier, or later. We describe phase by an angle: one complete cycle is 360°, so a quarter of a cycle is 90°.</p>
+        <p><strong>Pure resistor.</strong> The current through a resistor is at every instant given by Ohm's law, I = V/R, so current and voltage rise, fall and reverse together. They are <strong>in phase</strong> (phase difference 0°). This is the behaviour of a bulb filament, a heater or an iron — practically pure resistance — and the average power is simply V<sub>rms</sub>I<sub>rms</sub>.</p>
+        <p><strong>Pure inductor (coil).</strong> A coil has <strong>inductance</strong> L, measured in henrys (H). When the current through it tries to change, the changing magnetic field induces an e.m.f. in the coil opposing the change (Lenz's law, Topic 34). The current therefore cannot keep up with the voltage: it reaches its peak a quarter of a cycle <em>after</em> the voltage. In a pure inductor the <strong>current lags the voltage by 90°</strong>. In steady d.c. the current eventually becomes constant, the induced e.m.f. vanishes, and only the small resistance of the copper wire remains — which is why a coil connected across a battery may overheat, while on a.c. it limits the current safely. A pure inductor takes no average power: energy stored in its magnetic field in one quarter-cycle is handed back in the next.</p>
+        <p><strong>Pure capacitor.</strong> A capacitor in a d.c. circuit charges up and then blocks the current completely. On a.c. it charges one way, discharges, charges the other way, and so on, so current flows in the wires on both sides even though no charge crosses the gap between the plates. The current is greatest when the capacitor is uncharged and the voltage across it is zero, and falls to zero when the capacitor is fully charged and the voltage is at its peak. In a pure capacitor the <strong>current leads the voltage by 90°</strong> — the exact opposite of the inductor. Like the inductor, a pure capacitor takes no average power; energy stored in its electric field is returned each cycle.</p>
+        <p>A memory aid is <strong>CIVIL</strong>: in a <strong>C</strong>apacitor, <strong>I</strong> comes before <strong>V</strong>; in an inductor (<strong>L</strong>), <strong>V</strong> comes before <strong>I</strong>. Real coils also have resistance, so in practice the lag is less than 90°, and real capacitors leak slightly, but the pure cases are the building blocks for everything that follows.</p>
+
+        <h2 id="reactance">35.5 Reactance</h2>
+        <p>Although a pure inductor or capacitor dissipates no power, each opposes the alternating current and limits its size. This opposition is called <strong>reactance</strong>, symbol X, and like resistance it is measured in ohms: X = V<sub>rms</sub>/I<sub>rms</sub> for the component. Unlike resistance, however, reactance depends on the frequency.</p>
+        <p>For an inductor of inductance L, the <strong>inductive reactance</strong> is</p>
+        <blockquote><p><strong>X<sub>L</sub> = 2πfL</strong> &nbsp; (ohms, with f in hertz and L in henrys)</p></blockquote>
+        <p>The faster the current tries to change (higher f) or the stronger the coil's opposition to change (larger L), the greater the reactance. At zero frequency (d.c.) X<sub>L</sub> = 0, as we saw. A choke coil in a fluorescent lamp or a power supply uses this: it passes d.c. easily but chokes back a.c.</p>
+        <p>For a capacitor of capacitance C, the <strong>capacitive reactance</strong> is</p>
+        <blockquote><p><strong>X<sub>C</sub> = 1/(2πfC)</strong> &nbsp; (ohms, with f in hertz and C in farads)</p></blockquote>
+        <p>Here the reactance <em>falls</em> as frequency rises: at high frequency the capacitor charges and discharges so rapidly that it hardly impedes the current, while at zero frequency X<sub>C</sub> is infinite — it blocks d.c. altogether. A large capacitance also gives small reactance, since a big capacitor takes a large charge for a small voltage. Remember to convert microfarads to farads: 1 µF = 10<sup>−6</sup> F. Forgetting this is the commonest source of error in these calculations.</p>
+        <details class="fold">
+          <summary><span class="fold-t">Worked example 35.2</span><span class="fold-hint">Current through an inductor</span><span class="fold-chev" aria-hidden="true">▾</span></summary>
+          <div class="fold-body">
+          <p>A coil of inductance 0.20 H and negligible resistance is connected across a 240 V, 50 Hz supply. Calculate (a) its reactance, (b) the r.m.s. current, (c) the current if the frequency were doubled.</p>
+          <div class="working">
+<span class="step">(a) X<sub>L</sub> = 2πfL</span>
+<span class="step cont">= 2 × 3.142 × 50 × 0.20</span>
+<span class="step cont ans">≈ <strong>62.8 Ω</strong></span>
+<span class="step">(b) I<sub>rms</sub> = <span class="frac"><span class="num">V<sub>rms</sub></span><span class="den">X<sub>L</sub></span></span></span>
+<span class="step cont">= <span class="frac"><span class="num">240</span><span class="den">62.8</span></span></span>
+<span class="step cont ans">≈ <strong>3.8 A</strong>, lagging the voltage by 90°</span>
+<span class="step">(c) Doubling f doubles X<sub>L</sub> to about 126 Ω, so the current is halved:</span>
+<span class="step cont ans">I<sub>rms</sub> ≈ <strong>1.9 A</strong></span>
+</div>
+          <p>On 240 V d.c. this same coil, with only its small wire resistance, would take a dangerously large current.</p>
+          </div>
+        </details>
+        <details class="fold">
+          <summary><span class="fold-t">Worked example 35.3</span><span class="fold-hint">Current through a capacitor</span><span class="fold-chev" aria-hidden="true">▾</span></summary>
+          <div class="fold-body">
+          <p>A capacitor of capacitance 20 µF is connected across a 240 V, 50 Hz supply. Calculate (a) its reactance, (b) the r.m.s. current.</p>
+          <div class="working">
+<span class="step">C = 20 µF = 20 × 10<sup>−6</sup> F</span>
+<span class="step">(a) X<sub>C</sub> = <span class="frac"><span class="num">1</span><span class="den">2πfC</span></span></span>
+<span class="step cont">= <span class="frac"><span class="num">1</span><span class="den">2 × 3.142 × 50 × 20 × 10<sup>−6</sup></span></span></span>
+<span class="step cont">= <span class="frac"><span class="num">1</span><span class="den">6.28 × 10<sup>−3</sup></span></span></span>
+<span class="step cont ans">≈ <strong>159 Ω</strong></span>
+<span class="step">(b) I<sub>rms</sub> = <span class="frac"><span class="num">V<sub>rms</sub></span><span class="den">X<sub>C</sub></span></span></span>
+<span class="step cont">= <span class="frac"><span class="num">240</span><span class="den">159</span></span></span>
+<span class="step cont ans">≈ <strong>1.5 A</strong>, leading the voltage by 90°</span>
+</div>
+          <p>No charge crosses the capacitor's insulation, yet 1.5 A flows in the leads as the plates charge and discharge 50 times a second.</p>
+          </div>
+        </details>
+
+        <h2 id="impedance">35.6 Impedance of a Series R-L-C Circuit</h2>
+        <p>Most real a.c. circuits contain resistance, inductance and capacitance together: a motor is resistance and inductance; a radio tuning circuit is all three. Consider a resistor R, an inductor L and a capacitor C in <strong>series</strong> across an a.c. supply. The same current I flows through all three, but the voltages across them are not in phase with one another: V<sub>R</sub> = IR is in phase with I, V<sub>L</sub> = IX<sub>L</sub> is 90° ahead of I, and V<sub>C</sub> = IX<sub>C</sub> is 90° behind I. V<sub>L</sub> and V<sub>C</sub> are therefore in direct opposition, and the net reactive voltage is I(X<sub>L</sub> − X<sub>C</sub>).</p>
+        <p>Because the resistive and reactive voltages are at right angles, they must be added as vectors, like perpendicular forces, not by simple arithmetic. The total opposition of the circuit is its <strong>impedance</strong> Z, also in ohms:</p>
+        <blockquote><p><strong>Z = √[ R<sup>2</sup> + (X<sub>L</sub> − X<sub>C</sub>)<sup>2</sup> ]</strong> &nbsp; and &nbsp; <strong>I<sub>rms</sub> = V<sub>rms</sub>/Z</strong></p></blockquote>
+        <p>The supply voltage leads or lags the current by the <strong>phase angle</strong> φ (phi), given by</p>
+        <blockquote><p><strong>tan φ = (X<sub>L</sub> − X<sub>C</sub>)/R</strong></p></blockquote>
+        <p>If X<sub>L</sub> &gt; X<sub>C</sub> the circuit is mainly inductive and the current <strong>lags</strong> the voltage; if X<sub>C</sub> &gt; X<sub>L</sub> it is mainly capacitive and the current <strong>leads</strong>. A diagram of these voltage vectors, drawn to scale with V<sub>R</sub> horizontal and (V<sub>L</sub> − V<sub>C</sub>) vertical, is called a <strong>phasor diagram</strong>; the supply voltage is the hypotenuse, V = √[V<sub>R</sub><sup>2</sup> + (V<sub>L</sub> − V<sub>C</sub>)<sup>2</sup>]. Notice that V<sub>L</sub> or V<sub>C</sub> alone can be larger than the supply voltage — they partly cancel each other — a point that surprises many students but follows directly from the phasor diagram. The special cases fit the same formula: with no capacitor, Z = √(R<sup>2</sup> + X<sub>L</sub><sup>2</sup>) for a coil with resistance; with no inductor, Z = √(R<sup>2</sup> + X<sub>C</sub><sup>2</sup>).</p>
+        <details class="fold">
+          <summary><span class="fold-t">Worked example 35.4</span><span class="fold-hint">A series R-L-C circuit</span><span class="fold-chev" aria-hidden="true">▾</span></summary>
+          <div class="fold-body">
+          <p>A resistor of 30 Ω, an inductor of reactance 80 Ω and a capacitor of reactance 40 Ω are connected in series across a 240 V a.c. supply. Calculate (a) the impedance, (b) the r.m.s. current, (c) the phase angle, (d) the voltage across each component.</p>
+          <div class="working">
+<span class="step">(a) X<sub>L</sub> − X<sub>C</sub> = 80 − 40 = 40 Ω</span>
+<span class="step cont">Z = √[ R<sup>2</sup> + (X<sub>L</sub> − X<sub>C</sub>)<sup>2</sup> ]</span>
+<span class="step cont">= √[ 30<sup>2</sup> + 40<sup>2</sup> ]</span>
+<span class="step cont">= √[ 900 + 1600 ] = √2500</span>
+<span class="step cont ans">= <strong>50 Ω</strong></span>
+<span class="step">(b) I<sub>rms</sub> = <span class="frac"><span class="num">V<sub>rms</sub></span><span class="den">Z</span></span></span>
+<span class="step cont">= <span class="frac"><span class="num">240</span><span class="den">50</span></span></span>
+<span class="step cont ans">= <strong>4.8 A</strong></span>
+<span class="step">(c) tan φ = <span class="frac"><span class="num">X<sub>L</sub> − X<sub>C</sub></span><span class="den">R</span></span> = <span class="frac"><span class="num">40</span><span class="den">30</span></span> = 1.33</span>
+<span class="step cont ans">φ ≈ <strong>53°</strong>, current lagging (X<sub>L</sub> &gt; X<sub>C</sub>)</span>
+<span class="step">(d) V<sub>R</sub> = IR = 4.8 × 30 = <strong>144 V</strong></span>
+<span class="step cont">V<sub>L</sub> = IX<sub>L</sub> = 4.8 × 80 = <strong>384 V</strong></span>
+<span class="step cont">V<sub>C</sub> = IX<sub>C</sub> = 4.8 × 40 = <strong>192 V</strong></span>
+</div>
+          <p>Check by phasors: √[144<sup>2</sup> + (384 − 192)<sup>2</sup>] = √[144<sup>2</sup> + 192<sup>2</sup>] = 240 V, the supply voltage. Simply adding 144 + 384 + 192 would be quite wrong.</p>
+          </div>
+        </details>
+
+        <h2 id="resonance">35.7 Resonance</h2>
+        <p>As the frequency of the supply is varied, X<sub>L</sub> = 2πfL rises while X<sub>C</sub> = 1/(2πfC) falls. At one particular frequency the two reactances are exactly equal and cancel:</p>
+        <blockquote><p><strong>X<sub>L</sub> = X<sub>C</sub></strong> &nbsp; at the <strong>resonant frequency</strong> &nbsp; <strong>f<sub>0</sub> = 1/(2π√(LC))</strong></p></blockquote>
+        <p>At resonance the impedance is at its <strong>minimum</strong>, Z = R, so the current is at its <strong>maximum</strong>, I = V/R, and current and voltage are exactly <strong>in phase</strong> (φ = 0). The voltages across L and C are equal and opposite, and may each be many times the supply voltage if R is small — the circuit magnifies voltage, which must be allowed for in insulation. A graph of current against frequency shows a sharp peak at f<sub>0</sub>; the smaller the resistance, the sharper and taller the peak, and the more selective the circuit.</p>
+        <p>This is the principle of <strong>tuning a radio or television</strong>. The aerial picks up signals from many stations at once, all of different frequencies. The tuning circuit — a coil and a variable capacitor — is adjusted, by turning the tuning knob to change C, until its resonant frequency equals the frequency of the wanted station. That station's signal then produces a large current, while all others, off resonance, produce only tiny currents and are rejected. The same principle is used in filters that separate signals of different frequencies, and unwanted resonance must be avoided in power circuits, where the large currents and voltages could damage equipment.</p>
+        <details class="fold">
+          <summary><span class="fold-t">Worked example 35.5</span><span class="fold-hint">Resonant frequency and current</span><span class="fold-chev" aria-hidden="true">▾</span></summary>
+          <div class="fold-body">
+          <p>A coil of inductance 0.10 H is connected in series with a capacitor of 10 µF and a resistor of 20 Ω across a 100 V a.c. supply of variable frequency. Calculate (a) the resonant frequency, (b) the current at resonance.</p>
+          <div class="working">
+<span class="step">C = 10 µF = 10 × 10<sup>−6</sup> F</span>
+<span class="step">(a) f<sub>0</sub> = <span class="frac"><span class="num">1</span><span class="den">2π√(LC)</span></span></span>
+<span class="step cont">LC = 0.10 × 10 × 10<sup>−6</sup> = 1.0 × 10<sup>−6</sup></span>
+<span class="step cont">√(LC) = 1.0 × 10<sup>−3</sup></span>
+<span class="step cont">f<sub>0</sub> = <span class="frac"><span class="num">1</span><span class="den">2 × 3.142 × 1.0 × 10<sup>−3</sup></span></span></span>
+<span class="step cont ans">≈ <strong>159 Hz</strong></span>
+<span class="step">(b) At resonance Z = R = 20 Ω</span>
+<span class="step cont">I<sub>rms</sub> = <span class="frac"><span class="num">V<sub>rms</sub></span><span class="den">R</span></span> = <span class="frac"><span class="num">100</span><span class="den">20</span></span></span>
+<span class="step cont ans">= <strong>5.0 A</strong>, in phase with the voltage</span>
+</div>
+          <p>At any other frequency the impedance exceeds 20 Ω and the current is less than 5.0 A.</p>
+          </div>
+        </details>
+
+        <h2 id="power-factor">35.8 Power in an A.C. Circuit and Power Factor</h2>
+        <p>Only resistance dissipates power on average; pure inductance and capacitance merely store energy and return it. When current and voltage are out of phase by φ, the average power taken from the supply is</p>
+        <blockquote><p><strong>P = V<sub>rms</sub>I<sub>rms</sub> cos φ</strong></p></blockquote>
+        <p>The quantity <strong>cos φ</strong> is called the <strong>power factor</strong> of the circuit. For a pure resistor φ = 0 and cos φ = 1, giving the familiar P = VI. For a pure inductor or capacitor φ = 90° and cos φ = 0: current flows, yet no average power is taken. From the phasor diagram, cos φ = V<sub>R</sub>/V = R/Z, so the power can equally be written P = I<sub>rms</sub><sup>2</sup>R, the heating in the resistance alone — a useful check.</p>
+        <p>The product V<sub>rms</sub>I<sub>rms</sub> is called the <strong>apparent power</strong>, measured in volt-amperes (VA) to distinguish it from the true power in watts. A generator or transformer is rated in VA (or kVA) because its windings must carry the full current, whatever the phase, and its heating depends on that current. A low power factor is wasteful: a factory full of induction motors, which are inductive and make the current lag, draws a large current for a modest true power, overloading cables and transformers and causing extra I<sup>2</sup>R losses. Electricity companies therefore penalise industrial users with a poor power factor. The remedy is <strong>power-factor correction</strong>: capacitors are connected across the supply, their leading current cancelling part of the motors' lagging current, bringing φ nearer zero and reducing the current drawn from the mains for the same useful power. The capacitors fitted in fluorescent lamp fittings and across factory supplies serve exactly this purpose.</p>
+        <details class="fold">
+          <summary><span class="fold-t">Worked example 35.6</span><span class="fold-hint">Power and power factor of a motor</span><span class="fold-chev" aria-hidden="true">▾</span></summary>
+          <div class="fold-body">
+          <p>An electric motor takes a current of 5.0 A from a 240 V a.c. supply at a power factor of 0.80 (lagging). Calculate (a) the apparent power, (b) the true power taken by the motor, (c) the phase angle between voltage and current.</p>
+          <div class="working">
+<span class="step">(a) Apparent power = V<sub>rms</sub>I<sub>rms</sub></span>
+<span class="step cont">= 240 × 5.0</span>
+<span class="step cont ans">= <strong>1200 VA</strong> (1.2 kVA)</span>
+<span class="step">(b) P = V<sub>rms</sub>I<sub>rms</sub> cos φ</span>
+<span class="step cont">= 240 × 5.0 × 0.80</span>
+<span class="step cont ans">= <strong>960 W</strong></span>
+<span class="step">(c) cos φ = 0.80</span>
+<span class="step cont ans">φ ≈ <strong>37°</strong>, current lagging</span>
+</div>
+          <p>The supply cables must carry the full 5.0 A although only 960 W is usefully taken; at unity power factor the same power would need only 4.0 A.</p>
+          </div>
+        </details>
+
+        <h2 id="applications">35.9 Applications of A.C. Circuits</h2>
+        <ul>
+          <li><strong>Power transmission:</strong> transformers step a.c. up for the national grid and down for the home, cutting I<sup>2</sup>R losses; generators and most motors are a.c. machines.</li>
+          <li><strong>Radio and television tuning:</strong> a series (or parallel) L-C circuit at resonance selects one station's frequency and rejects the rest; turning the knob changes C, hence f<sub>0</sub> = 1/(2π√(LC)).</li>
+          <li><strong>Fluorescent lamps:</strong> the choke (inductor) in series limits the current once the tube strikes, its reactance doing the job without wasting much power as a resistor would; a capacitor across the fitting corrects the power factor.</li>
+          <li><strong>Filters and smoothing:</strong> a capacitor passes a.c. but blocks d.c., so it can separate an alternating signal from a steady voltage; an inductor does the opposite, passing d.c. and choking a.c. Together they smooth the output of power supplies and separate frequencies in loudspeaker crossover networks, sending low notes to the woofer and high notes to the tweeter.</li>
+          <li><strong>Ceiling fans and motors:</strong> a capacitor in series with an auxiliary winding shifts the phase of its current, producing the rotating field that starts a single-phase induction motor; the "capacitor" that fails in a fan is this component.</li>
+          <li><strong>Power-factor correction:</strong> capacitor banks in factories cancel the lagging current of motors, reducing the mains current, cable losses and electricity charges.</li>
+          <li><strong>Measurement:</strong> a.c. meters read r.m.s. values; the oscilloscope shows the waveform, peak value and frequency directly.</li>
+        </ul>
+        <p>Next we leave circuits for the structure of matter itself: the models of the atom.</p>
+
+        <h2 id="chapter-summary">35.10 Chapter Summary</h2>
+        <ul>
+          <li>D.c. flows one way only; a.c. reverses regularly, V = V<sub>0</sub> sin 2πft. Nigerian mains: about 240 V (r.m.s.), 50 Hz, T = 0.020 s. A.c. allows transformers and efficient transmission.</li>
+          <li>R.m.s. value = the d.c. value giving the same heating. For a sine wave V<sub>rms</sub> = V<sub>0</sub>/√2 ≈ 0.707V<sub>0</sub>; V<sub>0</sub> ≈ 1.414V<sub>rms</sub>. Quoted a.c. values and meter readings are r.m.s.</li>
+          <li>Phase: resistor — I and V in phase; pure inductor — I lags V by 90°; pure capacitor — I leads V by 90° (CIVIL). Pure L and C take no average power.</li>
+          <li>Reactance (ohms): X<sub>L</sub> = 2πfL, rising with f; X<sub>C</sub> = 1/(2πfC), falling with f. A capacitor blocks d.c.; an inductor passes it.</li>
+          <li>Series R-L-C impedance: Z = √[R<sup>2</sup> + (X<sub>L</sub> − X<sub>C</sub>)<sup>2</sup>]; I<sub>rms</sub> = V<sub>rms</sub>/Z; tan φ = (X<sub>L</sub> − X<sub>C</sub>)/R. Voltages add as phasors, not arithmetically.</li>
+          <li>Resonance: X<sub>L</sub> = X<sub>C</sub>, f<sub>0</sub> = 1/(2π√(LC)); Z minimum (= R), current maximum and in phase with V. Used in radio tuning and filters.</li>
+          <li>Average power P = V<sub>rms</sub>I<sub>rms</sub> cos φ = I<sub>rms</sub><sup>2</sup>R. Power factor cos φ = R/Z; apparent power V<sub>rms</sub>I<sub>rms</sub> is in VA. Capacitors correct a lagging power factor.</li>
+        </ul>
+
+        <h2 id="key-terms">35.11 Key Terms</h2>
+        <div class="tw">
+          <table>
+            <thead><tr><th>Term</th><th>Meaning</th></tr></thead>
+            <tbody>
+              <tr><td>Alternating current (a.c.)</td><td>Current that repeatedly reverses direction, usually sinusoidally; mains frequency 50 Hz.</td></tr>
+              <tr><td>Direct current (d.c.)</td><td>Current flowing in one direction only, e.g. from a battery.</td></tr>
+              <tr><td>Peak value</td><td>Maximum value of an alternating voltage or current, V<sub>0</sub> or I<sub>0</sub>.</td></tr>
+              <tr><td>R.m.s. value</td><td>D.c. value giving the same heating effect; V<sub>rms</sub> = V<sub>0</sub>/√2 for a sine wave.</td></tr>
+              <tr><td>Phase / phase angle φ</td><td>How far the current is ahead of or behind the voltage, in degrees of the cycle.</td></tr>
+              <tr><td>Inductance</td><td>Property of a coil opposing changes of current, L in henrys (H).</td></tr>
+              <tr><td>Reactance</td><td>Opposition of an inductor or capacitor to a.c., X in ohms; depends on frequency.</td></tr>
+              <tr><td>Inductive reactance</td><td>X<sub>L</sub> = 2πfL; current lags voltage by 90° in a pure inductor.</td></tr>
+              <tr><td>Capacitive reactance</td><td>X<sub>C</sub> = 1/(2πfC); current leads voltage by 90° in a pure capacitor.</td></tr>
+              <tr><td>Impedance</td><td>Total opposition of an a.c. circuit, Z = √[R<sup>2</sup> + (X<sub>L</sub> − X<sub>C</sub>)<sup>2</sup>], in ohms.</td></tr>
+              <tr><td>Phasor diagram</td><td>Vector diagram of a.c. voltages or currents showing their phases.</td></tr>
+              <tr><td>Resonance</td><td>Condition X<sub>L</sub> = X<sub>C</sub> at f<sub>0</sub> = 1/(2π√(LC)); Z = R minimum, current maximum.</td></tr>
+              <tr><td>Power factor</td><td>cos φ = R/Z; P = V<sub>rms</sub>I<sub>rms</sub> cos φ.</td></tr>
+              <tr><td>Apparent power</td><td>V<sub>rms</sub>I<sub>rms</sub>, measured in volt-amperes (VA).</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+      <section class="side">
+        <div class="card" style="background:var(--t-yellow);box-shadow:none">
+          <div class="sec-h">
+            <h2>Practise this topic</h2>
+            <span class="tag soon">Coming soon</span>
+          </div>
+          <p style="margin:0">Topic learning activities are being developed. Use the chapter summary and key terms to consolidate the ideas covered in this lesson.</p>
+        </div>
+      </section>
+      <section class="card side">
+        <div class="sec-h">
+          <h2>Related calculators</h2>
+        </div>
+        <div class="ct"><a class="pop" data-name="ohms law calculator" href="../../ohms-law-calculator.html"><span class="ic"><svg aria-hidden="true" class="i"><use href="#zap"/></svg></span><strong>Ohm's Law Calculator</strong><small>Calculate voltage, current, resistance and power with Ohm's law.</small></a><a class="pop" data-name="electric circuits calculator" href="../../electric-circuits-calculator.html"><span class="ic"><svg aria-hidden="true" class="i"><use href="#zap"/></svg></span><strong>Electric Circuits Calculator</strong><small>Analyse series, parallel and mixed resistor circuits and battery internal resistance.</small></a></div>
+      </section>
+      <div class="pager"><a href="topic-34-electromagnetic-field.html"><small>← Previous</small><strong>Electromagnetic Field</strong></a><a class="nx" href="topic-36-models-of-the-atom.html"><small>Next →</small><strong>Models of the Atom</strong></a></div>
+    </article>
+  </div>
+  <div class="foot wrap">
+    <div>
+      <a href="../../learn.html">Learn</a><a href="../../library.html">Library</a><a href="../../calculators.html">Calculators</a><a href="../../mathematics.html">Mathematics tools</a><a href="../../physics.html">Physics tools</a><a href="../../chemistry.html">Chemistry tools</a>
+    </div>
+    <div>
+      <a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy.html">Privacy</a><a href="../../terms.html">Terms</a>
+    </div>
+    <p>
+      © 2026 Phademy, Progress Hub Academy. Learn. Practise. Prepare. Progress.
+    </p>
+    <p class="disc">
+      Disclaimer: Phademy is an independent educational platform. We are not affiliated with, endorsed, or sponsored by JAMB, WAEC, NECO, or any official examination body. All practice materials are provided strictly for study and revision purposes.
+    </p>
+  </div>
+</main>
+<nav class="bnav" aria-label="Primary">
+  <a href="../../index.html"><svg class="i" aria-hidden="true"><use href="#home"/></svg><span>Home</span></a><a href="../../learn.html" aria-current="page"><svg class="i" aria-hidden="true"><use href="#learn"/></svg><span>Learn</span></a><a href="../../practise.html" class="mid"><span class="fab"><svg class="i" aria-hidden="true"><use href="#target"/></svg></span><span>Practise</span></a><a href="../../library.html"><svg class="i" aria-hidden="true"><use href="#lib"/></svg><span>Library</span></a><a href="../../calculators.html"><svg class="i" aria-hidden="true"><use href="#calc"/></svg><span>Calculators</span></a>
+</nav>
+<script src="../../consent.js?v=b6" defer></script>
+<script src="../../platform.js?v=b6" defer></script>
+</body>
+</html>
