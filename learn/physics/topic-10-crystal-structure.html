@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en" data-root="../../">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <script>try{var t=localStorage.getItem("theme")||(matchMedia("(prefers-color-scheme:dark)").matches?"dark":"light");document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
+  <title>Crystal Structure: Physics SS1 Notes | Phademy</title>
+  <meta name="description" content="Crystalline and amorphous solids, crystal lattice and unit cell, simple cubic, body-centred cubic and face-centred cubic structures, coordination number, diamond and graphite, crystal growth, defects and X-ray diffraction, with worked examples.">
+  <meta name="robots" content="index,follow">
+  <meta name="theme-color" content="#0A4A50">
+  <link rel="canonical" href="https://www.phademy.com/learn/physics/topic-10-crystal-structure.html">
+  <link rel="icon" href="../../phademy-icon-192.png?v=2">
+  <link rel="apple-touch-icon" href="../../phademy-icon-192.png?v=2">
+  <link rel="manifest" href="../../manifest.webmanifest">
+  <meta property="og:site_name" content="Phademy (Progress Hub Academy)">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Crystal Structure: Physics SS1 Notes | Phademy">
+  <meta property="og:description" content="Crystalline and amorphous solids, crystal lattice and unit cell, simple cubic, body-centred cubic and face-centred cubic structures, coordination number, diamond and graphite, crystal growth, defects and X-ray diffraction, with worked examples.">
+  <meta property="og:url" content="https://www.phademy.com/learn/physics/topic-10-crystal-structure.html">
+  <meta property="og:image" content="https://www.phademy.com/phademy-og.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../platform.css?v=b9">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "LearningResource", "name": "Crystal Structure", "description": "Crystalline and amorphous solids, crystal lattice and unit cell, simple cubic, body-centred cubic and face-centred cubic structures, coordination number, diamond and graphite, crystal growth, defects and X-ray diffraction, with worked examples.", "url": "https://www.phademy.com/learn/physics/topic-10-crystal-structure.html", "inLanguage": "en", "educationalLevel": "Senior Secondary School SS1", "about": "Physics", "isPartOf": {"@type": "Course", "name": "Physics by topic", "url": "https://www.phademy.com/learn/physics/", "provider": {"@type": "Organization", "name": "Progress Hub Academy (Phademy)", "url": "https://www.phademy.com/"}}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.phademy.com/"}, {"@type": "ListItem", "position": 2, "name": "Learn", "item": "https://www.phademy.com/learn.html"}, {"@type": "ListItem", "position": 3, "name": "Physics", "item": "https://www.phademy.com/learn/physics/"}, {"@type": "ListItem", "position": 4, "name": "Crystal Structure", "item": "https://www.phademy.com/learn/physics/topic-10-crystal-structure.html"}]}]}</script>
+</head>
+<body data-page="chapter" data-u="learn/physics/topic-10-crystal-structure.html" data-t="Crystal Structure" data-s="Physics" data-c="SS1">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+  <symbol id="home" viewBox="0 0 24 24"><path d="M3 11l9-8 9 8v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></symbol>
+  <symbol id="learn" viewBox="0 0 24 24"><path d="M4 5a2 2 0 0 1 2-2h13v15H6a2 2 0 0 0-2 2z"/><path d="M4 20a2 2 0 0 0 2 1h13v-3"/><path d="M9 8h6"/></symbol>
+  <symbol id="target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></symbol>
+  <symbol id="lib" viewBox="0 0 24 24"><path d="M5 4h3v16H5zM10 4h3v16h-3z"/><path d="M15.5 5.5l3-.8 3.2 15-3 .8z"/></symbol>
+  <symbol id="calc" viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="2.5"/><path d="M8 7h8M8.5 12h.01M12 12h.01M15.5 12h.01M8.5 16h.01M12 16h.01M15.5 16h.01"/></symbol>
+  <symbol id="cal" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/></symbol>
+  <symbol id="search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></symbol>
+  <symbol id="menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+  <symbol id="x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+  <symbol id="spark" viewBox="0 0 24 24"><path d="M12 3l2 6 6 2-6 2-2 6-2-6-6-2 6-2z"/></symbol>
+  <symbol id="chev" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></symbol>
+  <symbol id="moon" viewBox="0 0 24 24"><path d="M20 14a8 8 0 1 1-10-10 7 7 0 0 0 10 10z"/></symbol>
+  <symbol id="info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></symbol>
+  <symbol id="mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M3 8l9 6 9-6"/></symbol>
+  <symbol id="doc" viewBox="0 0 24 24"><path d="M6 3h9l4 4v14H6z"/><path d="M14 3v5h5M9 13h7M9 17h7"/></symbol>
+  <symbol id="lock" viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="10" rx="2.5"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></symbol>
+  <symbol id="ok" viewBox="0 0 24 24"><path d="M5 12l5 5 9-10"/></symbol>
+  <symbol id="sigma" viewBox="0 0 24 24"><path d="M18 5H6l6 7-6 7h12"/></symbol>
+  <symbol id="flask" viewBox="0 0 24 24"><path d="M9 3h6M10 3v6l-5 9a2 2 0 0 0 2 3h10a2 2 0 0 0 2-3l-5-9V3M8 14h8"/></symbol>
+  <symbol id="pen" viewBox="0 0 24 24"><path d="M4 20l4-1 11-11-3-3L5 16z"/><path d="M14 6l3 3"/></symbol>
+  <symbol id="leaf" viewBox="0 0 24 24"><path d="M5 19C5 10 10 5 20 5c0 10-5 15-14 15M5 19l8-8"/></symbol>
+  <symbol id="zap" viewBox="0 0 24 24"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></symbol>
+  <symbol id="user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></symbol>
+  <symbol id="users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0M16 4.5a3.5 3.5 0 0 1 0 7M18 14a6 6 0 0 1 3.5 6"/></symbol>
+</defs></svg>
+<a class="skip" href="#main">Skip to content</a>
+<div id="rp"></div>
+<header class="hero slim">
+  <div class="wrap">
+    <div class="topbar">
+      <button class="iconbtn menubtn" id="openMenu" aria-label="Open menu" aria-expanded="false"><svg class="i" aria-hidden="true"><use href="#menu"/></svg></button>
+<a class="logo" href="../../index.html" aria-label="Phademy home"><b>P</b>Phademy</a>
+      <nav class="dnav" aria-label="Main">
+        <a href="../../index.html">Home</a><a href="../../learn.html" aria-current="page">Learn</a><a href="../../practise.html">Practise</a><a href="../../library.html">Library</a><a href="../../calculators.html">Calculators</a>
+      </nav>
+      <span class="sp"></span>
+<a class="iconbtn" href="../../search.html" aria-label="Search"><svg class="i" aria-hidden="true"><use href="#search"/></svg></a><a class="iconbtn" href="../../account.html" aria-label="Account"><svg class="i" aria-hidden="true"><use href="#user"/></svg></a><button class="iconbtn" data-theme-toggle aria-label="Switch light or dark mode"><svg class="i" aria-hidden="true"><use href="#moon"/></svg></button>
+    </div>
+    <div class="ph">
+      <div class="crumbs"><a href="../../index.html">Home</a> / <a href="../../learn.html">Learn</a> / <a href="index.html">Physics</a> / Topic 10</div>
+      <h1>Crystal Structure</h1>
+      <p>Physics · Topic 10 · Book One · SS1 · WAEC · NECO · UTME</p>
+    </div>
+  </div>
+</header>
+<div class="ov">
+</div>
+<aside class="drawer" aria-label="Menu">
+  <div class="head">
+    <span class="logo"><b>P</b>Phademy</span><button id="closeMenu" aria-label="Close menu"><svg class="i" aria-hidden="true"><use href="#x"/></svg></button>
+  </div>
+  <a class="dl" href="../../index.html"><span class="ic"><svg class="i" aria-hidden="true"><use href="#home"/></svg></span>Home<svg class="i chev" aria-hidden="true"><use href="#chev"/></svg></a><a class="dl" href="../../learn.html"><span class="ic"><svg class="i" aria-hidden="true"><use href="#learn"/></svg></span>Learn<svg class="i chev" aria-hidden="true"><use href="#chev"/></svg></a><a class="dl" href="../../practise.html"><span class="ic"><svg class="i" aria-hidden="true"><use href="#target"/></svg></span>Practise<svg class="i chev" aria-hidden="true"><use href="#chev"/></svg></a><a class="dl" href="../../library.html"><span class="ic"><svg class="i" aria-hidden="true"><use href="#lib"/></svg></span>Library<svg class="i chev" aria-hidden="true"><use href="#chev"/></svg></a><a class="dl" href="../../calculators.html"><span class="ic"><svg class="i" aria-hidden="true"><use href="#calc"/></svg></span>Calculators<svg class="i chev" aria-hidden="true"><use href="#chev"/></svg></a><a class="dl" href="../../planner.html"><span class="ic"><svg class="i" aria-hidden="true"><use href="#cal"/></svg></span>Study Planner<svg class="i chev" aria-hidden="true"><use href="#chev"/></svg></a><a class="dl" href="../../account.html"><span class="ic"><svg class="i" aria-hidden="true"><use href="#user"/></svg></span>Account<svg class="i chev" aria-hidden="true"><use href="#chev"/></svg></a><a class="dl" href="../../about.html"><span class="ic"><svg class="i" aria-hidden="true"><use href="#info"/></svg></span>About<svg class="i chev" aria-hidden="true"><use href="#chev"/></svg></a><a class="dl" href="../../contact.html"><span class="ic"><svg class="i" aria-hidden="true"><use href="#mail"/></svg></span>Contact<svg class="i chev" aria-hidden="true"><use href="#chev"/></svg></a><a class="dl" href="../../privacy.html"><span class="ic"><svg class="i" aria-hidden="true"><use href="#lock"/></svg></span>Privacy<svg class="i chev" aria-hidden="true"><use href="#chev"/></svg></a><a class="dl" href="../../terms.html"><span class="ic"><svg class="i" aria-hidden="true"><use href="#doc"/></svg></span>Terms<svg class="i chev" aria-hidden="true"><use href="#chev"/></svg></a>
+</aside>
+<main id="main">
+  <div class="wrap stack pull">
+    <article class="card" style="padding:18px 16px">
+      <div class="tools"><button class="btn out" id="fdn" aria-label="Smaller text">A−</button><button class="btn out" id="fup" aria-label="Larger text">A+</button><button class="btn tl" id="markdone" aria-pressed="false">Mark as completed</button></div>
+      <details class="toc">
+        <summary>On this page (12 sections)</summary>
+        <ol>
+          <li><a href="#introduction">10.1 Introduction</a></li>
+          <li><a href="#crystalline-and-amorphous-solids">10.2 Crystalline and Amorphous Solids</a></li>
+          <li><a href="#crystal-lattice-and-unit-cell">10.3 Crystal Lattice and Unit Cell</a></li>
+          <li><a href="#cubic-structures">10.4 Simple Cubic, Body-Centred Cubic and Face-Centred Cubic Structures</a></li>
+          <li><a href="#familiar-structures">10.5 Structures of Some Familiar Substances</a></li>
+          <li><a href="#properties-and-structure">10.6 How Structure Explains Properties</a></li>
+          <li><a href="#growing-crystals">10.7 Growing Crystals</a></li>
+          <li><a href="#defects-in-crystals">10.8 Defects in Crystals</a></li>
+          <li><a href="#x-ray-diffraction">10.9 Evidence from X-Rays</a></li>
+          <li><a href="#applications">10.10 Applications</a></li>
+          <li><a href="#chapter-summary">10.11 Chapter Summary</a></li>
+          <li><a href="#key-terms">10.12 Key Terms</a></li>
+        </ol>
+      </details>
+      <div class="reader">
+        <details class="fold" id="introduction">
+          <summary><span class="fold-t">10.1 Introduction</span><span class="fold-hint">Tap to read the introduction</span><span class="fold-chev" aria-hidden="true">▾</span></summary>
+          <div class="fold-body">
+          <p>Look closely at a grain of common salt, a crystal of sugar or a piece of alum. Each has flat faces meeting at sharp edges, in a regular shape nobody cut. It grew that way because of the order inside: the atoms, ions or molecules are arranged in a regular, repeating pattern, row upon row, like bricks in a well-built wall. A solid built in this orderly way is a <strong>crystal</strong>, and the study of its internal pattern is <strong>crystal structure</strong>.</p>
+          <p>In Topic 9 we treated a solid from the outside, stretching and bending it. Now we go inside. The arrangement of the particles explains why salt splits along flat planes, why diamond is the hardest natural substance while graphite — the same element, carbon — is soft enough to write with, why metals can be hammered into sheets, and why ice melts sharply while glass only softens gradually. Structure is the key to properties.</p>
+          </div>
+        </details>
+
+        <h2 id="crystalline-and-amorphous-solids">10.2 Crystalline and Amorphous Solids</h2>
+        <p>Solids fall into two classes according to the arrangement of their particles. A <strong>crystalline solid</strong> has its particles in a regular, repeating pattern extending through the whole solid, so it often grows with flat faces and a definite geometrical shape. Salt, sugar, alum, quartz, diamond, ice and all metals are crystalline. A piece of copper wire is made of many tiny crystals, called <strong>grains</strong>, packed together with their patterns pointing in different directions; such a solid is <strong>polycrystalline</strong>. A solid that is one crystal throughout, like a gemstone or laboratory-grown alum, is a <strong>single crystal</strong>.</p>
+        <p>An <strong>amorphous solid</strong> ("without shape") has its particles arranged irregularly, with no repeating pattern — frozen in the jumbled positions they had in the liquid. Glass, plastics, rubber and bitumen are amorphous, and broken glass has curved fracture surfaces, never flat crystal faces.</p>
+        <div class="tw">
+          <table>
+            <thead><tr><th>Property</th><th>Crystalline solid</th><th>Amorphous solid</th></tr></thead>
+            <tbody>
+              <tr><td>Arrangement</td><td>Regular, repeating pattern throughout.</td><td>Irregular; no repeating pattern.</td></tr>
+              <tr><td>Shape</td><td>Often flat faces and sharp edges.</td><td>No definite shape; curved fracture surfaces.</td></tr>
+              <tr><td>Melting</td><td>Melts sharply at a definite melting point, e.g. ice at 0 °C.</td><td>Softens gradually over a range of temperature, e.g. glass.</td></tr>
+              <tr><td>Splitting</td><td>Often cleaves along definite flat planes.</td><td>Breaks irregularly.</td></tr>
+              <tr><td>Direction</td><td>Single crystal may be anisotropic (properties vary with direction).</td><td>Isotropic (same in all directions).</td></tr>
+              <tr><td>Examples</td><td>Salt, sugar, alum, quartz, diamond, graphite, ice, metals.</td><td>Glass, plastics, rubber, bitumen.</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>Note the melting behaviour, a favourite examination point. In a crystal every particle sits in the same surroundings, held by bonds of equal strength, so at the melting point the whole pattern breaks down together and melting is sharp. In an amorphous solid the bonds are unequal, so the loosely held particles give way first and the material softens bit by bit — which is why a glass worker can blow and shape glass while it is soft but not yet liquid.</p>
+
+        <h2 id="crystal-lattice-and-unit-cell">10.3 Crystal Lattice and Unit Cell</h2>
+        <p>The <strong>crystal lattice</strong> is the regular three-dimensional arrangement of points representing the positions of the particles in the crystal: rows of particles along three directions, evenly spaced, repeated again and again. Neighbouring particles are about 10<sup>−10</sup> m apart, so a grain of salt 1 mm across contains millions of particles along each edge.</p>
+        <p>The whole pattern is built by repeating one small block, the <strong>unit cell</strong>: the simplest portion of the lattice which, repeated in all directions, builds the whole crystal. For many crystals the unit cell is a cube of side <em>a</em>, the <strong>lattice parameter</strong>. Knowing the unit cell — its size and contents — we know the crystal, and can even calculate its density.</p>
+        <p>Such calculations need the mass of one atom. One mole contains the <strong>Avogadro constant</strong>, <em>N</em><sub>A</sub> = 6.02 × 10<sup>23</sup>, particles, and one mole of an element has a mass in grams equal to its relative atomic mass, so the mass of one atom is the molar mass divided by <em>N</em><sub>A</sub>.</p>
+        <details class="fold">
+          <summary><span class="fold-t">Worked example 10.1</span><span class="fold-hint">Mass of one atom from the Avogadro constant</span><span class="fold-chev" aria-hidden="true">▾</span></summary>
+          <div class="fold-body">
+          <p>Aluminium has relative atomic mass 27. Find (a) the mass of one aluminium atom, and (b) the number of atoms in 5.4 g of aluminium. Take <em>N</em><sub>A</sub> = 6.02 × 10<sup>23</sup> mol<sup>−1</sup>.</p>
+          <div class="working">
+<span class="step">(a) Mass of one mole of aluminium = 27 g = 27 × 10<sup>−3</sup> kg</span>
+<span class="step">Mass of one atom = <span class="frac"><span class="num">molar mass</span><span class="den">N<sub>A</sub></span></span></span>
+<span class="step cont">= <span class="frac"><span class="num">27 × 10<sup>−3</sup></span><span class="den">6.02 × 10<sup>23</sup></span></span></span>
+<span class="step cont ans">= <strong>4.49 × 10<sup>−26</sup> kg</strong></span>
+<span class="step">(b) Number of moles in 5.4 g = <span class="frac"><span class="num">5.4</span><span class="den">27</span></span> = 0.20 mol</span>
+<span class="step">Number of atoms = 0.20 × 6.02 × 10<sup>23</sup></span>
+<span class="step cont ans">= <strong>1.20 × 10<sup>23</sup> atoms</strong></span>
+</div>
+          <p>Even a small piece of metal contains an enormous number of atoms. This is why the regular pattern, repeated so many times, controls the properties of the whole piece.</p>
+          </div>
+        </details>
+
+        <h2 id="cubic-structures">10.4 Simple Cubic, Body-Centred Cubic and Face-Centred Cubic Structures</h2>
+        <p>Most metals crystallise in one of three cubic arrangements. Picture the atoms as equal spheres packed in a cube. In the <strong>simple cubic</strong> structure there is an atom at each of the eight corners and nowhere else; it is the loosest packing and rare (polonium is the standard example). In the <strong>body-centred cubic (BCC)</strong> structure there is an atom at each corner and one at the centre of the cube, touching all eight corners; iron at room temperature, chromium and tungsten are BCC. In the <strong>face-centred cubic (FCC)</strong> structure there is an atom at each corner and one at the centre of each of the six faces; copper, aluminium, silver, gold and lead are FCC. FCC is the closest cubic packing, filling about 74% of the space, against 68% for BCC and 52% for simple cubic.</p>
+        <p>How many atoms belong to one unit cell? A corner atom is shared between eight cells, so only <strong>one-eighth</strong> belongs to any one cell. A face-centre atom is shared between two cells, so <strong>one-half</strong> belongs to each. A body-centre atom belongs wholly to its cell and counts as <strong>one</strong>:</p>
+        <div class="tw">
+          <table>
+            <thead><tr><th>Structure</th><th>Positions of atoms</th><th>Atoms per unit cell</th><th>Coordination number</th><th>Examples</th></tr></thead>
+            <tbody>
+              <tr><td>Simple cubic</td><td>8 corners</td><td>8 × ⅛ = 1</td><td>6</td><td>Polonium</td></tr>
+              <tr><td>Body-centred cubic (BCC)</td><td>8 corners + 1 body centre</td><td>8 × ⅛ + 1 = 2</td><td>8</td><td>Iron, chromium, tungsten</td></tr>
+              <tr><td>Face-centred cubic (FCC)</td><td>8 corners + 6 face centres</td><td>8 × ⅛ + 6 × ½ = 4</td><td>12</td><td>Copper, aluminium, silver, gold</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>The <strong>coordination number</strong> is the number of nearest neighbours touching any one atom: 6 in simple cubic, 8 in BCC (the centre atom touches the eight corners) and 12 in FCC, the most possible for equal spheres. Higher coordination means closer packing and generally a denser, stronger metal.</p>
+        <details class="fold">
+          <summary><span class="fold-t">Worked example 10.2</span><span class="fold-hint">Counting atoms in a unit cell</span><span class="fold-chev" aria-hidden="true">▾</span></summary>
+          <div class="fold-body">
+          <p>A metal has a face-centred cubic structure. Show that its unit cell contains four atoms, and compare with a body-centred cubic metal.</p>
+          <div class="working">
+<span class="step">FCC: atoms at 8 corners, each shared by 8 cells</span>
+<span class="step cont">contribution = 8 × <span class="frac"><span class="num">1</span><span class="den">8</span></span> = 1 atom</span>
+<span class="step">Atoms at 6 face centres, each shared by 2 cells</span>
+<span class="step cont">contribution = 6 × <span class="frac"><span class="num">1</span><span class="den">2</span></span> = 3 atoms</span>
+<span class="step">Total per unit cell = 1 + 3</span>
+<span class="step cont ans">= <strong>4 atoms</strong></span>
+<span class="step">BCC: corners contribute 8 × <span class="frac"><span class="num">1</span><span class="den">8</span></span> = 1 atom</span>
+<span class="step">Body-centre atom belongs wholly to the cell = 1 atom</span>
+<span class="step">Total per unit cell = 1 + 1</span>
+<span class="step cont ans">= <strong>2 atoms</strong></span>
+</div>
+          <p>Remember the sharing fractions — corner ⅛, face ½, body centre 1 — and any such counting question becomes straightforward.</p>
+          </div>
+        </details>
+        <p>With the atoms per cell known, the density of a metal can be calculated from its unit cell alone: density is the mass of the atoms in the cell divided by the volume of the cell.</p>
+        <details class="fold">
+          <summary><span class="fold-t">Worked example 10.3</span><span class="fold-hint">Density of copper from its unit cell</span><span class="fold-chev" aria-hidden="true">▾</span></summary>
+          <div class="fold-body">
+          <p>Copper is face-centred cubic with unit cell side 3.61 × 10<sup>−10</sup> m. Its relative atomic mass is 63.5. Calculate the density of copper. Take <em>N</em><sub>A</sub> = 6.02 × 10<sup>23</sup> mol<sup>−1</sup>.</p>
+          <div class="working">
+<span class="step">Atoms per unit cell (FCC) = 4</span>
+<span class="step">Mass of one copper atom = <span class="frac"><span class="num">63.5 × 10<sup>−3</sup></span><span class="den">6.02 × 10<sup>23</sup></span></span></span>
+<span class="step cont">= 1.055 × 10<sup>−25</sup> kg</span>
+<span class="step">Mass of unit cell = 4 × 1.055 × 10<sup>−25</sup></span>
+<span class="step cont">= 4.22 × 10<sup>−25</sup> kg</span>
+<span class="step">Volume of unit cell = (3.61 × 10<sup>−10</sup>)<sup>3</sup></span>
+<span class="step cont">= 4.70 × 10<sup>−29</sup> m<sup>3</sup></span>
+<span class="step">Density = <span class="frac"><span class="num">mass of cell</span><span class="den">volume of cell</span></span> = <span class="frac"><span class="num">4.22 × 10<sup>−25</sup></span><span class="den">4.70 × 10<sup>−29</sup></span></span></span>
+<span class="step cont ans">= <strong>8.97 × 10<sup>3</sup> kg/m<sup>3</sup></strong></span>
+</div>
+          <p>This agrees well with the measured density of copper, about 8960 kg/m<sup>3</sup> — strong evidence that the picture of atoms in an FCC pattern is correct.</p>
+          </div>
+        </details>
+
+        <h2 id="familiar-structures">10.5 Structures of Some Familiar Substances</h2>
+        <p><strong>Common salt (NaCl)</strong> is an ionic crystal: Na<sup>+</sup> and Cl<sup>−</sup> ions alternate regularly, each ion surrounded by six of the opposite kind (coordination number 6). The unit cell contains four Na<sup>+</sup> and four Cl<sup>−</sup> ions — four formula units. The strong attraction between opposite ions in all directions gives salt its hardness, its melting point of 801 °C, and its cube-shaped grains.</p>
+        <p><strong>Metals</strong> have atoms in a regular lattice — FCC for copper and aluminium, BCC for iron — held by metallic bonding: the outer electrons move freely through the whole structure as a "sea" of electrons attracting all the positive ions. The free electrons explain why metals conduct electricity and heat and why they shine. Because the bonding is not directed along particular lines, layers of atoms can slide over one another without the structure breaking, so metals are <strong>malleable</strong> (hammered into sheets) and <strong>ductile</strong> (drawn into wires).</p>
+        <p><strong>Diamond and graphite</strong> are both pure carbon, yet differ completely — through structure alone. In diamond each carbon atom is covalently bonded to four neighbours tetrahedrally, in one continuous three-dimensional network with no free electrons and no weak direction: diamond is the hardest natural substance, melts only at a very high temperature, and does not conduct electricity. In graphite each atom is bonded to three neighbours in flat hexagonal layers; within a layer some electrons are free to move, so graphite conducts, but between layers the forces are weak, so layers slide easily — graphite is soft and slippery and leaves a mark on paper. Same atoms, different pattern, different behaviour: the clearest lesson of this topic.</p>
+        <p><strong>Quartz</strong> (SiO<sub>2</sub>) is another covalent network and is hard, melting at about 1713 °C; sand is mostly small quartz grains. <strong>Sugar</strong> and <strong>alum</strong> are molecular crystals: complete molecules packed regularly but held to one another by weak forces, so they are comparatively soft and melt at low temperatures.</p>
+        <details class="fold">
+          <summary><span class="fold-t">Worked example 10.4</span><span class="fold-hint">Lattice spacing of salt from its density</span><span class="fold-chev" aria-hidden="true">▾</span></summary>
+          <div class="fold-body">
+          <p>The density of sodium chloride is 2160 kg/m<sup>3</sup>. Its unit cell contains four formula units of NaCl, and the molar mass of NaCl is 58.5 g/mol. Estimate the side of the unit cell. Take <em>N</em><sub>A</sub> = 6.02 × 10<sup>23</sup> mol<sup>−1</sup>.</p>
+          <div class="working">
+<span class="step">Mass of one formula unit = <span class="frac"><span class="num">58.5 × 10<sup>−3</sup></span><span class="den">6.02 × 10<sup>23</sup></span></span></span>
+<span class="step cont">= 9.72 × 10<sup>−26</sup> kg</span>
+<span class="step">Mass of unit cell = 4 × 9.72 × 10<sup>−26</sup></span>
+<span class="step cont">= 3.89 × 10<sup>−25</sup> kg</span>
+<span class="step">Volume of cell = <span class="frac"><span class="num">mass</span><span class="den">density</span></span> = <span class="frac"><span class="num">3.89 × 10<sup>−25</sup></span><span class="den">2160</span></span></span>
+<span class="step cont">= 1.80 × 10<sup>−28</sup> m<sup>3</sup></span>
+<span class="step">Side of cell, a = cube root of volume</span>
+<span class="step cont">= <sup>3</sup>√(1.80 × 10<sup>−28</sup>)</span>
+<span class="step cont ans">= <strong>5.65 × 10<sup>−10</sup> m</strong></span>
+</div>
+          <p>So the ions in salt are spaced a few ten-billionths of a metre apart. X-ray measurements give the same value, as we shall see in section 10.9.</p>
+          </div>
+        </details>
+
+        <h2 id="properties-and-structure">10.6 How Structure Explains Properties</h2>
+        <p><strong>Melting point.</strong> Melting breaks the regular pattern, so the stronger the bonds, the higher the melting point: diamond and quartz (covalent networks) very high, salt (ionic) 801 °C, sugar (weak forces between molecules) low. A crystal melts sharply; an amorphous solid softens gradually.</p>
+        <p><strong>Cleavage.</strong> Many crystals split cleanly along definite flat <strong>cleavage planes</strong> where the bonds crossing the plane are fewest or weakest. Salt cleaves parallel to its cube faces, so even a crushed grain is a tiny cube; diamond cutters use its cleavage planes to split rough stones; graphite cleaves between its layers, which is why it flakes and writes.</p>
+        <p><strong>Anisotropy and isotropy.</strong> In a single crystal the pattern differs with direction, so properties such as strength, ease of splitting and conductivity (in graphite) depend on the direction of measurement: <strong>anisotropy</strong>. Amorphous solids are <strong>isotropic</strong> — the same in all directions. Ordinary metals are nearly isotropic because their many tiny grains point every way at random and the differences average out.</p>
+        <p><strong>Hardness and conductivity.</strong> Diamond's rigid network resists scratching in every direction; graphite's layers slide, so it is soft; salt is brittle, because if a layer of ions shifts by one spacing, like ions come opposite like ions and repel, splitting the crystal instead of bending it. Conduction needs free charged particles: metals have free electrons, graphite has electrons free within its layers, diamond and solid salt have none — salt conducts only when melted or dissolved, freeing its ions.</p>
+
+        <h2 id="growing-crystals">10.7 Growing Crystals</h2>
+        <p>Crystals grow from a <strong>saturated solution</strong> — one holding as much dissolved substance as it can at that temperature. Alum is the classic school example: dissolve alum in hot water until no more will dissolve, filter the hot solution into a clean beaker, and let it cool slowly and undisturbed, perhaps with a small <strong>seed crystal</strong> hung in it on a thread. As it cools, the solution can hold less alum, so the excess deposits on the seed, particle by particle, each settling into the place the pattern dictates. Slow cooling gives a large, clear crystal with flat faces.</p>
+        <p>The same happens when a saturated solution evaporates: salt crusting in a shallow dish or round a cooking pot, and on a grand scale the salt pans where sea water evaporates under the sun. Slow growth gives large, well-formed crystals because particles have time to find their correct places; rapid cooling gives many tiny, imperfect crystals. Table sugar and the large silicon crystals of electronics are grown by controlling this process carefully.</p>
+
+        <h2 id="defects-in-crystals">10.8 Defects in Crystals</h2>
+        <p>No real crystal is perfect. A <strong>defect</strong> is any break in the regular pattern. The simplest is a <strong>vacancy</strong>, a missing atom; vacancies let atoms move slowly through a solid by jumping into empty places.</p>
+        <p>More important is the <strong>dislocation</strong>: a line along which a whole plane of atoms ends inside the crystal. If a metal crystal were perfect, sliding one whole plane over another at once would need an enormous force. In reality sliding happens step by step as a dislocation moves through the crystal, like a wrinkle travelling across a carpet — far easier than dragging the whole carpet. Moving dislocations make metals malleable and ductile. Hammering tangles the dislocations so they cannot move, and the metal hardens (<strong>work hardening</strong>, familiar to any blacksmith); atoms of another element, as carbon in steel, also block dislocations — the basis of alloys.</p>
+
+        <h2 id="x-ray-diffraction">10.9 Evidence from X-Rays</h2>
+        <p>How do we know about arrangements far too small to see? From <strong>X-ray diffraction</strong>. X-rays have wavelengths of about 10<sup>−10</sup> m, the same size as the spacing between atoms. Passing through a crystal, they are scattered by the regularly spaced atomic planes, and the scattered waves reinforce in certain definite directions and cancel in others, giving a pattern of spots on a photographic film — diffraction, with the atomic planes acting as the grating.</p>
+        <p>From the spot positions the plane spacing follows, in outline from <em>nλ</em> = 2<em>d</em> sin <em>θ</em>, where <em>λ</em> is the wavelength, <em>d</em> the spacing and <em>θ</em> the scattering angle. Such patterns confirm the structures in this topic and measure lattice spacings, including the 5.65 × 10<sup>−10</sup> m estimated for salt. Glass gives only a blurred halo, as its jumbled structure predicts. The same method later revealed the structure of DNA.</p>
+
+        <h2 id="applications">10.10 Applications</h2>
+        <p><strong>Semiconductors</strong> such as silicon, the heart of every phone, computer and solar panel, are grown as large, nearly perfect single crystals with the diamond structure, then given a tiny controlled number of impurity atoms to set their electrical behaviour. <strong>Gemstones</strong> owe their hardness and brilliance to their structure, and many are now grown artificially. <strong>Quartz</strong> crystals vibrate at a steady frequency under voltage and keep time in quartz watches. <strong>Metals and alloys</strong> are hammered, heated and mixed to control grains and dislocations for strength or softness, from roofing sheets to aircraft. <strong>Salt</strong> is harvested by crystallisation from sea water and brine. To control a material, we must first understand its pattern.</p>
+
+        <h2 id="chapter-summary">10.11 Chapter Summary</h2>
+        <ul>
+          <li>Crystalline solids have a regular repeating pattern, flat faces, sharp melting, cleavage planes and possible anisotropy; amorphous solids (glass, plastic) are jumbled, soften gradually and are isotropic.</li>
+          <li>The lattice is the regular arrangement of particle positions; the unit cell is its smallest repeating block, of side about 10<sup>−10</sup> m for cubic crystals.</li>
+          <li>Sharing: corner atom ⅛, face-centre ½, body-centre 1. Atoms per cell: simple cubic 1, BCC 2, FCC 4. Coordination numbers: 6, 8 and 12 respectively; FCC (copper, aluminium) is closest packed, BCC includes iron.</li>
+          <li>Salt is ionic, coordination number 6, four formula units per cell. Metals are held by free electrons, giving conductivity, malleability and ductility.</li>
+          <li>Diamond's rigid covalent network is hard and insulating; graphite's layers slide and conduct. Properties follow from structure.</li>
+          <li>Crystals grow from saturated solutions on cooling or evaporation (alum). Vacancies and dislocations permit movement and sliding in metals; blocking dislocations hardens them.</li>
+          <li>X-ray diffraction proves the regular structure and measures spacings. Applications: silicon semiconductors, gemstones, quartz watches, alloys, salt.</li>
+        </ul>
+
+        <h2 id="key-terms">10.12 Key Terms</h2>
+        <div class="tw">
+          <table>
+            <thead><tr><th>Term</th><th>Meaning</th></tr></thead>
+            <tbody>
+              <tr><td>Crystalline solid</td><td>Solid whose particles form a regular, repeating pattern throughout.</td></tr>
+              <tr><td>Amorphous solid</td><td>Solid whose particles are arranged irregularly, with no repeating pattern, e.g. glass.</td></tr>
+              <tr><td>Crystal lattice</td><td>The regular three-dimensional arrangement of points marking the particle positions in a crystal.</td></tr>
+              <tr><td>Unit cell</td><td>The smallest repeating block of the lattice from which the whole crystal is built.</td></tr>
+              <tr><td>Lattice parameter</td><td>The side of a cubic unit cell, typically a few × 10<sup>−10</sup> m.</td></tr>
+              <tr><td>Simple cubic / BCC / FCC</td><td>Cubic structures with atoms at corners only / corners and body centre / corners and face centres; 1, 2 and 4 atoms per unit cell respectively.</td></tr>
+              <tr><td>Coordination number</td><td>The number of nearest neighbours touching a given particle in the crystal.</td></tr>
+              <tr><td>Cleavage</td><td>Splitting of a crystal along definite flat planes where bonds are weakest.</td></tr>
+              <tr><td>Anisotropy / isotropy</td><td>Properties depending on direction in a single crystal / properties the same in all directions.</td></tr>
+              <tr><td>Saturated solution</td><td>A solution holding as much dissolved substance as it can at that temperature; crystals grow from it on cooling or evaporation.</td></tr>
+              <tr><td>Vacancy</td><td>A defect consisting of a missing atom in the lattice.</td></tr>
+              <tr><td>Dislocation</td><td>A line defect where a plane of atoms ends inside the crystal; its movement allows metals to bend and stretch.</td></tr>
+              <tr><td>X-ray diffraction</td><td>Scattering of X-rays by the atomic planes of a crystal into definite directions, proving the regular structure and measuring spacings.</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+      <section class="side">
+        <div class="card" style="background:var(--t-yellow);box-shadow:none">
+          <div class="sec-h">
+            <h2>Practise this topic</h2>
+            <span class="tag soon">Coming soon</span>
+          </div>
+          <p style="margin:0">Topic learning activities are being developed. Use the chapter summary and key terms to consolidate the ideas covered in this lesson.</p>
+        </div>
+      </section>
+      <section class="card side">
+        <div class="sec-h">
+          <h2>Related calculators</h2>
+        </div>
+        <div class="ct"><a class="pop" data-name="density and pressure calculator" href="../../density-pressure-calculator.html"><span class="ic"><svg aria-hidden="true" class="i"><use href="#sigma"/></svg></span><strong>Density and Pressure Calculator</strong><small>Calculate density from mass and volume, and pressure from force and area, with worked steps.</small></a><a class="pop" data-name="mole calculator" href="../../mole-calculator.html"><span class="ic"><svg aria-hidden="true" class="i"><use href="#flask"/></svg></span><strong>Mole Calculator</strong><small>Convert between moles, mass, number of particles and gas volume for any formula.</small></a></div>
+      </section>
+      <div class="pager"><a href="topic-9-elastic-properties-of-solids.html"><small>← Previous</small><strong>Elastic Properties of Solids</strong></a><a class="nx" href="topic-11-fluids-at-rest-and-in-motion.html"><small>Next →</small><strong>Fluids at Rest and in Motion</strong></a></div>
+    </article>
+  </div>
+  <div class="foot wrap">
+    <div>
+      <a href="../../learn.html">Learn</a><a href="../../library.html">Library</a><a href="../../calculators.html">Calculators</a><a href="../../mathematics.html">Mathematics tools</a><a href="../../physics.html">Physics tools</a><a href="../../chemistry.html">Chemistry tools</a>
+    </div>
+    <div>
+      <a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy.html">Privacy</a><a href="../../terms.html">Terms</a>
+    </div>
+    <p>
+      © 2026 Phademy, Progress Hub Academy. Learn. Practise. Prepare. Progress.
+    </p>
+    <p class="disc">
+      Disclaimer: Phademy is an independent educational platform. We are not affiliated with, endorsed, or sponsored by JAMB, WAEC, NECO, or any official examination body. All practice materials are provided strictly for study and revision purposes.
+    </p>
+  </div>
+</main>
+<nav class="bnav" aria-label="Primary">
+  <a href="../../index.html"><svg class="i" aria-hidden="true"><use href="#home"/></svg><span>Home</span></a><a href="../../learn.html" aria-current="page"><svg class="i" aria-hidden="true"><use href="#learn"/></svg><span>Learn</span></a><a href="../../practise.html" class="mid"><span class="fab"><svg class="i" aria-hidden="true"><use href="#target"/></svg></span><span>Practise</span></a><a href="../../library.html"><svg class="i" aria-hidden="true"><use href="#lib"/></svg><span>Library</span></a><a href="../../calculators.html"><svg class="i" aria-hidden="true"><use href="#calc"/></svg><span>Calculators</span></a>
+</nav>
+<script src="../../consent.js?v=b6" defer></script>
+<script src="../../platform.js?v=b6" defer></script>
+</body>
+</html>

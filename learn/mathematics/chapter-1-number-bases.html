@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en" data-root="../../">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <script>try{var t=localStorage.getItem("theme")||(matchMedia("(prefers-color-scheme:dark)").matches?"dark":"light");document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
+  <title>Number Bases: Mathematics SS1 Notes | Phademy</title>
+  <meta name="description" content="Learn place value in binary, octal, decimal and hexadecimal, convert numbers between bases, and add, subtract and multiply without leaving the base.">
+  <meta name="robots" content="index,follow">
+  <meta name="theme-color" content="#0A4A50">
+  <link rel="canonical" href="https://www.phademy.com/learn/mathematics/chapter-1-number-bases.html">
+  <link rel="icon" href="../../phademy-icon-192.png?v=2">
+  <link rel="apple-touch-icon" href="../../phademy-icon-192.png?v=2">
+  <link rel="manifest" href="../../manifest.webmanifest">
+  <meta property="og:site_name" content="Phademy (Progress Hub Academy)">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Number Bases: Mathematics SS1 Notes | Phademy">
+  <meta property="og:description" content="Learn place value in binary, octal, decimal and hexadecimal, convert numbers between bases, and add, subtract and multiply without leaving the base.">
+  <meta property="og:url" content="https://www.phademy.com/learn/mathematics/chapter-1-number-bases.html">
+  <meta property="og:image" content="https://www.phademy.com/phademy-og.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../platform.css?v=b9">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "LearningResource", "name": "Number Bases", "description": "Learn place value in binary, octal, decimal and hexadecimal, convert numbers between bases, and add, subtract and multiply without leaving the base.", "url": "https://www.phademy.com/learn/mathematics/chapter-1-number-bases.html", "inLanguage": "en", "educationalLevel": "Senior Secondary School SS1", "about": "Mathematics", "isPartOf": {"@type": "Course", "name": "Mathematics for SS1 to SS3", "url": "https://www.phademy.com/learn/mathematics/", "provider": {"@type": "Organization", "name": "Progress Hub Academy (Phademy)", "url": "https://www.phademy.com/"}}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.phademy.com/"}, {"@type": "ListItem", "position": 2, "name": "Learn", "item": "https://www.phademy.com/learn.html"}, {"@type": "ListItem", "position": 3, "name": "Mathematics", "item": "https://www.phademy.com/learn/mathematics/"}, {"@type": "ListItem", "position": 4, "name": "Number Bases", "item": "https://www.phademy.com/learn/mathematics/chapter-1-number-bases.html"}]}]}</script>
+</head>
+<body data-page="chapter" data-u="learn/mathematics/chapter-1-number-bases.html" data-t="Number Bases" data-s="Mathematics" data-c="SS1">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+  <symbol id="home" viewBox="0 0 24 24"><path d="M3 11l9-8 9 8v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></symbol>
+  <symbol id="learn" viewBox="0 0 24 24"><path d="M4 5a2 2 0 0 1 2-2h13v15H6a2 2 0 0 0-2 2z"/><path d="M4 20a2 2 0 0 0 2 1h13v-3"/><path d="M9 8h6"/></symbol>
+  <symbol id="target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></symbol>
+  <symbol id="lib" viewBox="0 0 24 24"><path d="M5 4h3v16H5zM10 4h3v16h-3z"/><path d="M15.5 5.5l3-.8 3.2 15-3 .8z"/></symbol>
+  <symbol id="calc" viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="2.5"/><path d="M8 7h8M8.5 12h.01M12 12h.01M15.5 12h.01M8.5 16h.01M12 16h.01M15.5 16h.01"/></symbol>
+  <symbol id="cal" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/></symbol>
+  <symbol id="search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></symbol>
+  <symbol id="menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+  <symbol id="x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+  <symbol id="spark" viewBox="0 0 24 24"><path d="M12 3l2 6 6 2-6 2-2 6-2-6-6-2 6-2z"/></symbol>
+  <symbol id="chev" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></symbol>
+  <symbol id="moon" viewBox="0 0 24 24"><path d="M20 14a8 8 0 1 1-10-10 7 7 0 0 0 10 10z"/></symbol>
+  <symbol id="info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></symbol>
+  <symbol id="mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M3 8l9 6 9-6"/></symbol>
+  <symbol id="doc" viewBox="0 0 24 24"><path d="M6 3h9l4 4v14H6z"/><path d="M14 3v5h5M9 13h7M9 17h7"/></symbol>
+  <symbol id="lock" viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="10" rx="2.5"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></symbol>
+  <symbol id="ok" viewBox="0 0 24 24"><path d="M5 12l5 5 9-10"/></symbol>
+  <symbol id="sigma" viewBox="0 0 24 24"><path d="M18 5H6l6 7-6 7h12"/></symbol>
+  <symbol id="flask" viewBox="0 0 24 24"><path d="M9 3h6M10 3v6l-5 9a2 2 0 0 0 2 3h10a2 2 0 0 0 2-3l-5-9V3M8 14h8"/></symbol>
+  <symbol id="pen" viewBox="0 0 24 24"><path d="M4 20l4-1 11-11-3-3L5 16z"/><path d="M14 6l3 3"/></symbol>
+  <symbol id="leaf" viewBox="0 0 24 24"><path d="M5 19C5 10 10 5 20 5c0 10-5 15-14 15M5 19l8-8"/></symbol>
+  <symbol id="zap" viewBox="0 0 24 24"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></symbol>
+  <symbol id="user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></symbol>
+  <symbol id="users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0M16 4.5a3.5 3.5 0 0 1 0 7M18 14a6 6 0 0 1 3.5 6"/></symbol>
+</defs></svg>
+<a class="skip" href="#main">Skip to content</a><div id="rp"></div>
+<header class="hero slim">
+  <div class="wrap">
+    <div class="topbar">
+      <button class="iconbtn menubtn" id="openMenu" aria-label="Open menu" aria-expanded="false"><svg class="i" aria-hidden="true"><use href="#menu"/></svg></button>
+<a class="logo" href="../../index.html" aria-label="Phademy home"><b>P</b>Phademy</a>
+      <nav class="dnav" aria-label="Main">
+        <a href="../../index.html">Home</a><a href="../../learn.html" aria-current="page">Learn</a><a href="../../practise.html">Practise</a><a href="../../library.html">Library</a><a href="../../calculators.html">Calculators</a>
+      </nav>
+      <span class="sp"></span>
+<a class="iconbtn" href="../../search.html" aria-label="Search"><svg class="i" aria-hidden="true"><use href="#search"/></svg></a><a class="iconbtn" href="../../account.html" aria-label="Account"><svg class="i" aria-hidden="true"><use href="#user"/></svg></a><button class="iconbtn" data-theme-toggle aria-label="Switch light or dark mode"><svg class="i" aria-hidden="true"><use href="#moon"/></svg></button>
+    </div>
+    <div class="ph">
+      <div class="crumbs">
+        <a href="../../index.html">Home</a> / <a href="../../learn.html">Learn</a> / <a href="index.html">Mathematics</a> / Number and Algebra
+      </div>
+      <h1>
+        Number Bases
+      </h1>
+      <p>
+        Mathematics · Number and Algebra · SS1 tag · 9 min read
+      </p>
+    </div>
+  </div>
+</header>
+<div class="ov">
+</div>
+<aside class="drawer" aria-label="Menu">
+  <div class="head">
+    <span class="logo"><b>P</b>Phademy</span><button id="closeMenu" aria-label="Close menu"><svg class="i" aria-hidden="true"><use href="#x"/></svg></button>
+  </div>
+  <a class="dl" href="../../index.html"><span class="ic"><svg class="i" aria-hidden="true"><use href="#home"/></svg></span>Home<svg class="i chev" aria-hidden="true"><use href="#chev"/></svg></a><a class="dl" href="../../learn.html"><span class="ic"><svg class="i" aria-hidden="true"><use href="#learn"/></svg></span>Learn<svg class="i chev" aria-hidden="true"><use href="#chev"/></svg></a><a class="dl" href="../../practise.html"><span class="ic"><svg class="i" aria-hidden="true"><use href="#target"/></svg></span>Practise<svg class="i chev" aria-hidden="true"><use href="#chev"/></svg></a><a class="dl" href="../../library.html"><span class="ic"><svg class="i" aria-hidden="true"><use href="#lib"/></svg></span>Library<svg class="i chev" aria-hidden="true"><use href="#chev"/></svg></a><a class="dl" href="../../calculators.html"><span class="ic"><svg class="i" aria-hidden="true"><use href="#calc"/></svg></span>Calculators<svg class="i chev" aria-hidden="true"><use href="#chev"/></svg></a><a class="dl" href="../../planner.html"><span class="ic"><svg class="i" aria-hidden="true"><use href="#cal"/></svg></span>Study Planner<svg class="i chev" aria-hidden="true"><use href="#chev"/></svg></a><a class="dl" href="../../account.html"><span class="ic"><svg class="i" aria-hidden="true"><use href="#user"/></svg></span>Account<svg class="i chev" aria-hidden="true"><use href="#chev"/></svg></a><a class="dl" href="../../about.html"><span class="ic"><svg class="i" aria-hidden="true"><use href="#info"/></svg></span>About<svg class="i chev" aria-hidden="true"><use href="#chev"/></svg></a><a class="dl" href="../../contact.html"><span class="ic"><svg class="i" aria-hidden="true"><use href="#mail"/></svg></span>Contact<svg class="i chev" aria-hidden="true"><use href="#chev"/></svg></a><a class="dl" href="../../privacy.html"><span class="ic"><svg class="i" aria-hidden="true"><use href="#lock"/></svg></span>Privacy<svg class="i chev" aria-hidden="true"><use href="#chev"/></svg></a><a class="dl" href="../../terms.html"><span class="ic"><svg class="i" aria-hidden="true"><use href="#doc"/></svg></span>Terms<svg class="i chev" aria-hidden="true"><use href="#chev"/></svg></a>
+</aside>
+<main id="main">
+  <div class="wrap stack pull">
+    <article class="card" style="padding:18px 16px">
+      <div class="tools">
+        <button class="btn out" id="fdn" aria-label="Smaller text">A−</button><button class="btn out" id="fup" aria-label="Larger text">A+</button><button class="btn tl" id="markdone" aria-pressed="false">Mark as completed</button>
+      </div>
+      <details class="toc">
+        <summary>On this page (12 sections)</summary>
+        <ol>
+          <li><a href="#introduction">1.1 Introduction</a></li>
+          <li><a href="#learning-objectives">1.2 Learning Objectives</a></li>
+          <li><a href="#place-value-and-digits-in-a-base">1.3 Place Value and Digits in a Base</a></li>
+          <li><a href="#converting-to-base-ten">1.4 Converting to Base Ten</a></li>
+          <li><a href="#converting-from-base-ten">1.5 Converting from Base Ten</a></li>
+          <li><a href="#arithmetic-in-other-bases">1.6 Arithmetic in Other Bases</a></li>
+          <li><a href="#applications-of-number-bases">1.7 Applications of Number Bases</a></li>
+          <li><a href="#worked-examples">1.8 Worked Examples</a></li>
+          <li><a href="#common-mistakes-and-examination-notes">1.9 Common Mistakes and Examination Notes</a></li>
+          <li><a href="#chapter-summary">1.10 Chapter Summary</a></li>
+          <li><a href="#review-questions">1.11 Review Questions</a></li>
+          <li><a href="#answers">1.12 Answers</a></li>
+        </ol>
+      </details>
+      <div class="reader">
+        <details class="fold" id="introduction">
+          <summary><span class="fold-t">1.1 Introduction</span><span class="fold-hint">Tap to read the introduction</span><span class="fold-chev" aria-hidden="true">▾</span></summary>
+          <div class="fold-body">
+          <p>You count in base ten, using the digits 0 to 9, because that is what you have practised since primary school. It is not the only way to count. A computer stores everything using just two symbols, 0 and 1, yet it can represent numbers, letters, pictures and sound. The <strong>base</strong> of a number system tells you how many different digits it uses and what each position is worth. Once you see that, binary, octal and hexadecimal stop looking strange: they are the same place-value system you already know, built on a different number.</p>
+          <p>WAEC, NECO and UTME like this topic: it rewards careful method over long calculation.</p>
+          </div>
+        </details>
+
+        <h2 id="learning-objectives">1.2 Learning Objectives</h2>
+        <p>By the end of this chapter you should be able to:</p>
+        <ol type="1">
+          <li><p>State the digits allowed in a given base.</p></li>
+          <li><p>Write the place value of each digit in binary, octal, decimal and hexadecimal numbers.</p></li>
+          <li><p>Convert a number in any base to base ten, and a base-ten number to another base.</p></li>
+          <li><p>Add, subtract and multiply numbers written in the same base.</p></li>
+          <li><p>Describe where binary and hexadecimal are used.</p></li>
+        </ol>
+
+        <h2 id="place-value-and-digits-in-a-base">1.3 Place Value and Digits in a Base</h2>
+        <blockquote>
+          <p><strong>Base:</strong> the number of different digits in a counting system. In base <em>n</em>, the digits run from 0 to <em>n</em> − 1, and each place is worth <em>n</em> times the place on its right.</p>
+        </blockquote>
+        <p>In base ten, 234 means 2 × 100 + 3 × 10 + 4 × 1: the places are powers of ten. In base two the places are powers of two. From the right they are 2<sup>0</sup> = 1, 2<sup>1</sup> = 2, 2<sup>2</sup> = 4, 2<sup>3</sup> = 8, 2<sup>4</sup> = 16, and so on. The base is written as a small subscript, so 1011<sub>2</sub> is read “one zero one one, base two”, never “one thousand and eleven”.</p>
+        <div class="tw">
+          <table>
+            <thead>
+              <tr class="header"><th>System</th><th>Base</th><th>Digits allowed</th><th>Place values from the right</th></tr>
+            </thead>
+            <tbody>
+              <tr class="odd"><td>Binary</td><td>2</td><td>0, 1</td><td>1, 2, 4, 8, 16, 32, …</td></tr>
+              <tr class="even"><td>Octal</td><td>8</td><td>0 to 7</td><td>1, 8, 64, 512, …</td></tr>
+              <tr class="odd"><td>Decimal</td><td>10</td><td>0 to 9</td><td>1, 10, 100, 1000, …</td></tr>
+              <tr class="even"><td>Hexadecimal</td><td>16</td><td>0 to 9, A to F</td><td>1, 16, 256, 4096, …</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>Hexadecimal needs sixteen digits, so letters stand for the last six: A = 10, B = 11, C = 12, D = 13, E = 14, F = 15. Remember the rule that catches many students: <strong>a digit can never be as large as the base</strong>. The digit 8 cannot appear in octal, and 214<sub>4</sub> is impossible because base four allows only 0, 1, 2 and 3.</p>
+
+        <h2 id="converting-to-base-ten">1.4 Converting to Base Ten</h2>
+        <p>Multiply each digit by its place value and add — expanding the number. Write place values above the digits first.</p>
+        <details class="fold">
+          <summary><span class="fold-t">Example 1.1</span><span class="fold-hint">Convert 10112 to base ten.</span><span class="fold-chev" aria-hidden="true">▾</span></summary>
+          <div class="fold-body">
+          <p><strong>Example 1.1:</strong> Convert 1011<sub>2</sub> to base ten.</p>
+          <div class="working">
+<span class="step">1011<sub>2</sub></span>
+<span class="step cont">= 1 × 8 + 0 × 4 + 1 × 2 + 1 × 1</span>
+<span class="step cont">= 8 + 0 + 2 + 1</span>
+<span class="step cont ans">= <strong>11<sub>10</sub></strong></span>
+</div>
+          </div>
+        </details>
+        <details class="fold">
+          <summary><span class="fold-t">Example 1.2</span><span class="fold-hint">Convert 3478 and 2F16 to base ten.</span><span class="fold-chev" aria-hidden="true">▾</span></summary>
+          <div class="fold-body">
+          <p><strong>Example 1.2:</strong> Convert 347<sub>8</sub> and 2F<sub>16</sub> to base ten.</p>
+          <div class="working">
+<span class="step">347<sub>8</sub></span>
+<span class="step cont">= 3 × 64 + 4 × 8 + 7</span>
+<span class="step cont">= 192 + 32 + 7</span>
+<span class="step cont ans">= <strong>231<sub>10</sub></strong></span>
+</div>
+            <div class="working">
+<span class="step">F</span>
+<span class="step cont">= 15</span>
+<span class="step">so 2F<sub>16</sub></span>
+<span class="step cont">= 2 × 16 + 15</span>
+<span class="step cont ans">= <strong>47<sub>10</sub></strong></span>
+</div>
+          </div>
+        </details>
+
+        <h2 id="converting-from-base-ten">1.5 Converting from Base Ten</h2>
+        <p>Divide repeatedly by the new base and record the remainders; read last to first, they give the answer. Each remainder is the next digit from the right.</p>
+        <details class="fold">
+          <summary><span class="fold-t">Example 1.3</span><span class="fold-hint">Convert 4510 to binary.</span><span class="fold-chev" aria-hidden="true">▾</span></summary>
+          <div class="fold-body">
+          <p><strong>Example 1.3:</strong> Convert 45<sub>10</sub> to binary.</p>
+          <div class="working">
+<span class="step">45 ÷ 2 = 22 r <strong>1</strong></span>
+<span class="step cont">22 ÷ 2 = 11 r <strong>0</strong></span>
+<span class="step cont">11 ÷ 2 = 5 r <strong>1</strong></span>
+<span class="step cont">5 ÷ 2 = 2 r <strong>1</strong></span>
+<span class="step cont">2 ÷ 2 = 1 r <strong>0</strong></span>
+<span class="step cont">1 ÷ 2 = 0 r <strong>1</strong></span>
+</div>
+            <div class="working">
+<span class="step">Reading upwards: 45<sub>10</sub></span>
+<span class="step cont ans">= <strong>101101<sub>2</sub></strong></span>
+<span class="step">Check: 32 + 8 + 4 + 1</span>
+<span class="step cont ans">= 45. ✓</span>
+</div>
+          </div>
+        </details>
+        <p>Dividing 45 by 8 gives remainders 5 then 5, so 45<sub>10</sub> = 55<sub>8</sub>. Dividing by 16 gives 2 remainder 13, and 13 is written D, so 45<sub>10</sub> = 2D<sub>16</sub>. Always check by converting your answer back.</p>
+
+        <h2 id="arithmetic-in-other-bases">1.6 Arithmetic in Other Bases</h2>
+        <p>Column rules are the same as in base ten. The only difference is when you carry or borrow: you carry when a column reaches the base, and a borrowed 1 is worth the base, not ten.</p>
+        <p><strong>Addition.</strong> In binary, 1 + 1 = 10<sub>2</sub>: write 0, carry 1. Working column by column, 1011<sub>2</sub> + 110<sub>2</sub> = <strong>10001<sub>2</sub></strong>. Check: 11 + 6 = 17, and 10001<sub>2</sub> = 16 + 1 = 17. ✓</p>
+        <p><strong>Subtraction.</strong> 1101<sub>2</sub> − 101<sub>2</sub> = <strong>1000<sub>2</sub></strong>, since each column subtracts without borrowing. Check: 13 − 5 = 8. ✓</p>
+        <p><strong>Multiplication.</strong> 101<sub>2</sub> × 11<sub>2</sub>: multiply by the units digit to get 101<sub>2</sub>, then by the twos digit, shifted one place, to get 1010<sub>2</sub>. Adding gives <strong>1111<sub>2</sub></strong>. Check: 5 × 3 = 15. ✓</p>
+        <p>The same idea works in any base. In base five, 243<sub>5</sub> + 132<sub>5</sub>: units 3 + 2 = 5, one full group, so write 0 and carry 1; fives 4 + 3 + 1 = 8, one group and 3 over, so write 3 and carry 1; twenty-fives 2 + 1 + 1 = 4. Answer: <strong>430<sub>5</sub></strong>. Check: 73 + 42 = 115 = 4 × 25 + 3 × 5. ✓</p>
+
+        <h2 id="applications-of-number-bases">1.7 Applications of Number Bases</h2>
+        <p>Computers are built from switches that are on or off, so binary is their natural language: 1 for on, 0 for off. Every photo and message on your phone is stored as binary digits, called bits. Because binary numbers grow long, programmers often write them in hexadecimal: each hexadecimal digit stands for exactly four binary digits, so 10101101<sub>2</sub> becomes the compact AD<sub>16</sub>. You meet it in website colour codes and memory addresses.</p>
+        <p>Grouping also appears in dozens, minutes in an hour and days in a week.</p>
+
+        <h2 id="worked-examples">1.8 Worked Examples</h2>
+        <details class="fold">
+          <summary><span class="fold-t">Example 1.4</span><span class="fold-hint">3A16 to base ten. A = 10, so 3 × 16 + 10 = 5810.</span><span class="fold-chev" aria-hidden="true">▾</span></summary>
+          <div class="fold-body">
+          <p><strong>Example 1.4:</strong> 3A<sub>16</sub> to base ten.</p>
+<div class="working">
+<span class="step">A</span>
+<span class="step cont">= 10</span>
+<span class="step">so 3 × 16 + 10</span>
+<span class="step cont ans">= <strong>58<sub>10</sub></strong></span>
+</div>
+          </div>
+        </details>
+        <details class="fold">
+          <summary><span class="fold-t">Example 1.5</span><span class="fold-hint">2145 to base ten. Places are 25, 5, 1: 2 × 25 + 1 × 5 + 4 = 5910.</span><span class="fold-chev" aria-hidden="true">▾</span></summary>
+          <div class="fold-body">
+          <p><strong>Example 1.5:</strong> 214<sub>5</sub> to base ten.</p>
+<div class="working">
+<span class="step">Places are 25, 5, 1: 2 × 25 + 1 × 5 + 4</span>
+<span class="step cont ans">= <strong>59<sub>10</sub></strong></span>
+</div>
+          </div>
+        </details>
+        <details class="fold">
+          <summary><span class="fold-t">Example 1.6</span><span class="fold-hint">9610 to binary. Repeated division by 2 gives remainders 0, 0, 0, 0, 0, 1, 1; reading upwards,…</span><span class="fold-chev" aria-hidden="true">▾</span></summary>
+          <div class="fold-body">
+          <p><strong>Example 1.6:</strong> 96<sub>10</sub> to binary.</p>
+<div class="working">
+<span class="step">Repeated division by 2 gives remainders 0, 0, 0, 0, 0, 1, 1; reading upwards, <strong>1100000<sub>2</sub></strong>.</span>
+<span class="step">Check: 64 + 32</span>
+<span class="step cont ans">= 96. ✓</span>
+</div>
+          </div>
+        </details>
+        <details class="fold">
+          <summary><span class="fold-t">Example 1.7</span><span class="fold-hint">10102 + 1112 = 100012. Check: 10 + 7 = 17 = 16 + 1. ✓</span><span class="fold-chev" aria-hidden="true">▾</span></summary>
+          <div class="fold-body">
+          <p><strong>Example 1.7:</strong> 1010<sub>2</sub> + 111<sub>2</sub> = <strong>10001<sub>2</sub></strong>.</p>
+<div class="working">
+<span class="step">Check: 10 + 7</span>
+<span class="step cont">= 17</span>
+<span class="step cont ans">= 16 + 1. ✓</span>
+</div>
+          </div>
+        </details>
+        <details class="fold">
+          <summary><span class="fold-t">Example 1.8</span><span class="fold-hint">Find x if 23x = 1710. Expanding, 2x + 3 = 17, so 2x = 14 and x = 7.</span><span class="fold-chev" aria-hidden="true">▾</span></summary>
+          <div class="fold-body">
+          <p><strong>Example 1.8:</strong> Find <em>x</em> if 23<sub><em>x</em></sub> = 17<sub>10</sub>.</p>
+<div class="working">
+<span class="step">Expanding, 2<em>x</em> + 3</span>
+<span class="step cont">= 17</span>
+<span class="step">so 2<em>x</em></span>
+<span class="step cont">= 14 and <em>x</em></span>
+<span class="step cont ans">= <strong>7</strong></span>
+</div>
+          </div>
+        </details>
+
+        <h2 id="common-mistakes-and-examination-notes">1.9 Common Mistakes and Examination Notes</h2>
+        <ul>
+          <li><p>Reading 1011<sub>2</sub> as “one thousand and eleven”. Read the digits one by one.</p></li>
+          <li><p>Using a digit that is not allowed, such as 8 in octal, or writing remainder 13 in hexadecimal instead of D.</p></li>
+          <li><p>Reading remainders in the wrong direction when converting from base ten.</p></li>
+          <li><p>Carrying or borrowing ten instead of one group worth the base.</p></li>
+          <li><p>Forgetting the subscript in the final answer.</p></li>
+          <li><p>Skipping the check: converting back to base ten catches most slips.</p></li>
+        </ul>
+
+        <h2 id="chapter-summary">1.10 Chapter Summary</h2>
+        <ul>
+          <li><p>In base <em>n</em> the digits are 0 to <em>n</em> − 1 and places are powers of <em>n</em>.</p></li>
+          <li><p>Binary: 0, 1. Octal: 0 to 7. Hexadecimal: 0 to 9 and A to F for 10 to 15.</p></li>
+          <li><p>To base ten: multiply each digit by its place value and add.</p></li>
+          <li><p>From base ten: divide repeatedly by the base; read remainders upwards.</p></li>
+          <li><p>Add, subtract and multiply in columns, carrying at the base.</p></li>
+        </ul>
+
+        <h2 id="review-questions">1.11 Review Questions</h2>
+        <p><strong>A. Multiple choice</strong></p>
+        <ol type="1">
+          <li><p>1101<sub>2</sub> in base ten is (a) 11 (b) 13 (c) 15 (d) 9</p></li>
+          <li><p>The digits allowed in base seven are (a) 1 to 7 (b) 0 to 7 (c) 0 to 6 (d) 1 to 6</p></li>
+          <li><p>25<sub>10</sub> in binary is (a) 11001<sub>2</sub> (b) 10101<sub>2</sub> (c) 11100<sub>2</sub> (d) 10011<sub>2</sub></p></li>
+          <li><p>1A<sub>16</sub> in base ten is (a) 16 (b) 20 (c) 26 (d) 110</p></li>
+          <li><p>101<sub>2</sub> + 11<sub>2</sub> equals (a) 111<sub>2</sub> (b) 1000<sub>2</sub> (c) 1010<sub>2</sub> (d) 110<sub>2</sub></p></li>
+          <li><p>Which is not a valid number? (a) 342<sub>5</sub> (b) 107<sub>8</sub> (c) 214<sub>4</sub> (d) 3F<sub>16</sub></p></li>
+        </ol>
+        <p><strong>B. Short answer</strong></p>
+        <ol start="7" type="1">
+          <li><p>Define the base of a number system.</p></li>
+          <li><p>Write the hexadecimal digits for 10, 11, 12, 13, 14 and 15.</p></li>
+          <li><p>State the first four binary place values, from the right.</p></li>
+        </ol>
+        <p><strong>C. Theory</strong></p>
+        <ol start="10" type="1">
+          <li><p>Explain why computers use binary, and why programmers often write binary values in hexadecimal.</p></li>
+          <li><p>Explain why repeated division by the base, remainders read upwards, converts a base-ten number into that base.</p></li>
+        </ol>
+        <p><strong>D. Calculation</strong></p>
+        <ol start="12" type="1">
+          <li><p>Convert 156<sub>8</sub> to base ten.</p></li>
+          <li><p>Convert 73<sub>10</sub> to binary.</p></li>
+          <li><p>Work out 231<sub>4</sub> + 123<sub>4</sub> in base four.</p></li>
+        </ol>
+
+        <h2 id="answers">1.12 Answers</h2>
+        <details class="answers">
+          <summary>Show answers and explanations</summary>
+          <p><strong>A.</strong> 1 (b): 8 + 4 + 1 = 13. 2 (c): digits run to one less than the base. 3 (a): 16 + 8 + 1 = 25. 4 (c): 16 + 10 = 26. 5 (b): 5 + 3 = 8 = 1000<sub>2</sub>. 6 (c): base four allows only 0 to 3.</p>
+          <p><strong>B.</strong> 7: the number of different digits used; each place is that many times the place on its right. 8: A, B, C, D, E, F. 9: 1, 2, 4, 8.</p>
+          <p><strong>C.</strong> 10: switches have two states, matching 1 and 0; each hexadecimal digit stands for exactly four binary digits, so values are shorter. 11: each division leaves, as remainder, the digit for the rightmost remaining place, so remainders come out right to left and are read upwards.</p>
+          <p><strong>D.</strong> 12: 64 + 5 × 8 + 6 = <strong>110<sub>10</sub></strong>. 13: remainders 1, 0, 0, 1, 0, 0, 1 give <strong>1001001<sub>2</sub></strong> (64 + 8 + 1 = 73). 14: <strong>1020<sub>4</sub></strong> (check: 45 + 27 = 72 = 64 + 8).</p>
+        </details>
+      </div>
+      <section class="side">
+        <div class="card" style="background:var(--t-yellow);box-shadow:none">
+          <div class="sec-h">
+            <h2>Practise this topic</h2>
+            <span class="tag soon">Coming soon</span>
+          </div>
+          <p style="margin:0">Topic quizzes with full solutions are being built. For now, work through the review questions above, then open the answers.</p>
+        </div>
+      </section>
+      <section class="card side">
+        <div class="sec-h">
+          <h2>Related calculators</h2>
+        </div>
+        <div class="ct">
+          <a class="pop" href="../../scientific-calculator.html" data-name="scientific calculator"><span class="ic"><svg class="i" aria-hidden="true"><use href="#sigma"/></svg></span><strong>Scientific Calculator</strong><small>Work with powers, roots, logarithms and trigonometry, and review your calculation history.</small></a><a class="pop" href="../../basic-calculator.html" data-name="basic calculator"><span class="ic"><svg class="i" aria-hidden="true"><use href="#sigma"/></svg></span><strong>Basic Calculator</strong><small>Calculate with brackets, percentages and the correct order of operations.</small></a>
+        </div>
+      </section>
+      <div class="pager">
+        <a href="index.html"><small>← Mathematics subject index</small><strong>All Mathematics chapters</strong></a><a class="nx" href="chapter-2-modular-arithmetic.html"><small>Next →</small><strong>Modular Arithmetic</strong></a>
+      </div>
+    </article>
+  </div>
+  <div class="foot wrap">
+    <div>
+      <a href="../../learn.html">Learn</a><a href="../../library.html">Library</a><a href="../../calculators.html">Calculators</a><a href="../../mathematics.html">Mathematics tools</a><a href="../../physics.html">Physics tools</a><a href="../../chemistry.html">Chemistry tools</a>
+    </div>
+    <div>
+      <a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy.html">Privacy</a><a href="../../terms.html">Terms</a>
+    </div>
+    <p>
+      © 2026 Phademy, Progress Hub Academy. Learn. Practise. Prepare. Progress.
+    </p>
+    <p class="disc">
+      Disclaimer: Phademy is an independent educational platform. We are not affiliated with, endorsed, or sponsored by JAMB, WAEC, NECO, or any official examination body. All practice materials are provided strictly for study and revision purposes.
+    </p>
+  </div>
+</main>
+<nav class="bnav" aria-label="Primary">
+  <a href="../../index.html"><svg class="i" aria-hidden="true"><use href="#home"/></svg><span>Home</span></a><a href="../../learn.html" aria-current="page"><svg class="i" aria-hidden="true"><use href="#learn"/></svg><span>Learn</span></a><a href="../../practise.html" class="mid"><span class="fab"><svg class="i" aria-hidden="true"><use href="#target"/></svg></span><span>Practise</span></a><a href="../../library.html"><svg class="i" aria-hidden="true"><use href="#lib"/></svg><span>Library</span></a><a href="../../calculators.html"><svg class="i" aria-hidden="true"><use href="#calc"/></svg><span>Calculators</span></a>
+</nav>
+<script src="../../consent.js?v=b6" defer></script>
+<script src="../../platform.js?v=b6" defer></script>
+</body>
+</html>
