@@ -1,2 +1,189 @@
-<!doctype html><html lang="en"><head><script data-ti>try{var t=localStorage.getItem("theme")||(matchMedia("(prefers-color-scheme:dark)").matches?"dark":"light");document.documentElement.setAttribute("data-theme",t)}catch(e){}</script><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Probability Calculator: Events, Binomial and Bayes&#x27; Rule</title><meta name="description" content="Find the probability of one event, two events (independent, mutually exclusive or general), binomial outcomes, and conditional probability with Bayes&#x27; rule."><meta name="robots" content="index,follow"><meta name="theme-color" content="#134955"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700;900&display=swap"><link rel="stylesheet" href="phademy.css?v=9e54fbc4"><link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="phademy-icon-192.png?v=2"><link rel="apple-touch-icon" href="phademy-icon-192.png?v=2"><link rel="canonical" href="https://www.phademy.com/probability-calculator.html"><meta property="og:site_name" content="Phademy"><meta property="og:type" content="website"><meta property="og:title" content="Probability Calculator: Events, Binomial and Bayes&#x27; Rule"><meta property="og:description" content="Find the probability of one event, two events (independent, mutually exclusive or general), binomial outcomes, and conditional probability with Bayes&#x27; rule."><meta property="og:url" content="https://www.phademy.com/probability-calculator.html"><meta property="og:image" content="https://www.phademy.com/phademy-og.png?v=2"><meta name="twitter:card" content="summary_large_image"><script type="application/ld+json" data-gen>{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Phademy", "item": "https://www.phademy.com/"}, {"@type": "ListItem", "position": 2, "name": "Mathematics", "item": "https://www.phademy.com/mathematics.html"}, {"@type": "ListItem", "position": 3, "name": "Probability Calculator", "item": "https://www.phademy.com/probability-calculator.html"}]}</script></head><body data-slug="probability-calculator"><header class="site-header"><div class="container nav"><a class="brand" href="index.html"><img class="logo" src="phademy-logo.png?v=2" alt="" width="32" height="32"><span class="wordmark">phademy</span></a><nav class="nav-links"><a href="index.html">Home</a><a href="learn.html">Learn</a><a href="practise.html">Practise</a><a href="library.html">Library</a><a href="calculators.html">Calculators</a><a href="about.html">About</a><a href="contact.html">Contact</a></nav><div class="hctl"><select id="cur" aria-label="Currency"></select><a class="acct" href="account.html" aria-label="Account" title="Account"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg></a><button id="theme" aria-label="Toggle dark mode" title="Switch to dark mode"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button><button class="mobile-menu" id="menubtn">☰ Tools</button></div></div></header><main><section class="tool-hero"><div class="container"><div class="crumb"><a href="index.html">Phademy</a> / <a href="mathematics.html">Mathematics</a></div><h1 id="tool-title">Probability Calculator</h1><p id="tool-desc">Work out the chance of events, repeated trials and conditional probability, with clear working.</p></div></section><section class="container tool-layout"><div class="panel"><h2>Calculate</h2><form id="tool-form" class="fields"></form></div><aside class="panel side"><h3>Quick guide</h3><ul><li>Choose the type of probability problem.</li><li>Enter probabilities as decimals or fractions (or percentages if you switch the unit).</li><li>Read the result, the chart and the workings.</li></ul></aside></section><div class="ad-slot" data-slot="below-tool"></div><section class="container content-section" aria-labelledby="probability-calculator-guide"><h2 id="probability-calculator-guide">Four kinds of probability problem in one calculator</h2><p>Probability measures how likely something is, on a scale from 0 (impossible) to 1 (certain). This calculator covers the problems that come up most in school, college and everyday reasoning: a single event, two events together, repeated trials, and conditional probability with Bayes' rule. You can enter values as decimals, fractions such as 1/6, or percentages, and every answer shows the working and a chart.</p><h2>Single events</h2><p class="formula">P(A) = favourable outcomes ÷ total outcomes</p><p class="formula">P(not A) = 1 − P(A)</p><p>This works when every outcome is equally likely, such as a fair die or a shuffled deck. The calculator simplifies the fraction, converts it to a decimal and a percentage, gives the odds, and draws the outcomes as dots so you can see the proportion.</p><div class="example"><p>The chance of drawing an ace from a standard 52-card deck is 4 ÷ 52 = 1/13 ≈ 0.0769, or 7.69%.</p></div><h2>Two events: A and B</h2><p class="formula">P(A or B) = P(A) + P(B) − P(A and B)</p><p class="formula">P(A | B) = P(A and B) ÷ P(B)</p><p>Choose how the events are related:</p><ul><li><strong>Independent:</strong> one event does not change the chance of the other, so P(A and B) = P(A) × P(B). Two separate coin flips are independent.</li><li><strong>Mutually exclusive:</strong> the events cannot both happen, so P(A and B) = 0. Rolling a 2 and rolling a 5 on one throw are mutually exclusive.</li><li><strong>General:</strong> you know P(A and B) or P(A or B) directly, and the calculator finds everything else.</li></ul><p>The result includes P(A only), P(B only), P(neither), both conditional probabilities and a Venn diagram. It also tells you whether the events are independent, by testing whether P(A and B) equals P(A) × P(B).</p><div class="example"><p>If P(A) = 0.5 and P(B) = 0.4 are independent, P(A and B) = 0.2, P(A or B) = 0.5 + 0.4 − 0.2 = 0.7 and P(neither) = 0.3.</p></div><h2>Repeated trials: the binomial distribution</h2><p class="formula">P(X = k) = nCk × pᵏ × (1 − p)ⁿ⁻ᵏ</p><p>Use this when you repeat the same trial n times, each time with success probability p, and want the chance of exactly k successes. The calculator also gives the cumulative probabilities P(X ≤ k) and P(X ≥ k), the mean np, the standard deviation √(np(1 − p)), and the chance of at least one success, which is 1 − (1 − p)ⁿ.</p><div class="example"><p>Flip a fair coin 10 times. The probability of exactly 3 heads is 0.1172. The probability of 3 or fewer is 0.1719, and of 3 or more is 0.9453. For 3 flips, the chance of at least one head is 1 − 0.5³ = 0.875.</p></div><h2>Conditional probability and Bayes' rule</h2><p class="formula">P(A | B) = P(B | A) × P(A) ÷ P(B)</p><p>Bayes' rule updates a belief when new evidence arrives. You enter the prior probability P(A), the chance of the evidence when A is true, and the chance of the evidence when A is false. The calculator finds the overall chance of the evidence and the updated probability.</p><div class="example"><p>A condition affects 1% of people. A test detects it 95% of the time, but also gives a false positive for 5% of healthy people. If someone tests positive, the chance they really have the condition is only 16.1%. Out of 10,000 people, 100 have it and 95 of them test positive, while 495 of the 9,900 healthy people also test positive. So 95 of the 590 positives are real. When the condition is rare, even a good test produces many false alarms.</p></div><h2>Common mistakes</h2><ul><li><strong>Confusing independent with mutually exclusive.</strong> Mutually exclusive events with nonzero probabilities are never independent, because if one happens the other cannot.</li><li><strong>Adding probabilities that overlap.</strong> Without subtracting P(A and B), the union is counted twice.</li><li><strong>Swapping P(A | B) and P(B | A).</strong> They are usually very different, as the test example shows.</li><li><strong>Using the binomial when trials are not independent,</strong> for example drawing cards without replacement.</li><li><strong>Entering percentages as decimals.</strong> Switch the unit selector to percentages, or type 0.25 rather than 25.</li></ul><h2>How to use the calculator</h2><ul><li><strong>One event:</strong> enter the number of favourable outcomes and the total. You get the fraction, decimal, percentage, odds and a dot diagram.</li><li><strong>Two events:</strong> pick the relationship, enter P(A) and P(B) (and P(A and B) or P(A or B) if you know it) and read the full table plus the Venn diagram.</li><li><strong>Repeated trials:</strong> enter the number of trials n, the success probability p and the number of successes k. The bar chart shows the whole distribution with your k highlighted.</li><li><strong>Bayes' rule:</strong> enter the prior probability and the two likelihoods. The result is shown as a probability and as a count out of 10,000 people, which makes it easier to understand.</li></ul><h2>Where probability is used</h2><p>Insurers price policies from the probability of claims. Doctors interpret screening tests with conditional probability. Quality engineers use the binomial distribution to decide how many items to test from a batch. Everyday choices, from carrying an umbrella to buying a lottery ticket, are decisions about uncertain outcomes.</p><h2>Practice questions</h2><ul><li>A fair die is rolled. What is the probability of an even number or a number greater than 4? <em>Use P(A) = 1/2, P(B) = 1/3 and P(A and B) = 1/6 (only the 6). Answer: 2/3.</em></li><li>A fair die is rolled 5 times. What is the probability of exactly two sixes? <em>Binomial with n = 5, p = 1/6, k = 2. Answer: 0.1608.</em></li><li>Machine A makes 60% of a factory's items and 2% of them are faulty. Machine B makes the rest and 5% are faulty. An item is faulty. What is the chance it came from A? <em>Prior 0.6, P(faulty | A) = 0.02, P(faulty | not A) = 0.05. Answer: 0.375.</em></li></ul><h2>Frequently asked questions</h2><h3>Can a probability be greater than 1?</h3><p>No. A probability is always between 0 and 1 inclusive, or 0% and 100%. The calculator warns you if a value falls outside that range.</p><h3>What is the difference between odds and probability?</h3><p>Probability compares the favourable outcomes with all outcomes (3 out of 10). Odds compare favourable with unfavourable (3 to 7).</p><h3>How do I find P(at least one)?</h3><p>Find the chance that none happens and subtract from 1. For repeated independent trials that is 1 − (1 − p)ⁿ, which the binomial mode shows directly.</p><h3>How large can n be in the binomial mode?</h3><p>Up to 5000 trials. The calculator works in logarithms internally, so large values stay accurate.</p>
-<div class="ad-slot" data-slot="content"></div><!--ph-platform--><h2 style="margin-top:42px">Keep learning on Phademy</h2><div class="related"><a class="card" href="learn/biology/chapter-23-heredity-genetics.html"><div class="icon">§</div><h3>Lesson: Heredity (Genetics)</h3><p>Biology · SS3. Read the full chapter with worked examples.</p><span class="arrow">Open →</span></a><a class="card" href="practise.html"><div class="icon">✓</div><h3>Practise with CBT</h3><p>Timed practice with marking, results and step-by-step solutions.</p><span class="arrow">Open →</span></a><a class="card" href="library.html"><div class="icon">▤</div><h3>Academic Library</h3><p>Read textbooks online, organised by class and subject.</p><span class="arrow">Open →</span></a></div><!--/ph-platform--><h2 style="margin-top:42px">Related tools</h2><div class="related"><a class="card" href="permutation-combination-calculator.html"><div class="icon">nCr</div><h3>Permutation and Combination Calculator</h3><p>Calculate nPr, nCr and factorials for counting problems.</p><span class="arrow">Open tool →</span></a><a class="card" href="statistics-calculator.html"><div class="icon">σ</div><h3>Statistics Calculator</h3><p>Calculate mean, median, mode, quartiles, variance and standard deviation.</p><span class="arrow">Open tool →</span></a><a class="card" href="average-calculator.html"><div class="icon">∑</div><h3>Average Calculator</h3><p>Find the mean of a number list and understand when to use the median.</p><span class="arrow">Open tool →</span></a></div><p class="note">Last updated November 2026. Results depend on the values and assumptions entered. Calculations run in your browser; your entries are not sent automatically to Phademy.</p></section></main><footer class="footer"><div class="container footer-inner"><div>© 2026 Phademy. Simple tools for everyday decisions.</div><div class="footer-links"><a href="learn.html">Learn</a><a href="practise.html">Practise</a><a href="library.html">Library</a><a href="planner.html">Planner</a><a href="calculators.html">All calculators</a><a href="mathematics.html">Mathematics</a><a href="physics.html">Physics</a><a href="chemistry.html">Chemistry</a><a href="about.html">About</a><a href="contact.html">Contact</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></div></div><!--ph-disc--><div class="container"><p class="disc">Disclaimer: Phademy is an independent educational platform. We are not affiliated with, endorsed, or sponsored by JAMB, WAEC, NECO, or any official examination body. All practice materials are provided strictly for study and revision purposes.</p></div><!--/ph-disc--></footer><script src="phademy.js?v=a8f42e08" defer></script></body></html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <script data-ti>try{var t=localStorage.getItem("theme")||(matchMedia("(prefers-color-scheme:dark)").matches?"dark":"light");document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Probability Calculator: Events, Binomial and Bayes&#x27; Rule</title>
+  <meta name="description" content="Find the probability of one event, two events (independent, mutually exclusive or general), binomial outcomes, and conditional probability with Bayes&#x27; rule.">
+  <meta name="robots" content="index,follow">
+  <meta name="theme-color" content="#134955">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700;900&display=swap">
+  <link rel="stylesheet" href="phademy.css?v=foundation1">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="phademy-icon-192.png?v=2">
+  <link rel="apple-touch-icon" href="phademy-icon-192.png?v=2">
+  <link rel="canonical" href="https://www.phademy.com/probability-calculator.html">
+  <meta property="og:site_name" content="Phademy">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Probability Calculator: Events, Binomial and Bayes&#x27; Rule">
+  <meta property="og:description" content="Find the probability of one event, two events (independent, mutually exclusive or general), binomial outcomes, and conditional probability with Bayes&#x27; rule.">
+  <meta property="og:url" content="https://www.phademy.com/probability-calculator.html">
+  <meta property="og:image" content="https://www.phademy.com/phademy-og.png?v=2">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json" data-gen>{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Phademy", "item": "https://www.phademy.com/"}, {"@type": "ListItem", "position": 2, "name": "Mathematics", "item": "https://www.phademy.com/mathematics.html"}, {"@type": "ListItem", "position": 3, "name": "Probability Calculator", "item": "https://www.phademy.com/probability-calculator.html"}]}</script>
+</head>
+<body data-slug="probability-calculator">
+<header class="site-header">
+  <div class="container nav">
+    <a class="brand" href="index.html"><img class="logo" src="phademy-logo.png?v=2" alt="" width="32" height="32"><span class="wordmark">phademy</span></a>
+    <nav class="nav-links">
+      <a href="index.html">Home</a><a href="learn.html">Learn</a><a href="practise.html">Practise</a><a href="library.html">Library</a><a href="calculators.html">Calculators</a><a href="about.html">About</a><a href="contact.html">Contact</a>
+    </nav>
+    <div class="hctl">
+      <select id="cur" aria-label="Currency"></select><a class="acct" href="account.html" aria-label="Account" title="Account"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg></a><button id="theme" aria-label="Toggle dark mode" title="Switch to dark mode"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button><button class="mobile-menu" id="menubtn">☰ Tools</button>
+    </div>
+  </div>
+</header>
+<main>
+  <section class="tool-hero">
+    <div class="container">
+      <div class="crumb"><a href="index.html">Phademy</a> / <a href="mathematics.html">Mathematics</a></div>
+      <h1 id="tool-title">Probability Calculator</h1>
+      <p id="tool-desc">Work out the chance of events, repeated trials and conditional probability, with clear working.</p>
+    </div>
+  </section>
+  <section class="container tool-layout">
+    <div class="panel">
+      <h2>Calculate</h2>
+      <form id="tool-form" class="fields"></form>
+    </div>
+    <aside class="panel side">
+      <h3>Quick guide</h3>
+      <ul>
+        <li>Choose the type of probability problem.</li>
+        <li>Enter probabilities as decimals or fractions (or percentages if you switch the unit).</li>
+        <li>Read the result, the chart and the workings.</li>
+      </ul>
+    </aside>
+  </section>
+  <div class="ad-slot" data-slot="below-tool"></div>
+  <section class="container content-section" aria-labelledby="probability-calculator-guide">
+    <h2 id="probability-calculator-guide">Four kinds of probability problem in one calculator</h2>
+    <p>Probability measures how likely something is, on a scale from 0 (impossible) to 1 (certain). This calculator covers the problems that come up most in school, college and everyday reasoning: a single event, two events together, repeated trials, and conditional probability with Bayes' rule. You can enter values as decimals, fractions such as 1/6, or percentages, and every answer shows the working and a chart.</p>
+    <h2>Single events</h2>
+    <p class="formula">P(A) = favourable outcomes ÷ total outcomes</p>
+    <p class="formula">P(not A) = 1 − P(A)</p>
+    <p>This works when every outcome is equally likely, such as a fair die or a shuffled deck. The calculator simplifies the fraction, converts it to a decimal and a percentage, gives the odds, and draws the outcomes as dots so you can see the proportion.</p>
+    <div class="example">
+      <p>The chance of drawing an ace from a standard 52-card deck is 4 ÷ 52 = 1/13 ≈ 0.0769, or 7.69%.</p>
+    </div>
+    <h2>Two events: A and B</h2>
+    <p class="formula">P(A or B) = P(A) + P(B) − P(A and B)</p>
+    <p class="formula">P(A | B) = P(A and B) ÷ P(B)</p>
+    <p>Choose how the events are related:</p>
+    <ul>
+      <li><strong>Independent:</strong> one event does not change the chance of the other, so P(A and B) = P(A) × P(B). Two separate coin flips are independent.</li>
+      <li><strong>Mutually exclusive:</strong> the events cannot both happen, so P(A and B) = 0. Rolling a 2 and rolling a 5 on one throw are mutually exclusive.</li>
+      <li><strong>General:</strong> you know P(A and B) or P(A or B) directly, and the calculator finds everything else.</li>
+    </ul>
+    <p>The result includes P(A only), P(B only), P(neither), both conditional probabilities and a Venn diagram. It also tells you whether the events are independent, by testing whether P(A and B) equals P(A) × P(B).</p>
+    <div class="example">
+      <p>If P(A) = 0.5 and P(B) = 0.4 are independent, P(A and B) = 0.2, P(A or B) = 0.5 + 0.4 − 0.2 = 0.7 and P(neither) = 0.3.</p>
+    </div>
+    <h2>Repeated trials: the binomial distribution</h2>
+    <p class="formula">P(X = k) = nCk × pᵏ × (1 − p)ⁿ⁻ᵏ</p>
+    <p>Use this when you repeat the same trial n times, each time with success probability p, and want the chance of exactly k successes. The calculator also gives the cumulative probabilities P(X ≤ k) and P(X ≥ k), the mean np, the standard deviation √(np(1 − p)), and the chance of at least one success, which is 1 − (1 − p)ⁿ.</p>
+    <div class="example">
+      <p>Flip a fair coin 10 times. The probability of exactly 3 heads is 0.1172. The probability of 3 or fewer is 0.1719, and of 3 or more is 0.9453. For 3 flips, the chance of at least one head is 1 − 0.5³ = 0.875.</p>
+    </div>
+    <h2>Conditional probability and Bayes' rule</h2>
+    <p class="formula">P(A | B) = P(B | A) × P(A) ÷ P(B)</p>
+    <p>Bayes' rule updates a belief when new evidence arrives. You enter the prior probability P(A), the chance of the evidence when A is true, and the chance of the evidence when A is false. The calculator finds the overall chance of the evidence and the updated probability.</p>
+    <div class="example">
+      <p>A condition affects 1% of people. A test detects it 95% of the time, but also gives a false positive for 5% of healthy people. If someone tests positive, the chance they really have the condition is only 16.1%. Out of 10,000 people, 100 have it and 95 of them test positive, while 495 of the 9,900 healthy people also test positive. So 95 of the 590 positives are real. When the condition is rare, even a good test produces many false alarms.</p>
+    </div>
+    <h2>Common mistakes</h2>
+    <ul>
+      <li><strong>Confusing independent with mutually exclusive.</strong> Mutually exclusive events with nonzero probabilities are never independent, because if one happens the other cannot.</li>
+      <li><strong>Adding probabilities that overlap.</strong> Without subtracting P(A and B), the union is counted twice.</li>
+      <li><strong>Swapping P(A | B) and P(B | A).</strong> They are usually very different, as the test example shows.</li>
+      <li><strong>Using the binomial when trials are not independent,</strong> for example drawing cards without replacement.</li>
+      <li><strong>Entering percentages as decimals.</strong> Switch the unit selector to percentages, or type 0.25 rather than 25.</li>
+    </ul>
+    <h2>How to use the calculator</h2>
+    <ul>
+      <li><strong>One event:</strong> enter the number of favourable outcomes and the total. You get the fraction, decimal, percentage, odds and a dot diagram.</li>
+      <li><strong>Two events:</strong> pick the relationship, enter P(A) and P(B) (and P(A and B) or P(A or B) if you know it) and read the full table plus the Venn diagram.</li>
+      <li><strong>Repeated trials:</strong> enter the number of trials n, the success probability p and the number of successes k. The bar chart shows the whole distribution with your k highlighted.</li>
+      <li><strong>Bayes' rule:</strong> enter the prior probability and the two likelihoods. The result is shown as a probability and as a count out of 10,000 people, which makes it easier to understand.</li>
+    </ul>
+    <h2>Where probability is used</h2>
+    <p>Insurers price policies from the probability of claims. Doctors interpret screening tests with conditional probability. Quality engineers use the binomial distribution to decide how many items to test from a batch. Everyday choices, from carrying an umbrella to buying a lottery ticket, are decisions about uncertain outcomes.</p>
+    <h2>Practice questions</h2>
+    <ul>
+      <li>A fair die is rolled. What is the probability of an even number or a number greater than 4? <em>Use P(A) = 1/2, P(B) = 1/3 and P(A and B) = 1/6 (only the 6). Answer: 2/3.</em></li>
+      <li>A fair die is rolled 5 times. What is the probability of exactly two sixes? <em>Binomial with n = 5, p = 1/6, k = 2. Answer: 0.1608.</em></li>
+      <li>Machine A makes 60% of a factory's items and 2% of them are faulty. Machine B makes the rest and 5% are faulty. An item is faulty. What is the chance it came from A? <em>Prior 0.6, P(faulty | A) = 0.02, P(faulty | not A) = 0.05. Answer: 0.375.</em></li>
+    </ul>
+    <h2>Frequently asked questions</h2>
+    <h3>Can a probability be greater than 1?</h3>
+    <p>No. A probability is always between 0 and 1 inclusive, or 0% and 100%. The calculator warns you if a value falls outside that range.</p>
+    <h3>What is the difference between odds and probability?</h3>
+    <p>Probability compares the favourable outcomes with all outcomes (3 out of 10). Odds compare favourable with unfavourable (3 to 7).</p>
+    <h3>How do I find P(at least one)?</h3>
+    <p>Find the chance that none happens and subtract from 1. For repeated independent trials that is 1 − (1 − p)ⁿ, which the binomial mode shows directly.</p>
+    <h3>How large can n be in the binomial mode?</h3>
+    <p>Up to 5000 trials. The calculator works in logarithms internally, so large values stay accurate.</p>
+    <div class="ad-slot" data-slot="content"></div>
+    <!--ph-platform-->
+    <h2 style="margin-top:42px">Keep learning on Phademy</h2>
+    <div class="related"><a class="card" href="learn/biology/chapter-23-heredity-genetics.html">
+  <div class="icon">§</div>
+  <h3>Lesson: Heredity (Genetics)</h3>
+  <p>Biology · SS3. Read the full chapter with worked examples.</p>
+  <span class="arrow">Open →</span>
+</a><a class="card" href="practise.html">
+  <div class="icon">✓</div>
+  <h3>Practise with CBT</h3>
+  <p>Timed practice with marking, results and step-by-step solutions.</p>
+  <span class="arrow">Open →</span>
+</a><a class="card" href="library.html">
+  <div class="icon">▤</div>
+  <h3>Academic Library</h3>
+  <p>Read textbooks online, organised by class and subject.</p>
+  <span class="arrow">Open →</span>
+</a></div>
+    <!--/ph-platform-->
+    <h2 style="margin-top:42px">Related tools</h2>
+    <div class="related"><a class="card" href="permutation-combination-calculator.html">
+  <div class="icon">nCr</div>
+  <h3>Permutation and Combination Calculator</h3>
+  <p>Calculate nPr, nCr and factorials for counting problems.</p>
+  <span class="arrow">Open tool →</span>
+</a><a class="card" href="statistics-calculator.html">
+  <div class="icon">σ</div>
+  <h3>Statistics Calculator</h3>
+  <p>Calculate mean, median, mode, quartiles, variance and standard deviation.</p>
+  <span class="arrow">Open tool →</span>
+</a><a class="card" href="average-calculator.html">
+  <div class="icon">∑</div>
+  <h3>Average Calculator</h3>
+  <p>Find the mean of a number list and understand when to use the median.</p>
+  <span class="arrow">Open tool →</span>
+</a></div>
+    <p class="note">Last updated November 2026. Results depend on the values and assumptions entered. Calculations run in your browser; your entries are not sent automatically to Phademy.</p>
+  </section>
+</main>
+<footer class="footer">
+  <div class="container footer-inner">
+    <div>
+      © 2026 Phademy. Learn. Practise. Prepare. Progress.
+    </div>
+    <div class="footer-links">
+      <a href="learn.html">Learn</a><a href="practise.html">Practise</a><a href="library.html">Library</a><a href="planner.html">Planner</a><a href="calculators.html">All calculators</a><a href="mathematics.html">Mathematics</a><a href="physics.html">Physics</a><a href="chemistry.html">Chemistry</a><a href="about.html">About</a><a href="contact.html">Contact</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a>
+    </div>
+  </div>
+  <!--ph-disc-->
+  <div class="container">
+    <p class="disc">
+      Disclaimer: Phademy is an independent educational platform. We are not affiliated with, endorsed, or sponsored by JAMB, WAEC, NECO, or any official examination body. All practice materials are provided strictly for study and revision purposes.
+    </p>
+  </div>
+  <!--/ph-disc-->
+</footer>
+<script src="phademy.js?v=a8f42e08" defer></script>
+</body>
+</html>

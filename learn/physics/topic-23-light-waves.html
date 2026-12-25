@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="en" data-root="../../">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <script>try{var t=localStorage.getItem("theme")||(matchMedia("(prefers-color-scheme:dark)").matches?"dark":"light");document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
+  <title>Light Waves: Physics SS2 Notes | Phademy</title>
+  <meta name="description" content="Rectilinear propagation, shadows and eclipses, pinhole camera, reflection, plane and curved mirrors, mirror formula, refraction and Snell&#x27;s law in outline, convex and concave lenses, lens formula and power, with worked examples.">
+  <meta name="robots" content="index,follow">
+  <meta name="theme-color" content="#0A4A50">
+  <link rel="canonical" href="https://www.phademy.com/learn/physics/topic-23-light-waves.html">
+  <link rel="icon" href="../../phademy-icon-192.png?v=2">
+  <link rel="apple-touch-icon" href="../../phademy-icon-192.png?v=2">
+  <link rel="manifest" href="../../manifest.webmanifest">
+  <meta property="og:site_name" content="Phademy (Progress Hub Academy)">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Light Waves: Physics SS2 Notes | Phademy">
+  <meta property="og:description" content="Rectilinear propagation, shadows and eclipses, pinhole camera, reflection, plane and curved mirrors, mirror formula, refraction and Snell&#x27;s law in outline, convex and concave lenses, lens formula and power, with worked examples.">
+  <meta property="og:url" content="https://www.phademy.com/learn/physics/topic-23-light-waves.html">
+  <meta property="og:image" content="https://www.phademy.com/phademy-og.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../platform.css?v=b9">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "LearningResource", "name": "Light Waves", "description": "Rectilinear propagation, shadows and eclipses, pinhole camera, reflection, plane and curved mirrors, mirror formula, refraction and Snell's law in outline, convex and concave lenses, lens formula and power, with worked examples.", "url": "https://www.phademy.com/learn/physics/topic-23-light-waves.html", "inLanguage": "en", "educationalLevel": "Senior Secondary School SS2", "about": "Physics", "isPartOf": {"@type": "Course", "name": "Physics by topic", "url": "https://www.phademy.com/learn/physics/", "provider": {"@type": "Organization", "name": "Progress Hub Academy (Phademy)", "url": "https://www.phademy.com/"}}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.phademy.com/"}, {"@type": "ListItem", "position": 2, "name": "Learn", "item": "https://www.phademy.com/learn.html"}, {"@type": "ListItem", "position": 3, "name": "Physics", "item": "https://www.phademy.com/learn/physics/"}, {"@type": "ListItem", "position": 4, "name": "Light Waves", "item": "https://www.phademy.com/learn/physics/topic-23-light-waves.html"}]}]}</script>
+</head>
+<body data-page="chapter" data-u="learn/physics/topic-23-light-waves.html" data-t="Light Waves" data-s="Physics" data-c="SS2">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+  <symbol id="home" viewBox="0 0 24 24"><path d="M3 11l9-8 9 8v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></symbol>
+  <symbol id="learn" viewBox="0 0 24 24"><path d="M4 5a2 2 0 0 1 2-2h13v15H6a2 2 0 0 0-2 2z"/><path d="M4 20a2 2 0 0 0 2 1h13v-3"/><path d="M9 8h6"/></symbol>
+  <symbol id="target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></symbol>
+  <symbol id="lib" viewBox="0 0 24 24"><path d="M5 4h3v16H5zM10 4h3v16h-3z"/><path d="M15.5 5.5l3-.8 3.2 15-3 .8z"/></symbol>
+  <symbol id="calc" viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="2.5"/><path d="M8 7h8M8.5 12h.01M12 12h.01M15.5 12h.01M8.5 16h.01M12 16h.01M15.5 16h.01"/></symbol>
+  <symbol id="cal" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/></symbol>
+  <symbol id="search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></symbol>
+  <symbol id="menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+  <symbol id="x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+  <symbol id="spark" viewBox="0 0 24 24"><path d="M12 3l2 6 6 2-6 2-2 6-2-6-6-2 6-2z"/></symbol>
+  <symbol id="chev" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></symbol>
+  <symbol id="moon" viewBox="0 0 24 24"><path d="M20 14a8 8 0 1 1-10-10 7 7 0 0 0 10 10z"/></symbol>
+  <symbol id="info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></symbol>
+  <symbol id="mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M3 8l9 6 9-6"/></symbol>
+  <symbol id="doc" viewBox="0 0 24 24"><path d="M6 3h9l4 4v14H6z"/><path d="M14 3v5h5M9 13h7M9 17h7"/></symbol>
+  <symbol id="lock" viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="10" rx="2.5"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></symbol>
+  <symbol id="ok" viewBox="0 0 24 24"><path d="M5 12l5 5 9-10"/></symbol>
+  <symbol id="sigma" viewBox="0 0 24 24"><path d="M18 5H6l6 7-6 7h12"/></symbol>
+  <symbol id="flask" viewBox="0 0 24 24"><path d="M9 3h6M10 3v6l-5 9a2 2 0 0 0 2 3h10a2 2 0 0 0 2-3l-5-9V3M8 14h8"/></symbol>
+  <symbol id="pen" viewBox="0 0 24 24"><path d="M4 20l4-1 11-11-3-3L5 16z"/><path d="M14 6l3 3"/></symbol>
+  <symbol id="leaf" viewBox="0 0 24 24"><path d="M5 19C5 10 10 5 20 5c0 10-5 15-14 15M5 19l8-8"/></symbol>
+  <symbol id="zap" viewBox="0 0 24 24"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></symbol>
+  <symbol id="user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></symbol>
+  <symbol id="users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0M16 4.5a3.5 3.5 0 0 1 0 7M18 14a6 6 0 0 1 3.5 6"/></symbol>
+</defs></svg>
+<a class="skip" href="#main">Skip to content</a>
+<div id="rp"></div>
+<header class="hero slim">
+  <div class="wrap">
+    <div class="topbar">
+      <button class="iconbtn menubtn" id="openMenu" aria-label="Open menu" aria-expanded="false"><svg class="i" aria-hidden="true"><use href="#menu"/></svg></button>
+<a class="logo" href="../../index.html" aria-label="Phademy home"><b>P</b>Phademy</a>
+      <nav class="dnav" aria-label="Main">
+        <a href="../../index.html">Home</a><a href="../../learn.html" aria-current="page">Learn</a><a href="../../practise.html">Practise</a><a href="../../library.html">Library</a><a href="../../calculators.html">Calculators</a>
+      </nav>
+      <span class="sp"></span>
+<a class="iconbtn" href="../../search.html" aria-label="Search"><svg class="i" aria-hidden="true"><use href="#search"/></svg></a><a class="iconbtn" href="../../account.html" aria-label="Account"><svg class="i" aria-hidden="true"><use href="#user"/></svg></a><button class="iconbtn" data-theme-toggle aria-label="Switch light or dark mode"><svg class="i" aria-hidden="true"><use href="#moon"/></svg></button>
+    </div>
+    <div class="ph">
+      <div class="crumbs"><a href="../../index.html">Home</a> / <a href="../../learn.html">Learn</a> / <a href="index.html">Physics</a> / Topic 23</div>
+      <h1>Light Waves</h1>
+      <p>Physics · Topic 23 · Book Two · SS2 · WAEC · NECO · UTME</p>
+    </div>
+  </div>
+</header>
+<div class="ov">
+</div>
+<aside class="drawer" aria-label="Menu">
+  <div class="head">
+    <span class="logo"><b>P</b>Phademy</span><button id="closeMenu" aria-label="Close menu"><svg class="i" aria-hidden="true"><use href="#x"/></svg></button>
+  </div>
+  <a class="dl" href="../../index.html"><span class="ic"><svg class="i" aria-hidden="true"><use href="#home"/></svg></span>Home<svg class="i chev" aria-hidden="true"><use href="#chev"/></svg></a><a class="dl" href="../../learn.html"><span class="ic"><svg class="i" aria-hidden="true"><use href="#learn"/></svg></span>Learn<svg class="i chev" aria-hidden="true"><use href="#chev"/></svg></a><a class="dl" href="../../practise.html"><span class="ic"><svg class="i" aria-hidden="true"><use href="#target"/></svg></span>Practise<svg class="i chev" aria-hidden="true"><use href="#chev"/></svg></a><a class="dl" href="../../library.html"><span class="ic"><svg class="i" aria-hidden="true"><use href="#lib"/></svg></span>Library<svg class="i chev" aria-hidden="true"><use href="#chev"/></svg></a><a class="dl" href="../../calculators.html"><span class="ic"><svg class="i" aria-hidden="true"><use href="#calc"/></svg></span>Calculators<svg class="i chev" aria-hidden="true"><use href="#chev"/></svg></a><a class="dl" href="../../planner.html"><span class="ic"><svg class="i" aria-hidden="true"><use href="#cal"/></svg></span>Study Planner<svg class="i chev" aria-hidden="true"><use href="#chev"/></svg></a><a class="dl" href="../../account.html"><span class="ic"><svg class="i" aria-hidden="true"><use href="#user"/></svg></span>Account<svg class="i chev" aria-hidden="true"><use href="#chev"/></svg></a><a class="dl" href="../../about.html"><span class="ic"><svg class="i" aria-hidden="true"><use href="#info"/></svg></span>About<svg class="i chev" aria-hidden="true"><use href="#chev"/></svg></a><a class="dl" href="../../contact.html"><span class="ic"><svg class="i" aria-hidden="true"><use href="#mail"/></svg></span>Contact<svg class="i chev" aria-hidden="true"><use href="#chev"/></svg></a><a class="dl" href="../../privacy.html"><span class="ic"><svg class="i" aria-hidden="true"><use href="#lock"/></svg></span>Privacy<svg class="i chev" aria-hidden="true"><use href="#chev"/></svg></a><a class="dl" href="../../terms.html"><span class="ic"><svg class="i" aria-hidden="true"><use href="#doc"/></svg></span>Terms<svg class="i chev" aria-hidden="true"><use href="#chev"/></svg></a>
+</aside>
+<main id="main">
+  <div class="wrap stack pull">
+    <article class="card" style="padding:18px 16px">
+      <div class="tools"><button class="btn out" id="fdn" aria-label="Smaller text">A−</button><button class="btn out" id="fup" aria-label="Larger text">A+</button><button class="btn tl" id="markdone" aria-pressed="false">Mark as completed</button></div>
+      <details class="toc">
+        <summary>On this page (13 sections)</summary>
+        <ol>
+          <li><a href="#introduction">23.1 Introduction</a></li>
+          <li><a href="#rectilinear-propagation">23.2 Rectilinear Propagation of Light</a></li>
+          <li><a href="#shadows-eclipses">23.3 Shadows and Eclipses</a></li>
+          <li><a href="#pinhole-camera">23.4 The Pinhole Camera</a></li>
+          <li><a href="#reflection">23.5 Reflection of Light</a></li>
+          <li><a href="#plane-mirror">23.6 Images in a Plane Mirror</a></li>
+          <li><a href="#curved-mirrors">23.7 Curved Mirrors</a></li>
+          <li><a href="#mirror-formula">23.8 The Mirror Formula</a></li>
+          <li><a href="#refraction-outline">23.9 Refraction: An Outline</a></li>
+          <li><a href="#lenses">23.10 Lenses</a></li>
+          <li><a href="#lens-formula">23.11 The Lens Formula and Power</a></li>
+          <li><a href="#chapter-summary">23.12 Chapter Summary</a></li>
+          <li><a href="#key-terms">23.13 Key Terms</a></li>
+        </ol>
+      </details>
+      <div class="reader">
+        <details class="fold" id="introduction">
+          <summary><span class="fold-t">23.1 Introduction</span><span class="fold-hint">Tap to read the introduction</span><span class="fold-chev" aria-hidden="true">▾</span></summary>
+          <div class="fold-body">
+          <p>We see because light enters our eyes. The Sun, a flame and a lamp give out their own light; they are <strong>luminous</strong>. Most things — a book, a tree, the Moon — are <strong>non-luminous</strong>, seen only by light they reflect into our eyes.</p>
+          <p>Light is a transverse electromagnetic wave. It needs no material medium and travels through a vacuum at 3.0 × 10<sup>8</sup> m/s, the fastest speed in nature. In this topic we follow light in straight lines, see how it bounces off mirrors, how it bends on entering glass or water, and how mirrors and lenses form images. Refraction is introduced here and treated fully in Topic 24.</p>
+          </div>
+        </details>
+
+        <h2 id="rectilinear-propagation">23.2 Rectilinear Propagation of Light</h2>
+        <p>Line up three cards, each with a small hole, with a candle behind the first: the flame is seen through the holes. Shift the middle card sideways and it disappears. Hence the basic rule of geometrical optics:</p>
+        <blockquote><p><strong>Light travels in straight lines</strong> in a uniform medium. This is called <strong>rectilinear propagation</strong>.</p></blockquote>
+        <p>A <strong>ray</strong> is the straight line along which light travels, drawn with an arrowhead showing the direction. A bundle of rays is a <strong>beam</strong>: parallel if the rays keep the same separation (as from the distant Sun), convergent if they come together to a point, and divergent if they spread out from a point (as from a small lamp).</p>
+        <p>A <strong>transparent</strong> material (clear glass) lets light through so objects are seen clearly; a <strong>translucent</strong> one (frosted glass) lets light through but scatters it, blurring objects; an <strong>opaque</strong> one (wood, metal) lets none through, and casts shadows.</p>
+        <p>It explains sharp shadows, the pinhole image, why we cannot see round a corner, and the lining up of ranging poles by surveyors.</p>
+
+        <h2 id="shadows-eclipses">23.3 Shadows and Eclipses</h2>
+        <p>The region behind an opaque object that receives no light is its <strong>shadow</strong>. With a <strong>point source</strong> the shadow is sharp-edged and completely dark. By similar triangles, shadow size/object size = their distances from the source.</p>
+        <p>Real sources like the Sun or a fluorescent tube are <strong>extended sources</strong>, and the shadow then has two parts:</p>
+        <div class="tw">
+          <table>
+            <thead><tr><th>Part of shadow</th><th>Light received</th><th>Appearance</th></tr></thead>
+            <tbody>
+              <tr><td><strong>Umbra</strong></td><td>None — the whole source is hidden by the object</td><td>Completely dark, in the middle</td></tr>
+              <tr><td><strong>Penumbra</strong></td><td>Some — part of the source is still visible</td><td>Partly lit, surrounding the umbra</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p><strong>Eclipses</strong> are shadows on the grand scale. In a <strong>solar eclipse</strong>, the Moon passes between the Sun and the Earth. Observers in the Moon's umbra see a total eclipse; those in the penumbra see a partial eclipse. If the umbra does not quite reach the Earth, a bright ring remains: an annular eclipse. The shadow track is narrow, so totality is seen from only a small part of the Earth. Never look directly at the Sun; project its image through a pinhole onto a card.</p>
+        <p>In a <strong>lunar eclipse</strong>, the Earth passes between the Sun and the Moon, and the Moon moves into the Earth's shadow, darkening and often turning copper-red. It is visible from the whole night side of the Earth.</p>
+
+        <h2 id="pinhole-camera">23.4 The Pinhole Camera</h2>
+        <p>The pinhole camera is a light-tight box with a tiny hole in front and a translucent screen at the back. Rays from the top of the object reach the bottom of the screen and vice versa, so the image is <strong>inverted</strong> and reversed left to right. The rays actually meet the screen, so the image is <strong>real</strong>.</p>
+        <p>By similar triangles, the size of the image is fixed by the geometry:</p>
+        <blockquote><p><strong><span class="frac"><span class="num">height of image</span><span class="den">height of object</span></span> = <span class="frac"><span class="num">depth of camera (hole to screen)</span><span class="den">distance of object from hole</span></span></strong></p></blockquote>
+        <p>The smaller the hole, the sharper but dimmer the image; a bigger hole gives a brighter but blurred image, as the patches lit by each point overlap. Moving the screen farther away makes the image larger but dimmer. A camera lens gathers far more light than a pinhole while keeping the image sharp.</p>
+        <details class="fold">
+          <summary><span class="fold-t">Worked example 23.1</span><span class="fold-hint">Size of a pinhole image</span><span class="fold-chev" aria-hidden="true">▾</span></summary>
+          <div class="fold-body">
+          <p>A pinhole camera is 20 cm deep. It is pointed at a man 1.5 m tall standing 6.0 m from the hole. Find the height of his image on the screen, and state its nature.</p>
+          <div class="working">
+<span class="step"><span class="frac"><span class="num">height of image</span><span class="den">height of object</span></span> = <span class="frac"><span class="num">depth of camera</span><span class="den">distance of object</span></span></span>
+<span class="step cont"><span class="frac"><span class="num">h<sub>i</sub></span><span class="den">1.5 m</span></span> = <span class="frac"><span class="num">0.20 m</span><span class="den">6.0 m</span></span></span>
+<span class="step cont">h<sub>i</sub> = 1.5 × <span class="frac"><span class="num">0.20</span><span class="den">6.0</span></span></span>
+<span class="step cont">= 0.050 m</span>
+<span class="step cont ans">= <strong>5.0 cm</strong></span>
+</div>
+          <p>The image is 5.0 cm tall, real, inverted and diminished.</p>
+          </div>
+        </details>
+
+        <h2 id="reflection">23.5 Reflection of Light</h2>
+        <p>Light bouncing off a surface back into the same medium is <strong>reflected</strong>. The incoming ray is the <strong>incident ray</strong>, the outgoing ray the <strong>reflected ray</strong>, and the <strong>normal</strong> is perpendicular to the mirror at the point of incidence. The <strong>angle of incidence</strong> i and <strong>angle of reflection</strong> r are both measured from the normal, not from the surface.</p>
+        <p>Experiment with a ray box and a protractor gives the two <strong>laws of reflection</strong>:</p>
+        <blockquote><p><strong>1. The angle of incidence equals the angle of reflection (i = r).</strong><br><strong>2. The incident ray, the reflected ray and the normal all lie in the same plane.</strong></p></blockquote>
+        <p>To draw the ray diagram: draw the mirror with shading behind it, erect the dashed normal at the point of incidence, measure i from the normal, and draw the reflected ray at r = i on the other side of the normal, with arrows showing the direction of travel.</p>
+        <p>On a smooth, polished surface all parallel incident rays are reflected parallel: this is <strong>regular (specular) reflection</strong>, and it is what forms clear images in mirrors and still water. On a rough surface like paper or a painted wall, the tiny facets face in all directions, so parallel rays are scattered in many directions: <strong>diffuse (irregular) reflection</strong>. Diffuse reflection forms no image, but it lets us see ordinary objects from any position.</p>
+
+        <h2 id="plane-mirror">23.6 Images in a Plane Mirror</h2>
+        <p>Rays from a point on your face strike a plane (flat) mirror and reflect with i = r. To the eye they appear to come from a point behind the mirror, where the reflected rays meet when produced backwards. No light goes behind the mirror, so the image is <strong>virtual</strong>: it cannot be caught on a screen.</p>
+        <p>The image in a plane mirror is:</p>
+        <ul>
+          <li><strong>virtual</strong> — formed behind the mirror where rays only appear to meet;</li>
+          <li><strong>upright</strong> — the same way up as the object;</li>
+          <li><strong>the same size</strong> as the object (magnification 1);</li>
+          <li><strong>as far behind the mirror as the object is in front</strong> — image distance equals object distance, and the line joining object to image is perpendicular to the mirror and bisected by it;</li>
+          <li><strong>laterally inverted</strong> — left and right interchanged; writing appears reversed, hence AMBULANCE painted backwards to read correctly in a driver's mirror.</li>
+        </ul>
+        <p>Walk towards a plane mirror at 1 m/s and your image approaches at 1 m/s, the gap closing at 2 m/s. A mirror at least half your height, suitably placed, shows you full length. Two mirrors inclined at θ form n = (360°/θ) − 1 images (when 360°/θ is a whole number); at 60° there are five, as in a kaleidoscope. Plane mirrors are used in periscopes (two at 45°) and for dressing.</p>
+
+        <h2 id="curved-mirrors">23.7 Curved Mirrors</h2>
+        <p>A <strong>spherical mirror</strong> is part of a hollow sphere. Inner surface reflecting: <strong>concave</strong> (caves in). Outer surface reflecting: <strong>convex</strong> (bulges out). Terms:</p>
+        <ul>
+          <li><strong>Pole (P)</strong> — centre of the mirror surface; <strong>centre of curvature (C)</strong> — centre of the sphere; <strong>radius of curvature R</strong> = PC.</li>
+          <li><strong>Principal axis</strong> — the line through P and C.</li>
+          <li><strong>Principal focus (F)</strong> — where axis-parallel rays meet after reflection (concave), or appear to come from (convex).</li>
+          <li><strong>Focal length (f)</strong> — distance PF, with <strong>f = R/2</strong>: F is midway between P and C.</li>
+        </ul>
+        <p>A concave mirror <strong>converges</strong> a parallel beam to a real focus in front of it; a convex mirror <strong>diverges</strong> it as if from a virtual focus behind.</p>
+        <p><strong>Ray rules:</strong> draw any two from the top of the object; where the reflected rays meet (or appear to meet) is the top of the image:</p>
+        <div class="tw">
+          <table>
+            <thead><tr><th>Ray from object</th><th>Concave mirror</th><th>Convex mirror</th></tr></thead>
+            <tbody>
+              <tr><td>Parallel to principal axis</td><td>Reflects through F</td><td>Reflects as if from F behind mirror</td></tr>
+              <tr><td>Through F (or towards F)</td><td>Reflects parallel to axis</td><td>Ray directed towards F behind mirror reflects parallel to axis</td></tr>
+              <tr><td>Through C (or towards C)</td><td>Strikes mirror normally, reflects back on itself</td><td>Ray directed towards C behind mirror reflects back on itself</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>The image formed by a concave mirror depends on where the object stands:</p>
+        <div class="tw">
+          <table>
+            <thead><tr><th>Object position (concave)</th><th>Image position</th><th>Nature of image</th></tr></thead>
+            <tbody>
+              <tr><td>Beyond C</td><td>Between F and C</td><td>Real, inverted, diminished</td></tr>
+              <tr><td>At C</td><td>At C</td><td>Real, inverted, same size</td></tr>
+              <tr><td>Between C and F</td><td>Beyond C</td><td>Real, inverted, magnified</td></tr>
+              <tr><td>At F</td><td>At infinity</td><td>No image formed (reflected rays parallel)</td></tr>
+              <tr><td>Between F and P</td><td>Behind mirror</td><td>Virtual, upright, magnified</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>A convex mirror always gives a <strong>virtual, upright, diminished</strong> image behind the mirror between P and F. The diminished image means a wide field of view, hence its use as a driving and shop security mirror, though distances are hard to judge. Concave mirrors serve as shaving mirrors (object inside F), torch and headlamp reflectors (bulb at F gives a parallel beam), in telescopes and solar concentrators.</p>
+
+        <h2 id="mirror-formula">23.8 The Mirror Formula</h2>
+        <p>Calculation gives the exact position and size. With u the object distance, v the image distance and f the focal length, all from the pole:</p>
+        <blockquote><p><strong><span class="frac"><span class="num">1</span><span class="den">f</span></span> = <span class="frac"><span class="num">1</span><span class="den">u</span></span> + <span class="frac"><span class="num">1</span><span class="den">v</span></span></strong> &nbsp; and &nbsp; <strong>magnification m = <span class="frac"><span class="num">height of image</span><span class="den">height of object</span></span> = <span class="frac"><span class="num">|v|</span><span class="den">u</span></span></strong></p></blockquote>
+        <p><strong>Sign convention used in this book (real is positive).</strong> Distances are measured from the pole. The object distance u is positive (the object is in front of the mirror). The image distance v is <strong>positive if the image is real</strong> (in front of the mirror) and <strong>negative if virtual</strong> (behind it). The focal length f is <strong>positive for a concave (converging) mirror</strong> and <strong>negative for a convex (diverging) mirror</strong>. Magnification m is a positive size ratio; upright or inverted is stated in words — real images from a single mirror are inverted, virtual ones upright. The same convention applies to lenses (23.11).</p>
+        <details class="fold">
+          <summary><span class="fold-t">Worked example 23.2</span><span class="fold-hint">Concave mirror image</span><span class="fold-chev" aria-hidden="true">▾</span></summary>
+          <div class="fold-body">
+          <p>An object stands 20 cm in front of a concave mirror of focal length 15 cm. Find the position and magnification of the image, and describe it.</p>
+          <div class="working">
+<span class="step">f = +15 cm (concave), &nbsp; u = 20 cm</span>
+<span class="step"><span class="frac"><span class="num">1</span><span class="den">f</span></span> = <span class="frac"><span class="num">1</span><span class="den">u</span></span> + <span class="frac"><span class="num">1</span><span class="den">v</span></span></span>
+<span class="step cont"><span class="frac"><span class="num">1</span><span class="den">v</span></span> = <span class="frac"><span class="num">1</span><span class="den">f</span></span> − <span class="frac"><span class="num">1</span><span class="den">u</span></span></span>
+<span class="step cont">= <span class="frac"><span class="num">1</span><span class="den">15</span></span> − <span class="frac"><span class="num">1</span><span class="den">20</span></span></span>
+<span class="step cont">= <span class="frac"><span class="num">4 − 3</span><span class="den">60</span></span> = <span class="frac"><span class="num">1</span><span class="den">60</span></span></span>
+<span class="step cont ans">v = <strong>+60 cm</strong></span>
+<span class="step">m = <span class="frac"><span class="num">|v|</span><span class="den">u</span></span> = <span class="frac"><span class="num">60</span><span class="den">20</span></span></span>
+<span class="step cont ans">m = <strong>3</strong></span>
+</div>
+          <p>v is positive, so the image is real, 60 cm in front of the mirror. It is inverted and magnified three times. This agrees with the table: C is at 30 cm, the object between F and C gives a magnified image beyond C.</p>
+          </div>
+        </details>
+        <details class="fold">
+          <summary><span class="fold-t">Worked example 23.3</span><span class="fold-hint">Convex driving mirror</span><span class="fold-chev" aria-hidden="true">▾</span></summary>
+          <div class="fold-body">
+          <p>An object is 30 cm in front of a convex mirror of focal length 20 cm. Find the position and magnification of the image.</p>
+          <div class="working">
+<span class="step">f = −20 cm (convex), &nbsp; u = 30 cm</span>
+<span class="step"><span class="frac"><span class="num">1</span><span class="den">v</span></span> = <span class="frac"><span class="num">1</span><span class="den">f</span></span> − <span class="frac"><span class="num">1</span><span class="den">u</span></span></span>
+<span class="step cont">= <span class="frac"><span class="num">1</span><span class="den">−20</span></span> − <span class="frac"><span class="num">1</span><span class="den">30</span></span></span>
+<span class="step cont">= <span class="frac"><span class="num">−3 − 2</span><span class="den">60</span></span> = −<span class="frac"><span class="num">5</span><span class="den">60</span></span> = −<span class="frac"><span class="num">1</span><span class="den">12</span></span></span>
+<span class="step cont ans">v = <strong>−12 cm</strong></span>
+<span class="step">m = <span class="frac"><span class="num">|v|</span><span class="den">u</span></span> = <span class="frac"><span class="num">12</span><span class="den">30</span></span></span>
+<span class="step cont ans">m = <strong>0.40</strong></span>
+</div>
+          <p>The negative sign shows a virtual image, 12 cm behind the mirror, upright and diminished to 0.40 of the object's size — as a convex mirror always gives.</p>
+          </div>
+        </details>
+
+        <h2 id="refraction-outline">23.9 Refraction: An Outline</h2>
+        <p>A stick dipped in water looks bent, and a pool looks shallower than it is: <strong>refraction</strong>, the bending of light between media because its speed changes — slower in glass or water than in air.</p>
+        <p>A ray entering a denser medium (air to glass) bends <strong>towards the normal</strong>; entering a less dense medium it bends <strong>away from the normal</strong>. Along the normal (i = 0) it passes straight through, though its speed changes. The bending follows <strong>Snell's law</strong>:</p>
+        <blockquote><p><strong><span class="frac"><span class="num">sin i</span><span class="den">sin r</span></span> = n</strong> &nbsp; (constant for the two media)</p></blockquote>
+        <p>where i is the angle of incidence, r the angle of refraction (both measured from the normal), and n the <strong>refractive index</strong> of the second medium relative to the first — about 1.5 for glass and 1.33 for water, relative to air. Refractive index, apparent depth, total internal reflection and optical fibres are treated fully in Topic 24; one calculation is enough here.</p>
+        <details class="fold">
+          <summary><span class="fold-t">Worked example 23.4</span><span class="fold-hint">Snell's law at a glass surface</span><span class="fold-chev" aria-hidden="true">▾</span></summary>
+          <div class="fold-body">
+          <p>A ray of light in air strikes a glass block at an angle of incidence of 40°. The refractive index of glass is 1.5. Find the angle of refraction.</p>
+          <div class="working">
+<span class="step"><span class="frac"><span class="num">sin i</span><span class="den">sin r</span></span> = n</span>
+<span class="step cont">sin r = <span class="frac"><span class="num">sin i</span><span class="den">n</span></span></span>
+<span class="step cont">= <span class="frac"><span class="num">sin 40°</span><span class="den">1.5</span></span></span>
+<span class="step cont">= <span class="frac"><span class="num">0.643</span><span class="den">1.5</span></span></span>
+<span class="step cont">= 0.429</span>
+<span class="step cont ans">r = sin<sup>−1</sup>(0.429) = <strong>25.4°</strong></span>
+</div>
+          <p>r is smaller than i: the ray has bent towards the normal on entering the denser glass, as expected.</p>
+          </div>
+        </details>
+
+        <h2 id="lenses">23.10 Lenses</h2>
+        <p>A <strong>lens</strong> is transparent material with two refracting surfaces, at least one curved; refraction at both surfaces forms images as a mirror does.</p>
+        <p>A <strong>convex (converging) lens</strong>, thicker at the centre, brings a parallel beam to a real focus. A <strong>concave (diverging) lens</strong>, thinner at the centre, spreads it as if from a virtual focus on the incident side.</p>
+        <p>The <strong>optical centre (O)</strong> is the centre of the lens; a ray through it passes undeviated. The <strong>principal axis</strong> is the line through O perpendicular to the lens. The <strong>principal focus (F)</strong>, on each side of the lens at the <strong>focal length f</strong> from O, is where axis-parallel rays meet after refraction (convex) or appear to come from (concave). The point at 2f is marked 2F.</p>
+        <p><strong>Ray diagram rules</strong> (draw any two from the top of the object):</p>
+        <div class="tw">
+          <table>
+            <thead><tr><th>Ray from object</th><th>Convex lens</th><th>Concave lens</th></tr></thead>
+            <tbody>
+              <tr><td>Parallel to principal axis</td><td>Refracts through F on far side</td><td>Refracts as if from F on near side</td></tr>
+              <tr><td>Through optical centre O</td><td colspan="2">Passes straight through, undeviated</td></tr>
+              <tr><td>Through F (or towards F)</td><td>Ray through near F refracts parallel to axis</td><td>Ray directed towards far F refracts parallel to axis</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>Images formed by a convex lens:</p>
+        <div class="tw">
+          <table>
+            <thead><tr><th>Object position (convex lens)</th><th>Image position</th><th>Nature of image</th></tr></thead>
+            <tbody>
+              <tr><td>Beyond 2F</td><td>Between F and 2F, far side</td><td>Real, inverted, diminished (camera)</td></tr>
+              <tr><td>At 2F</td><td>At 2F, far side</td><td>Real, inverted, same size</td></tr>
+              <tr><td>Between 2F and F</td><td>Beyond 2F, far side</td><td>Real, inverted, magnified (projector)</td></tr>
+              <tr><td>At F</td><td>At infinity</td><td>No image (emergent rays parallel)</td></tr>
+              <tr><td>Between F and O</td><td>Same side as object</td><td>Virtual, upright, magnified (magnifying glass)</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>A concave lens always gives a <strong>virtual, upright, diminished</strong> image on the same side as the object, between lens and F. It corrects short sight; convex lenses serve in cameras, projectors, microscopes, telescopes and spectacles for long sight.</p>
+
+        <h2 id="lens-formula">23.11 The Lens Formula and Power</h2>
+        <p>The lens formula has the same form as the mirror formula, distances now measured from the optical centre:</p>
+        <blockquote><p><strong><span class="frac"><span class="num">1</span><span class="den">f</span></span> = <span class="frac"><span class="num">1</span><span class="den">u</span></span> + <span class="frac"><span class="num">1</span><span class="den">v</span></span></strong> &nbsp; and &nbsp; <strong>m = <span class="frac"><span class="num">|v|</span><span class="den">u</span></span></strong></p></blockquote>
+        <p>The sign convention of 23.8 applies: u positive; v <strong>positive for a real image</strong> (far side), <strong>negative for virtual</strong> (same side); f <strong>positive for convex, negative for concave</strong>. Shorter focal length means stronger bending, measured by the <strong>power</strong>:</p>
+        <blockquote><p><strong>Power P = <span class="frac"><span class="num">1</span><span class="den">f (in metres)</span></span></strong>, measured in <strong>dioptres (D)</strong>.</p></blockquote>
+        <p>Convex power is positive, concave negative; a 25 cm convex lens is 1/0.25 = +4.0 D. Spectacle prescriptions use dioptres.</p>
+        <details class="fold">
+          <summary><span class="fold-t">Worked example 23.5</span><span class="fold-hint">Convex lens image and power</span><span class="fold-chev" aria-hidden="true">▾</span></summary>
+          <div class="fold-body">
+          <p>An object is placed 15 cm from a convex lens of focal length 10 cm. Find (a) the image position and magnification, (b) the power of the lens.</p>
+          <div class="working">
+<span class="step">(a) f = +10 cm (convex), &nbsp; u = 15 cm</span>
+<span class="step cont"><span class="frac"><span class="num">1</span><span class="den">v</span></span> = <span class="frac"><span class="num">1</span><span class="den">f</span></span> − <span class="frac"><span class="num">1</span><span class="den">u</span></span></span>
+<span class="step cont">= <span class="frac"><span class="num">1</span><span class="den">10</span></span> − <span class="frac"><span class="num">1</span><span class="den">15</span></span></span>
+<span class="step cont">= <span class="frac"><span class="num">3 − 2</span><span class="den">30</span></span> = <span class="frac"><span class="num">1</span><span class="den">30</span></span></span>
+<span class="step cont ans">v = <strong>+30 cm</strong></span>
+<span class="step cont">m = <span class="frac"><span class="num">|v|</span><span class="den">u</span></span> = <span class="frac"><span class="num">30</span><span class="den">15</span></span> = <strong>2</strong></span>
+<span class="step">(b) P = <span class="frac"><span class="num">1</span><span class="den">f</span></span>, &nbsp; f = 10 cm = 0.10 m</span>
+<span class="step cont">= <span class="frac"><span class="num">1</span><span class="den">0.10</span></span></span>
+<span class="step cont ans">= <strong>+10 D</strong></span>
+</div>
+          <p>The image is real, inverted and magnified twice, 30 cm beyond the lens — the projector arrangement, object between F and 2F.</p>
+          </div>
+        </details>
+        <details class="fold">
+          <summary><span class="fold-t">Worked example 23.6</span><span class="fold-hint">Concave lens image and power</span><span class="fold-chev" aria-hidden="true">▾</span></summary>
+          <div class="fold-body">
+          <p>An object is 30 cm from a concave lens of focal length 20 cm. Find (a) the image position and magnification, (b) the power of the lens.</p>
+          <div class="working">
+<span class="step">(a) f = −20 cm (concave), &nbsp; u = 30 cm</span>
+<span class="step cont"><span class="frac"><span class="num">1</span><span class="den">v</span></span> = <span class="frac"><span class="num">1</span><span class="den">f</span></span> − <span class="frac"><span class="num">1</span><span class="den">u</span></span></span>
+<span class="step cont">= <span class="frac"><span class="num">1</span><span class="den">−20</span></span> − <span class="frac"><span class="num">1</span><span class="den">30</span></span></span>
+<span class="step cont">= <span class="frac"><span class="num">−3 − 2</span><span class="den">60</span></span> = −<span class="frac"><span class="num">1</span><span class="den">12</span></span></span>
+<span class="step cont ans">v = <strong>−12 cm</strong></span>
+<span class="step cont">m = <span class="frac"><span class="num">|v|</span><span class="den">u</span></span> = <span class="frac"><span class="num">12</span><span class="den">30</span></span> = <strong>0.40</strong></span>
+<span class="step">(b) P = <span class="frac"><span class="num">1</span><span class="den">f</span></span>, &nbsp; f = −20 cm = −0.20 m</span>
+<span class="step cont">= <span class="frac"><span class="num">1</span><span class="den">−0.20</span></span></span>
+<span class="step cont ans">= <strong>−5.0 D</strong></span>
+</div>
+          <p>The negative v shows a virtual image 12 cm from the lens on the same side as the object, upright and diminished to 0.40 of its size, as a concave lens always gives.</p>
+          </div>
+        </details>
+        <p>Always finish by describing the image in words and checking it against the tables; if the sign of v disagrees with the table, a sign has gone wrong.</p>
+
+        <h2 id="chapter-summary">23.12 Chapter Summary</h2>
+        <ul>
+          <li>Light: transverse electromagnetic wave, 3.0 × 10<sup>8</sup> m/s in vacuum, straight lines in a uniform medium.</li>
+          <li>Shadows: umbra (no light), penumbra (some light). Solar eclipse: Moon's shadow on Earth; lunar: Moon in Earth's shadow.</li>
+          <li>Pinhole camera: real, inverted, diminished; image/object height = depth/object distance. Smaller hole: sharper, dimmer.</li>
+          <li>Reflection: i = r from the normal, rays and normal coplanar. Regular reflection forms images; diffuse scatters light.</li>
+          <li>Plane mirror image: virtual, upright, same size, laterally inverted, as far behind the mirror as the object is in front.</li>
+          <li>Curved mirrors: f = R/2. Concave converges, convex diverges. Convex mirror image always virtual, upright, diminished, wide field of view.</li>
+          <li>1/f = 1/u + 1/v, m = |v|/u. Real is positive: v + real, − virtual; f + concave mirror/convex lens, − convex mirror/concave lens.</li>
+          <li>Refraction: towards normal into denser medium, away into less dense; sin i/sin r = n (Topic 24 in full).</li>
+          <li>Convex lens converges, concave lens diverges. Concave lens image always virtual, upright, diminished. Convex lens inside F acts as a magnifying glass.</li>
+          <li>Power P = 1/f with f in metres, in dioptres (D); positive for convex, negative for concave.</li>
+        </ul>
+
+        <h2 id="key-terms">23.13 Key Terms</h2>
+        <div class="tw">
+          <table>
+            <thead><tr><th>Term</th><th>Meaning</th></tr></thead>
+            <tbody>
+              <tr><td>Rectilinear propagation</td><td>Light travels in straight lines in a uniform medium.</td></tr>
+              <tr><td>Ray / beam</td><td>A ray is the line along which light travels; a beam is a bundle of rays.</td></tr>
+              <tr><td>Umbra / penumbra</td><td>Completely dark / partly lit parts of a shadow from an extended source.</td></tr>
+              <tr><td>Real image</td><td>Image formed where rays actually meet; can be caught on a screen.</td></tr>
+              <tr><td>Virtual image</td><td>Image formed where rays only appear to meet; cannot be caught on a screen.</td></tr>
+              <tr><td>Normal</td><td>Line perpendicular to a surface at the point where a ray strikes it.</td></tr>
+              <tr><td>Angle of incidence / reflection</td><td>Angles between incident / reflected ray and the normal; i = r.</td></tr>
+              <tr><td>Regular / diffuse reflection</td><td>Smooth surface, forms image / rough surface, scatters light.</td></tr>
+              <tr><td>Lateral inversion</td><td>Left–right reversal of an image, as in a plane mirror.</td></tr>
+              <tr><td>Pole, centre of curvature</td><td>Centre of a curved mirror; centre of the sphere it is part of.</td></tr>
+              <tr><td>Principal focus, focal length</td><td>Where axis-parallel rays meet (or appear to meet); distance from pole/optical centre; f = R/2 for a mirror.</td></tr>
+              <tr><td>Concave / convex mirror</td><td>Converging (inner surface) / diverging (outer surface) mirror.</td></tr>
+              <tr><td>Magnification</td><td>Image height ÷ object height = |v|/u.</td></tr>
+              <tr><td>Refraction</td><td>Bending of light at a boundary due to change of speed.</td></tr>
+              <tr><td>Refractive index</td><td>n = sin i/sin r for light passing between two media.</td></tr>
+              <tr><td>Convex / concave lens</td><td>Converging lens, thicker at centre / diverging lens, thinner at centre.</td></tr>
+              <tr><td>Optical centre</td><td>Centre of a lens; rays through it pass undeviated.</td></tr>
+              <tr><td>Power of a lens</td><td>P = 1/f (f in metres), in dioptres; positive convex, negative concave.</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+      <section class="side">
+        <div class="card" style="background:var(--t-yellow);box-shadow:none">
+          <div class="sec-h">
+            <h2>Practise this topic</h2>
+            <span class="tag soon">Coming soon</span>
+          </div>
+          <p style="margin:0">Topic learning activities are being developed. Use the chapter summary and key terms to consolidate the ideas covered in this lesson.</p>
+        </div>
+      </section>
+      <section class="card side">
+        <div class="sec-h">
+          <h2>Related calculators</h2>
+        </div>
+        <div class="ct"><a class="pop" data-name="lens mirror calculator" href="../../lens-mirror-calculator.html"><span class="ic"><svg aria-hidden="true" class="i"><use href="#zap"/></svg></span><strong>Lens and Mirror Calculator</strong><small>Use the lens and mirror formula to find focal length, object distance, image distance or magnification, with sign conventions and worked examples.</small></a></div>
+      </section>
+      <div class="pager"><a href="topic-22-waves.html"><small>← Previous</small><strong>Waves</strong></a><a class="nx" href="topic-24-refraction-of-light-waves.html"><small>Next →</small><strong>Refraction of Light Waves</strong></a></div>
+    </article>
+  </div>
+  <div class="foot wrap">
+    <div>
+      <a href="../../learn.html">Learn</a><a href="../../library.html">Library</a><a href="../../calculators.html">Calculators</a><a href="../../mathematics.html">Mathematics tools</a><a href="../../physics.html">Physics tools</a><a href="../../chemistry.html">Chemistry tools</a>
+    </div>
+    <div>
+      <a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy.html">Privacy</a><a href="../../terms.html">Terms</a>
+    </div>
+    <p>
+      © 2026 Phademy, Progress Hub Academy. Learn. Practise. Prepare. Progress.
+    </p>
+    <p class="disc">
+      Disclaimer: Phademy is an independent educational platform. We are not affiliated with, endorsed, or sponsored by JAMB, WAEC, NECO, or any official examination body. All practice materials are provided strictly for study and revision purposes.
+    </p>
+  </div>
+</main>
+<nav class="bnav" aria-label="Primary">
+  <a href="../../index.html"><svg class="i" aria-hidden="true"><use href="#home"/></svg><span>Home</span></a><a href="../../learn.html" aria-current="page"><svg class="i" aria-hidden="true"><use href="#learn"/></svg><span>Learn</span></a><a href="../../practise.html" class="mid"><span class="fab"><svg class="i" aria-hidden="true"><use href="#target"/></svg></span><span>Practise</span></a><a href="../../library.html"><svg class="i" aria-hidden="true"><use href="#lib"/></svg><span>Library</span></a><a href="../../calculators.html"><svg class="i" aria-hidden="true"><use href="#calc"/></svg><span>Calculators</span></a>
+</nav>
+<script src="../../consent.js?v=b6" defer></script>
+<script src="../../platform.js?v=b6" defer></script>
+</body>
+</html>

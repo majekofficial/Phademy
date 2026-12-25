@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="en" data-root="../../">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <script>try{var t=localStorage.getItem("theme")||(matchMedia("(prefers-color-scheme:dark)").matches?"dark":"light");document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
+  <title>Projectiles: Physics SS2 Notes | Phademy</title>
+  <meta name="description" content="Projectile motion resolved into horizontal and vertical components: horizontal projection, time of flight T = 2u sinθ/g, maximum height, range R = u²sin2θ/g, trajectory, velocity at a point and air resistance, with worked examples.">
+  <meta name="robots" content="index,follow">
+  <meta name="theme-color" content="#0A4A50">
+  <link rel="canonical" href="https://www.phademy.com/learn/physics/topic-14-projectiles.html">
+  <link rel="icon" href="../../phademy-icon-192.png?v=2">
+  <link rel="apple-touch-icon" href="../../phademy-icon-192.png?v=2">
+  <link rel="manifest" href="../../manifest.webmanifest">
+  <meta property="og:site_name" content="Phademy (Progress Hub Academy)">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Projectiles: Physics SS2 Notes | Phademy">
+  <meta property="og:description" content="Projectile motion resolved into horizontal and vertical components: horizontal projection, time of flight T = 2u sinθ/g, maximum height, range R = u²sin2θ/g, trajectory, velocity at a point and air resistance, with worked examples.">
+  <meta property="og:url" content="https://www.phademy.com/learn/physics/topic-14-projectiles.html">
+  <meta property="og:image" content="https://www.phademy.com/phademy-og.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../platform.css?v=b9">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "LearningResource", "name": "Projectiles", "description": "Projectile motion resolved into horizontal and vertical components: horizontal projection, time of flight, maximum height, range, trajectory, velocity at a point and air resistance, with worked examples.", "url": "https://www.phademy.com/learn/physics/topic-14-projectiles.html", "inLanguage": "en", "educationalLevel": "Senior Secondary School SS2", "about": "Physics", "isPartOf": {"@type": "Course", "name": "Physics by topic", "url": "https://www.phademy.com/learn/physics/", "provider": {"@type": "Organization", "name": "Progress Hub Academy (Phademy)", "url": "https://www.phademy.com/"}}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.phademy.com/"}, {"@type": "ListItem", "position": 2, "name": "Learn", "item": "https://www.phademy.com/learn.html"}, {"@type": "ListItem", "position": 3, "name": "Physics", "item": "https://www.phademy.com/learn/physics/"}, {"@type": "ListItem", "position": 4, "name": "Projectiles", "item": "https://www.phademy.com/learn/physics/topic-14-projectiles.html"}]}]}</script>
+</head>
+<body data-page="chapter" data-u="learn/physics/topic-14-projectiles.html" data-t="Projectiles" data-s="Physics" data-c="SS2">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+  <symbol id="home" viewBox="0 0 24 24"><path d="M3 11l9-8 9 8v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></symbol>
+  <symbol id="learn" viewBox="0 0 24 24"><path d="M4 5a2 2 0 0 1 2-2h13v15H6a2 2 0 0 0-2 2z"/><path d="M4 20a2 2 0 0 0 2 1h13v-3"/><path d="M9 8h6"/></symbol>
+  <symbol id="target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></symbol>
+  <symbol id="lib" viewBox="0 0 24 24"><path d="M5 4h3v16H5zM10 4h3v16h-3z"/><path d="M15.5 5.5l3-.8 3.2 15-3 .8z"/></symbol>
+  <symbol id="calc" viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="2.5"/><path d="M8 7h8M8.5 12h.01M12 12h.01M15.5 12h.01M8.5 16h.01M12 16h.01M15.5 16h.01"/></symbol>
+  <symbol id="cal" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/></symbol>
+  <symbol id="search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></symbol>
+  <symbol id="menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+  <symbol id="x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+  <symbol id="spark" viewBox="0 0 24 24"><path d="M12 3l2 6 6 2-6 2-2 6-2-6-6-2 6-2z"/></symbol>
+  <symbol id="chev" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></symbol>
+  <symbol id="moon" viewBox="0 0 24 24"><path d="M20 14a8 8 0 1 1-10-10 7 7 0 0 0 10 10z"/></symbol>
+  <symbol id="info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></symbol>
+  <symbol id="mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M3 8l9 6 9-6"/></symbol>
+  <symbol id="doc" viewBox="0 0 24 24"><path d="M6 3h9l4 4v14H6z"/><path d="M14 3v5h5M9 13h7M9 17h7"/></symbol>
+  <symbol id="lock" viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="10" rx="2.5"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></symbol>
+  <symbol id="ok" viewBox="0 0 24 24"><path d="M5 12l5 5 9-10"/></symbol>
+  <symbol id="sigma" viewBox="0 0 24 24"><path d="M18 5H6l6 7-6 7h12"/></symbol>
+  <symbol id="flask" viewBox="0 0 24 24"><path d="M9 3h6M10 3v6l-5 9a2 2 0 0 0 2 3h10a2 2 0 0 0 2-3l-5-9V3M8 14h8"/></symbol>
+  <symbol id="pen" viewBox="0 0 24 24"><path d="M4 20l4-1 11-11-3-3L5 16z"/><path d="M14 6l3 3"/></symbol>
+  <symbol id="leaf" viewBox="0 0 24 24"><path d="M5 19C5 10 10 5 20 5c0 10-5 15-14 15M5 19l8-8"/></symbol>
+  <symbol id="zap" viewBox="0 0 24 24"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></symbol>
+  <symbol id="user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></symbol>
+  <symbol id="users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0M16 4.5a3.5 3.5 0 0 1 0 7M18 14a6 6 0 0 1 3.5 6"/></symbol>
+</defs></svg>
+<a class="skip" href="#main">Skip to content</a>
+<div id="rp"></div>
+<header class="hero slim">
+  <div class="wrap">
+    <div class="topbar">
+      <button class="iconbtn menubtn" id="openMenu" aria-label="Open menu" aria-expanded="false"><svg class="i" aria-hidden="true"><use href="#menu"/></svg></button>
+<a class="logo" href="../../index.html" aria-label="Phademy home"><b>P</b>Phademy</a>
+      <nav class="dnav" aria-label="Main">
+        <a href="../../index.html">Home</a><a href="../../learn.html" aria-current="page">Learn</a><a href="../../practise.html">Practise</a><a href="../../library.html">Library</a><a href="../../calculators.html">Calculators</a>
+      </nav>
+      <span class="sp"></span>
+<a class="iconbtn" href="../../search.html" aria-label="Search"><svg class="i" aria-hidden="true"><use href="#search"/></svg></a><a class="iconbtn" href="../../account.html" aria-label="Account"><svg class="i" aria-hidden="true"><use href="#user"/></svg></a><button class="iconbtn" data-theme-toggle aria-label="Switch light or dark mode"><svg class="i" aria-hidden="true"><use href="#moon"/></svg></button>
+    </div>
+    <div class="ph">
+      <div class="crumbs"><a href="../../index.html">Home</a> / <a href="../../learn.html">Learn</a> / <a href="index.html">Physics</a> / Topic 14</div>
+      <h1>Projectiles</h1>
+      <p>Physics · Topic 14 · Book Two · SS2 · WAEC · NECO · UTME</p>
+    </div>
+  </div>
+</header>
+<div class="ov">
+</div>
+<aside class="drawer" aria-label="Menu">
+  <div class="head">
+    <span class="logo"><b>P</b>Phademy</span><button id="closeMenu" aria-label="Close menu"><svg class="i" aria-hidden="true"><use href="#x"/></svg></button>
+  </div>
+  <a class="dl" href="../../index.html"><span class="ic"><svg class="i" aria-hidden="true"><use href="#home"/></svg></span>Home<svg class="i chev" aria-hidden="true"><use href="#chev"/></svg></a><a class="dl" href="../../learn.html"><span class="ic"><svg class="i" aria-hidden="true"><use href="#learn"/></svg></span>Learn<svg class="i chev" aria-hidden="true"><use href="#chev"/></svg></a><a class="dl" href="../../practise.html"><span class="ic"><svg class="i" aria-hidden="true"><use href="#target"/></svg></span>Practise<svg class="i chev" aria-hidden="true"><use href="#chev"/></svg></a><a class="dl" href="../../library.html"><span class="ic"><svg class="i" aria-hidden="true"><use href="#lib"/></svg></span>Library<svg class="i chev" aria-hidden="true"><use href="#chev"/></svg></a><a class="dl" href="../../calculators.html"><span class="ic"><svg class="i" aria-hidden="true"><use href="#calc"/></svg></span>Calculators<svg class="i chev" aria-hidden="true"><use href="#chev"/></svg></a><a class="dl" href="../../planner.html"><span class="ic"><svg class="i" aria-hidden="true"><use href="#cal"/></svg></span>Study Planner<svg class="i chev" aria-hidden="true"><use href="#chev"/></svg></a><a class="dl" href="../../account.html"><span class="ic"><svg class="i" aria-hidden="true"><use href="#user"/></svg></span>Account<svg class="i chev" aria-hidden="true"><use href="#chev"/></svg></a><a class="dl" href="../../about.html"><span class="ic"><svg class="i" aria-hidden="true"><use href="#info"/></svg></span>About<svg class="i chev" aria-hidden="true"><use href="#chev"/></svg></a><a class="dl" href="../../contact.html"><span class="ic"><svg class="i" aria-hidden="true"><use href="#mail"/></svg></span>Contact<svg class="i chev" aria-hidden="true"><use href="#chev"/></svg></a><a class="dl" href="../../privacy.html"><span class="ic"><svg class="i" aria-hidden="true"><use href="#lock"/></svg></span>Privacy<svg class="i chev" aria-hidden="true"><use href="#chev"/></svg></a><a class="dl" href="../../terms.html"><span class="ic"><svg class="i" aria-hidden="true"><use href="#doc"/></svg></span>Terms<svg class="i chev" aria-hidden="true"><use href="#chev"/></svg></a>
+</aside>
+<main id="main">
+  <div class="wrap stack pull">
+    <article class="card" style="padding:18px 16px">
+      <div class="tools"><button class="btn out" id="fdn" aria-label="Smaller text">A−</button><button class="btn out" id="fup" aria-label="Larger text">A+</button><button class="btn tl" id="markdone" aria-pressed="false">Mark as completed</button></div>
+      <details class="toc">
+        <summary>On this page (11 sections)</summary>
+        <ol>
+          <li><a href="#introduction">14.1 Introduction</a></li>
+          <li><a href="#two-motions-at-once">14.2 Two Motions at Once</a></li>
+          <li><a href="#component-equations">14.3 The Component Equations</a></li>
+          <li><a href="#horizontal-projection">14.4 Projection Horizontally from a Height</a></li>
+          <li><a href="#projection-at-an-angle">14.5 Projection at an Angle</a></li>
+          <li><a href="#maximum-range">14.6 Maximum Range and Complementary Angles</a></li>
+          <li><a href="#trajectory">14.7 The Trajectory Is a Parabola</a></li>
+          <li><a href="#velocity-at-a-point">14.8 Velocity at a Point</a></li>
+          <li><a href="#air-resistance">14.9 Effect of Air Resistance</a></li>
+          <li><a href="#chapter-summary">14.10 Chapter Summary</a></li>
+          <li><a href="#key-terms">14.11 Key Terms</a></li>
+        </ol>
+      </details>
+      <div class="reader">
+        <details class="fold" id="introduction">
+          <summary><span class="fold-t">14.1 Introduction</span><span class="fold-hint">Tap to read the introduction</span><span class="fold-chev" aria-hidden="true">▾</span></summary>
+          <div class="fold-body">
+          <p>Kick a football high into the air on the school field and watch it. It rises, slows, seems to hang for a moment at the top, then falls faster and faster until it bounces on the grass. A stone thrown at a mango tree, a javelin leaving the athlete's hand, water spurting sideways from a leaking overhead tank — all of these follow the same kind of curved path. Each is a <strong>projectile</strong>, and its curved path is its <strong>trajectory</strong>.</p>
+          <p>The secret of this topic is one idea: a projectile does <strong>two motions at once</strong>, horizontal and vertical, and they do not interfere. Separate them and every question becomes ordinary equations of motion. We take <strong>g = 10 m/s<sup>2</sup></strong> and neglect air resistance until section 14.9.</p>
+          </div>
+        </details>
+
+        <h2 id="two-motions-at-once">14.2 Two Motions at Once</h2>
+        <p>A <strong>projectile</strong> is any body thrown or projected into the air and then left to move under gravity alone. The velocity with which it is thrown is its <strong>velocity of projection</strong>, usually written <em>u</em>, and the angle that velocity makes with the horizontal is the <strong>angle of projection</strong>, written θ (theta).</p>
+        <p>Now think about the forces. Once the ball has left the boot, nobody is pushing it forward. Neglecting air resistance, there is <strong>no horizontal force</strong> on it at all, so by Newton's first law its horizontal velocity never changes: it covers equal horizontal distances in equal times, from the kick until it lands. Vertically, however, its weight pulls it down with acceleration <em>g</em>. Its vertical velocity therefore decreases on the way up, becomes zero at the highest point, and increases again on the way down, exactly as for a stone thrown straight up.</p>
+        <blockquote><p><strong>The horizontal and vertical motions of a projectile are independent of each other. Horizontally it moves with constant velocity; vertically it moves with constant acceleration g downwards.</strong></p></blockquote>
+        <p>Let one coin roll off a table while another is dropped from the same height at the same instant: they strike the floor together. Sideways motion does nothing to help or hinder falling. So resolve the velocity of projection, treat the directions separately, and remember the <strong>time</strong> is common to both. The vertical motion fixes the time in the air; the horizontal motion, acting for that time, fixes the distance.</p>
+
+        <h2 id="component-equations">14.3 The Component Equations</h2>
+        <p>Let a body be projected with velocity <em>u</em> at angle θ above the horizontal. Resolving <em>u</em> (Topic 12) gives:</p>
+        <blockquote><p><strong>Horizontal component: u<sub>x</sub> = u cos θ</strong></p></blockquote>
+        <blockquote><p><strong>Vertical component: u<sub>y</sub> = u sin θ</strong></p></blockquote>
+        <p>Take the point of projection as origin, <em>x</em> measured horizontally and <em>y</em> measured vertically upwards. After time <em>t</em>:</p>
+        <div class="tw">
+          <table>
+            <thead><tr><th></th><th>Horizontal motion</th><th>Vertical motion</th></tr></thead>
+            <tbody>
+              <tr><td>Acceleration</td><td>0</td><td>−g (downwards)</td></tr>
+              <tr><td>Velocity after time t</td><td>v<sub>x</sub> = u cos θ (constant)</td><td>v<sub>y</sub> = u sin θ − gt</td></tr>
+              <tr><td>Displacement after time t</td><td>x = u cos θ × t</td><td>y = u sin θ × t − ½gt<sup>2</sup></td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>These are simply the equations of motion of Topic 13 written for each direction. Note the sign convention: upwards is positive, so gravity enters as −<em>g</em> and a negative value of v<sub>y</sub> means the body is on its way down. Two quantities will be asked for again and again. The <strong>time of flight</strong>, <em>T</em>, is the total time from projection until the body returns to the level from which it was projected (or strikes the ground). The <strong>range</strong>, <em>R</em>, is the horizontal distance travelled in that time. The greatest height reached above the point of projection is the <strong>maximum height</strong>, <em>H</em>.</p>
+        <p><strong>Warning:</strong> the formulas for <em>T</em>, <em>H</em> and <em>R</em> in section 14.5 hold only when the body lands at the <strong>same level</strong> it was projected from. From a roof or tank, work from the component equations, as in the next section.</p>
+
+        <h2 id="horizontal-projection">14.4 Projection Horizontally from a Height</h2>
+        <p>The simplest projectile is thrown horizontally — a stone from a rooftop, water from a tank. Here θ = 0, the initial vertical velocity is zero, and vertically it is simply a body falling from rest.</p>
+        <p>If it is projected horizontally with velocity <em>u</em> from a height <em>h</em> above the ground, the time to fall is found from the vertical motion alone:</p>
+        <blockquote><p><strong>h = ½gt<sup>2</sup>, &nbsp; so &nbsp; t = √(<span class="frac"><span class="num">2h</span><span class="den">g</span></span>)</strong></p></blockquote>
+        <p>In that time the horizontal velocity, which never changes, carries it a distance:</p>
+        <blockquote><p><strong>Range = u × t = u√(<span class="frac"><span class="num">2h</span><span class="den">g</span></span>)</strong></p></blockquote>
+        <p>Notice that the time of fall depends only on the height, not at all on how hard the stone was thrown. Throw it twice as fast and it lands twice as far away, but it lands at the same moment.</p>
+        <details class="fold">
+          <summary><span class="fold-t">Worked example 14.1</span><span class="fold-hint">Stone thrown horizontally from a building</span><span class="fold-chev" aria-hidden="true">▾</span></summary>
+          <div class="fold-body">
+          <p>A stone is thrown horizontally with velocity 15 m/s from the top of a building 20 m high. Find (a) the time taken to reach the ground, (b) how far from the foot of the building it lands, and (c) the velocity with which it strikes the ground. Take g = 10 m/s<sup>2</sup>.</p>
+          <div class="working">
+<span class="step">(a) Vertical motion: h = ½gt<sup>2</sup></span>
+<span class="step">20 = ½ × 10 × t<sup>2</sup></span>
+<span class="step">t<sup>2</sup> = <span class="frac"><span class="num">20</span><span class="den">5</span></span> = 4</span>
+<span class="step cont ans">t = <strong>2.0 s</strong></span>
+<span class="step">(b) Horizontal motion: range = u × t</span>
+<span class="step cont">= 15 × 2.0</span>
+<span class="step cont ans">= <strong>30 m from the foot of the building</strong></span>
+<span class="step">(c) Horizontal component at impact: v<sub>x</sub> = 15 m/s</span>
+<span class="step">Vertical component: v<sub>y</sub> = gt</span>
+<span class="step cont">= 10 × 2.0 = 20 m/s downwards</span>
+<span class="step">Resultant velocity: v = √(v<sub>x</sub><sup>2</sup> + v<sub>y</sub><sup>2</sup>)</span>
+<span class="step cont">= √(15<sup>2</sup> + 20<sup>2</sup>)</span>
+<span class="step cont">= √(225 + 400) = √625</span>
+<span class="step cont ans">= <strong>25 m/s</strong></span>
+<span class="step">Direction: tan φ = <span class="frac"><span class="num">v<sub>y</sub></span><span class="den">v<sub>x</sub></span></span> = <span class="frac"><span class="num">20</span><span class="den">15</span></span> = 1.33</span>
+<span class="step cont ans">φ = <strong>53° below the horizontal</strong></span>
+</div>
+          <p>It strikes the ground faster than it was thrown, because gravity has added a vertical component of 20 m/s.</p>
+          </div>
+        </details>
+        <details class="fold">
+          <summary><span class="fold-t">Worked example 14.2</span><span class="fold-hint">Water jet from a tank</span><span class="fold-chev" aria-hidden="true">▾</span></summary>
+          <div class="fold-body">
+          <p>Water jets horizontally at 8.0 m/s from a leaking pipe 1.25 m above the ground. How far from the pipe does the water strike the ground, and with what velocity? Take g = 10 m/s<sup>2</sup>.</p>
+          <div class="working">
+<span class="step">Time to fall: h = ½gt<sup>2</sup></span>
+<span class="step">1.25 = ½ × 10 × t<sup>2</sup></span>
+<span class="step">t<sup>2</sup> = <span class="frac"><span class="num">1.25</span><span class="den">5</span></span> = 0.25</span>
+<span class="step cont ans">t = <strong>0.50 s</strong></span>
+<span class="step">Horizontal distance = u × t</span>
+<span class="step cont">= 8.0 × 0.50</span>
+<span class="step cont ans">= <strong>4.0 m from the pipe</strong></span>
+<span class="step">Vertical component at impact: v<sub>y</sub> = gt = 10 × 0.50 = 5.0 m/s</span>
+<span class="step">Resultant velocity: v = √(8.0<sup>2</sup> + 5.0<sup>2</sup>)</span>
+<span class="step cont">= √(64 + 25) = √89</span>
+<span class="step cont ans">= <strong>9.4 m/s</strong>, at tan<sup>−1</sup>(5.0/8.0) ≈ <strong>32° below the horizontal</strong></span>
+</div>
+          <p>Raise the tank and the jet lands farther: the water has longer to fall.</p>
+          </div>
+        </details>
+
+        <h2 id="projection-at-an-angle">14.5 Projection at an Angle</h2>
+        <p>Now project at angle θ and land at the same level. Learn the derivations, not only the formulas — WAEC and NECO ask for them.</p>
+        <p><strong>Time of flight.</strong> The vertical component of velocity starts at u sin θ, decreases under gravity, is zero at the top, and when the body returns to the starting level it is −u sin θ, equal and opposite. Using v<sub>y</sub> = u sin θ − gt with v<sub>y</sub> = −u sin θ at the end of the flight:</p>
+        <div class="working">
+<span class="step">−u sin θ = u sin θ − gT</span>
+<span class="step">gT = 2u sin θ</span>
+<span class="step cont ans">T = <strong><span class="frac"><span class="num">2u sin θ</span><span class="den">g</span></span></strong></span>
+</div>
+        <p>The time to the top is half of this, u sin θ/g. Only the vertical component decides the time of flight: a steep kick stays up longer than a flat one at the same speed.</p>
+        <p><strong>Maximum height.</strong> At the top the vertical component is zero. Apply v<sup>2</sup> = u<sup>2</sup> + 2as to the vertical motion, with initial vertical velocity u sin θ, final vertical velocity 0, acceleration −g and displacement <em>H</em>:</p>
+        <div class="working">
+<span class="step">0 = (u sin θ)<sup>2</sup> − 2gH</span>
+<span class="step">2gH = u<sup>2</sup> sin<sup>2</sup>θ</span>
+<span class="step cont ans">H = <strong><span class="frac"><span class="num">u<sup>2</sup> sin<sup>2</sup>θ</span><span class="den">2g</span></span></strong></span>
+</div>
+        <p><strong>Range.</strong> Horizontally the velocity stays at u cos θ for the whole time of flight, so:</p>
+        <div class="working">
+<span class="step">R = u cos θ × T</span>
+<span class="step cont">= u cos θ × <span class="frac"><span class="num">2u sin θ</span><span class="den">g</span></span></span>
+<span class="step cont">= <span class="frac"><span class="num">2u<sup>2</sup> sin θ cos θ</span><span class="den">g</span></span></span>
+<span class="step cont ans">R = <strong><span class="frac"><span class="num">u<sup>2</sup> sin 2θ</span><span class="den">g</span></span></strong> &nbsp; (since 2 sin θ cos θ = sin 2θ)</span>
+</div>
+        <p>Collect the three results together:</p>
+        <blockquote><p><strong>T = <span class="frac"><span class="num">2u sin θ</span><span class="den">g</span></span> &nbsp;&nbsp; H = <span class="frac"><span class="num">u<sup>2</sup> sin<sup>2</sup>θ</span><span class="den">2g</span></span> &nbsp;&nbsp; R = <span class="frac"><span class="num">u<sup>2</sup> sin 2θ</span><span class="den">g</span></span></strong></p></blockquote>
+        <p><em>T</em> and <em>H</em> depend on the vertical share, sin θ; <em>R</em> needs both shares — enough vertical to stay airborne, enough horizontal to travel.</p>
+        <details class="fold">
+          <summary><span class="fold-t">Worked example 14.3</span><span class="fold-hint">Football kicked at an angle</span><span class="fold-chev" aria-hidden="true">▾</span></summary>
+          <div class="fold-body">
+          <p>A football is kicked with velocity 20 m/s at 30° to the horizontal. Find (a) the time of flight, (b) the maximum height reached, and (c) the range. Take g = 10 m/s<sup>2</sup>. (sin 30° = 0.50, cos 30° = 0.866.)</p>
+          <div class="working">
+<span class="step">(a) T = <span class="frac"><span class="num">2u sin θ</span><span class="den">g</span></span></span>
+<span class="step cont">= <span class="frac"><span class="num">2 × 20 × 0.50</span><span class="den">10</span></span></span>
+<span class="step cont ans">= <strong>2.0 s</strong></span>
+<span class="step">(b) H = <span class="frac"><span class="num">u<sup>2</sup> sin<sup>2</sup>θ</span><span class="den">2g</span></span></span>
+<span class="step cont">= <span class="frac"><span class="num">20<sup>2</sup> × 0.50<sup>2</sup></span><span class="den">2 × 10</span></span></span>
+<span class="step cont">= <span class="frac"><span class="num">400 × 0.25</span><span class="den">20</span></span></span>
+<span class="step cont ans">= <strong>5.0 m</strong></span>
+<span class="step">(c) R = <span class="frac"><span class="num">u<sup>2</sup> sin 2θ</span><span class="den">g</span></span></span>
+<span class="step cont">= <span class="frac"><span class="num">20<sup>2</sup> × sin 60°</span><span class="den">10</span></span></span>
+<span class="step cont">= <span class="frac"><span class="num">400 × 0.866</span><span class="den">10</span></span></span>
+<span class="step cont ans">= <strong>34.6 m</strong></span>
+</div>
+          <p>A flat, driven kick goes far without going high.</p>
+          </div>
+        </details>
+
+        <h2 id="maximum-range">14.6 Maximum Range and Complementary Angles</h2>
+        <p>In R = u<sup>2</sup> sin 2θ/g, everything is fixed except sin 2θ. The sine of an angle is greatest when the angle is 90°, so the range is greatest when 2θ = 90°, that is:</p>
+        <blockquote><p><strong>The range is maximum for an angle of projection of 45°, and the maximum range is R<sub>max</sub> = u<sup>2</sup>/g.</strong></p></blockquote>
+        <p>At 45° the components are equal — the best balance between staying airborne and travelling. Steeper stays up longer but travels slowly sideways; flatter travels fast but lands soon. Angles equally placed either side of 45° give the same range, since sin 2θ is the same for θ and 90° − θ: 30° and 60° match, as do 20° and 70°. These are <strong>complementary angles</strong>. The steeper flight is higher and longer — useful for dropping a ball over a tall defender — but lands at the same spot.</p>
+        <details class="fold">
+          <summary><span class="fold-t">Worked example 14.4</span><span class="fold-hint">Javelin thrown at different angles</span><span class="fold-chev" aria-hidden="true">▾</span></summary>
+          <div class="fold-body">
+          <p>An athlete throws a javelin with velocity 30 m/s. Compare the range, maximum height and time of flight when the angle of projection is (a) 30°, (b) 45° and (c) 60°. Take g = 10 m/s<sup>2</sup>.</p>
+          <div class="working">
+<span class="step">(a) θ = 30°: R = <span class="frac"><span class="num">u<sup>2</sup> sin 2θ</span><span class="den">g</span></span> = <span class="frac"><span class="num">900 × sin 60°</span><span class="den">10</span></span></span>
+<span class="step cont ans">R = <strong>77.9 m</strong></span>
+<span class="step">H = <span class="frac"><span class="num">u<sup>2</sup> sin<sup>2</sup>θ</span><span class="den">2g</span></span> = <span class="frac"><span class="num">900 × 0.25</span><span class="den">20</span></span> = <strong>11.3 m</strong></span>
+<span class="step">T = <span class="frac"><span class="num">2u sin θ</span><span class="den">g</span></span> = <span class="frac"><span class="num">2 × 30 × 0.50</span><span class="den">10</span></span> = <strong>3.0 s</strong></span>
+<span class="step">(b) θ = 45°: R = <span class="frac"><span class="num">900 × sin 90°</span><span class="den">10</span></span></span>
+<span class="step cont ans">R = <strong>90 m (maximum)</strong></span>
+<span class="step">H = <span class="frac"><span class="num">900 × 0.50</span><span class="den">20</span></span> = <strong>22.5 m</strong>; &nbsp; T = <span class="frac"><span class="num">2 × 30 × 0.707</span><span class="den">10</span></span> = <strong>4.24 s</strong></span>
+<span class="step">(c) θ = 60°: R = <span class="frac"><span class="num">900 × sin 120°</span><span class="den">10</span></span> = <span class="frac"><span class="num">900 × 0.866</span><span class="den">10</span></span></span>
+<span class="step cont ans">R = <strong>77.9 m</strong></span>
+<span class="step">H = <span class="frac"><span class="num">900 × 0.75</span><span class="den">20</span></span> = <strong>33.8 m</strong>; &nbsp; T = <span class="frac"><span class="num">2 × 30 × 0.866</span><span class="den">10</span></span> = <strong>5.20 s</strong></span>
+</div>
+          <p>At 30° and 60° the javelin lands at the same place, 77.9 m away, but the 60° throw climbs three times as high and stays up nearly twice as long. The 45° throw beats both, reaching 90 m.</p>
+          </div>
+        </details>
+
+        <h2 id="trajectory">14.7 The Trajectory Is a Parabola</h2>
+        <p>The path itself has a definite shape. From the horizontal motion, t = x/(u cos θ). Substituting this time into the vertical equation y = u sin θ × t − ½gt<sup>2</sup>:</p>
+        <div class="working">
+<span class="step">y = u sin θ × <span class="frac"><span class="num">x</span><span class="den">u cos θ</span></span> − ½g(<span class="frac"><span class="num">x</span><span class="den">u cos θ</span></span>)<sup>2</sup></span>
+<span class="step cont ans">y = <strong>x tan θ − <span class="frac"><span class="num">gx<sup>2</sup></span><span class="den">2u<sup>2</sup> cos<sup>2</sup>θ</span></span></strong></span>
+</div>
+        <p>This is a <strong>parabola</strong>: <em>y</em> is quadratic in <em>x</em>, symmetric about the midpoint of the range. Given <em>x</em> it gives the height there — how you test whether a stone clears a fence. Note it does not depend on mass: heavy and light stones thrown alike follow the same path and land together, air neglected.</p>
+
+        <h2 id="velocity-at-a-point">14.8 Velocity at a Point</h2>
+        <p>At any instant the projectile has two components of velocity: the horizontal component, still u cos θ as it was at the start, and the vertical component u sin θ − gt, shrinking on the way up and growing downwards on the way down. The actual velocity is their resultant:</p>
+        <blockquote><p><strong>v = √(v<sub>x</sub><sup>2</sup> + v<sub>y</sub><sup>2</sup>), &nbsp; at angle φ to the horizontal where tan φ = v<sub>y</sub>/v<sub>x</sub></strong></p></blockquote>
+        <p>The resultant is tangent to the trajectory. At the top v<sub>y</sub> = 0, so the velocity is purely horizontal, u cos θ — the <strong>minimum speed</strong> of the flight. Do not say the velocity at the top is zero; only its vertical component is, else the ball would drop straight down. Landing at the starting level, the speed is again <em>u</em>, at θ below the horizontal.</p>
+        <details class="fold">
+          <summary><span class="fold-t">Worked example 14.5</span><span class="fold-hint">Velocity of a stone after one second</span><span class="fold-chev" aria-hidden="true">▾</span></summary>
+          <div class="fold-body">
+          <p>A stone is thrown with velocity 25 m/s at 53° to the horizontal (sin 53° = 0.80, cos 53° = 0.60). Find (a) its velocity after 1.0 s, and (b) its position after 1.0 s. Take g = 10 m/s<sup>2</sup>.</p>
+          <div class="working">
+<span class="step">Components of projection:</span>
+<span class="step">u<sub>x</sub> = u cos θ = 25 × 0.60 = 15 m/s</span>
+<span class="step">u<sub>y</sub> = u sin θ = 25 × 0.80 = 20 m/s</span>
+<span class="step">(a) After 1.0 s: v<sub>x</sub> = 15 m/s (unchanged)</span>
+<span class="step">v<sub>y</sub> = u<sub>y</sub> − gt = 20 − 10 × 1.0 = 10 m/s upwards</span>
+<span class="step">v = √(v<sub>x</sub><sup>2</sup> + v<sub>y</sub><sup>2</sup>) = √(15<sup>2</sup> + 10<sup>2</sup>)</span>
+<span class="step cont">= √(225 + 100) = √325</span>
+<span class="step cont ans">= <strong>18 m/s</strong></span>
+<span class="step">tan φ = <span class="frac"><span class="num">v<sub>y</sub></span><span class="den">v<sub>x</sub></span></span> = <span class="frac"><span class="num">10</span><span class="den">15</span></span> = 0.67</span>
+<span class="step cont ans">φ = <strong>34° above the horizontal</strong></span>
+<span class="step">(b) x = u<sub>x</sub>t = 15 × 1.0 = <strong>15 m</strong> horizontally</span>
+<span class="step">y = u<sub>y</sub>t − ½gt<sup>2</sup> = 20 × 1.0 − ½ × 10 × 1.0<sup>2</sup></span>
+<span class="step cont">= 20 − 5</span>
+<span class="step cont ans">= <strong>15 m above the point of projection</strong></span>
+</div>
+          <p>The stone is still rising after one second (v<sub>y</sub> is positive), but its path has already flattened from 53° to 34°.</p>
+          </div>
+        </details>
+        <p>Sometimes the question is turned round: the flight is observed and the projection must be found. The same component method handles it, working backwards from height and range.</p>
+        <details class="fold">
+          <summary><span class="fold-t">Worked example 14.6</span><span class="fold-hint">Finding the projection from the flight</span><span class="fold-chev" aria-hidden="true">▾</span></summary>
+          <div class="fold-body">
+          <p>A ball is projected from level ground, rises to a maximum height of 10 m and lands 40 m away. Find the velocity and angle of projection. Take g = 10 m/s<sup>2</sup>.</p>
+          <div class="working">
+<span class="step">Vertical component from H = <span class="frac"><span class="num">u<sub>y</sub><sup>2</sup></span><span class="den">2g</span></span>:</span>
+<span class="step">u<sub>y</sub><sup>2</sup> = 2gH = 2 × 10 × 10 = 200</span>
+<span class="step cont ans">u<sub>y</sub> = <strong>14.1 m/s</strong></span>
+<span class="step">Time of flight: T = <span class="frac"><span class="num">2u<sub>y</sub></span><span class="den">g</span></span></span>
+<span class="step cont">= <span class="frac"><span class="num">2 × 14.1</span><span class="den">10</span></span> = 2.83 s</span>
+<span class="step">Horizontal component: u<sub>x</sub> = <span class="frac"><span class="num">R</span><span class="den">T</span></span></span>
+<span class="step cont">= <span class="frac"><span class="num">40</span><span class="den">2.83</span></span> = 14.1 m/s</span>
+<span class="step">Velocity of projection: u = √(u<sub>x</sub><sup>2</sup> + u<sub>y</sub><sup>2</sup>)</span>
+<span class="step cont">= √(200 + 200) = √400</span>
+<span class="step cont ans">= <strong>20 m/s</strong></span>
+<span class="step">tan θ = <span class="frac"><span class="num">u<sub>y</sub></span><span class="den">u<sub>x</sub></span></span> = <span class="frac"><span class="num">14.1</span><span class="den">14.1</span></span> = 1</span>
+<span class="step cont ans">θ = <strong>45°</strong></span>
+</div>
+          <p>Equal components mean 45°, and indeed R = u<sup>2</sup>/g = 400/10 = 40 m, the maximum range for 20 m/s. The numbers check.</p>
+          </div>
+        </details>
+
+        <h2 id="air-resistance">14.9 Effect of Air Resistance</h2>
+        <p>For a dense stone the neglect of air is fair; for a football or shuttlecock, drag changes the flight completely. Drag opposes the motion and grows rapidly with speed:</p>
+        <ul>
+          <li><strong>The range is reduced</strong> and the maximum height is lower, because drag steadily removes kinetic energy throughout the flight.</li>
+          <li><strong>The trajectory is no longer a symmetric parabola.</strong> Drag eats into the horizontal velocity, so the descent is steeper than the ascent and the peak lies closer to the landing point.</li>
+          <li><strong>The time of ascent is shorter than the time of descent.</strong> Going up, drag acts downwards with gravity, so the body is stopped sooner; coming down, drag acts upwards against gravity, so the fall is slower. The projectile also lands with less speed than it was projected with.</li>
+          <li><strong>The best angle for maximum range falls below 45°</strong>, because a high, long flight gives drag more time to work. This is why the shot is put at about 42° and why a golfer drives the ball low.</li>
+          <li><strong>Mass and shape now matter.</strong> The deceleration is drag divided by mass: a stone or bullet is barely slowed, a table-tennis ball or feather greatly, and may reach terminal velocity falling.</li>
+        </ul>
+        <p>Neglect air resistance in calculations unless told otherwise, but be able to <em>describe</em> its effects — a favourite theory question. Drag is also what lets a parachutist descend safely.</p>
+
+        <h2 id="chapter-summary">14.10 Chapter Summary</h2>
+        <ul>
+          <li>A projectile moves under gravity alone. Its horizontal and vertical motions are independent: horizontally, constant velocity; vertically, acceleration g downwards. The time is common to both.</li>
+          <li>Components of projection: u<sub>x</sub> = u cos θ, u<sub>y</sub> = u sin θ. After time t: x = u cos θ × t; y = u sin θ × t − ½gt<sup>2</sup>; v<sub>x</sub> = u cos θ; v<sub>y</sub> = u sin θ − gt.</li>
+          <li>Horizontal projection from height h: time to fall t = √(2h/g), independent of the horizontal velocity; range = u√(2h/g).</li>
+          <li>Projection at angle θ, landing at the same level: time of flight T = 2u sin θ/g; maximum height H = u<sup>2</sup> sin<sup>2</sup>θ/2g; range R = u<sup>2</sup> sin 2θ/g.</li>
+          <li>Maximum range at θ = 45°, R<sub>max</sub> = u<sup>2</sup>/g. Complementary angles (θ and 90° − θ, e.g. 30° and 60°) give equal ranges, but the steeper flight is higher and longer.</li>
+          <li>The trajectory is a parabola: y = x tan θ − gx<sup>2</sup>/(2u<sup>2</sup> cos<sup>2</sup>θ), symmetric about the midpoint of the range. It does not depend on the mass.</li>
+          <li>Velocity at a point: v = √(v<sub>x</sub><sup>2</sup> + v<sub>y</sub><sup>2</sup>), tangent to the path. At the top v<sub>y</sub> = 0 and the speed is a minimum, u cos θ — not zero. Landing at the starting level, the speed is again u, at θ below the horizontal.</li>
+          <li>Air resistance reduces range and height, makes the descent steeper than the ascent, shortens the ascent relative to the descent, lowers the best angle below 45°, and affects light, broad bodies most.</li>
+        </ul>
+
+        <h2 id="key-terms">14.11 Key Terms</h2>
+        <div class="tw">
+          <table>
+            <thead><tr><th>Term</th><th>Meaning</th></tr></thead>
+            <tbody>
+              <tr><td>Projectile</td><td>A body thrown into the air and moving under gravity alone.</td></tr>
+              <tr><td>Trajectory</td><td>The curved path of a projectile; a parabola when air resistance is neglected.</td></tr>
+              <tr><td>Velocity of projection, u</td><td>The velocity with which the body is thrown.</td></tr>
+              <tr><td>Angle of projection, θ</td><td>Angle between the velocity of projection and the horizontal.</td></tr>
+              <tr><td>Time of flight, T</td><td>Total time in the air; T = 2u sin θ/g for landing at the starting level.</td></tr>
+              <tr><td>Range, R</td><td>Horizontal distance travelled; R = u<sup>2</sup> sin 2θ/g for landing at the starting level.</td></tr>
+              <tr><td>Maximum height, H</td><td>Greatest height above the point of projection, H = u<sup>2</sup> sin<sup>2</sup>θ/2g.</td></tr>
+              <tr><td>Complementary angles</td><td>Angles θ and 90° − θ giving the same range.</td></tr>
+              <tr><td>Air resistance (drag)</td><td>Force opposing motion through air; grows with speed and distorts the parabola.</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+      <section class="side">
+        <div class="card" style="background:var(--t-yellow);box-shadow:none">
+          <div class="sec-h">
+            <h2>Practise this topic</h2>
+            <span class="tag soon">Coming soon</span>
+          </div>
+          <p style="margin:0">Topic learning activities are being developed. Use the chapter summary and key terms to consolidate the ideas covered in this lesson.</p>
+        </div>
+      </section>
+      <section class="card side">
+        <div class="sec-h">
+          <h2>Related calculators</h2>
+        </div>
+        <div class="ct"><a class="pop" data-name="projectile motion calculator" href="../../projectile-motion-calculator.html"><span class="ic"><svg aria-hidden="true" class="i"><use href="#zap"/></svg></span><strong>Projectile Motion Calculator</strong><small>Calculate time of flight, maximum height and range of a projectile.</small></a><a class="pop" data-name="motion calculator" href="../../motion-calculator.html"><span class="ic"><svg aria-hidden="true" class="i"><use href="#zap"/></svg></span><strong>Motion Calculator</strong><small>Calculate speed, velocity, acceleration and equations of motion.</small></a></div>
+      </section>
+      <div class="pager"><a href="topic-13-motion-2.html"><small>← Previous</small><strong>Topic 13: Motion 2</strong></a><a class="nx" href="topic-15-equilibrium-of-forces.html"><small>Next →</small><strong>Topic 15: Equilibrium of Forces</strong></a></div>
+    </article>
+  </div>
+  <div class="foot wrap">
+    <div>
+      <a href="../../learn.html">Learn</a><a href="../../library.html">Library</a><a href="../../calculators.html">Calculators</a><a href="../../mathematics.html">Mathematics tools</a><a href="../../physics.html">Physics tools</a><a href="../../chemistry.html">Chemistry tools</a>
+    </div>
+    <div>
+      <a href="../../about.html">About</a><a href="../../contact.html">Contact</a><a href="../../privacy.html">Privacy</a><a href="../../terms.html">Terms</a>
+    </div>
+    <p>
+      © 2026 Phademy, Progress Hub Academy. Learn. Practise. Prepare. Progress.
+    </p>
+    <p class="disc">
+      Disclaimer: Phademy is an independent educational platform. We are not affiliated with, endorsed, or sponsored by JAMB, WAEC, NECO, or any official examination body. All practice materials are provided strictly for study and revision purposes.
+    </p>
+  </div>
+</main>
+<nav class="bnav" aria-label="Primary">
+  <a href="../../index.html"><svg class="i" aria-hidden="true"><use href="#home"/></svg><span>Home</span></a><a href="../../learn.html" aria-current="page"><svg class="i" aria-hidden="true"><use href="#learn"/></svg><span>Learn</span></a><a href="../../practise.html" class="mid"><span class="fab"><svg class="i" aria-hidden="true"><use href="#target"/></svg></span><span>Practise</span></a><a href="../../library.html"><svg class="i" aria-hidden="true"><use href="#lib"/></svg><span>Library</span></a><a href="../../calculators.html"><svg class="i" aria-hidden="true"><use href="#calc"/></svg><span>Calculators</span></a>
+</nav>
+<script src="../../consent.js?v=b6" defer></script>
+<script src="../../platform.js?v=b6" defer></script>
+</body>
+</html>
