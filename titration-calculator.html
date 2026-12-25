@@ -1,2 +1,166 @@
-<!doctype html><html lang="en"><head><script data-ti>try{var t=localStorage.getItem("theme")||(matchMedia("(prefers-color-scheme:dark)").matches?"dark":"light");document.documentElement.setAttribute("data-theme",t)}catch(e){}</script><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Titration Calculator: Concentration, Purity and Titration Curve</title><meta name="description" content="Find an unknown concentration from titration results (with mean titre), percent purity of a sample, or draw the titration curve and equivalence point for strong and weak acids."><meta name="robots" content="index,follow"><meta name="theme-color" content="#134955"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700;900&display=swap"><link rel="stylesheet" href="phademy.css?v=9e54fbc4"><link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="phademy-icon-192.png?v=2"><link rel="apple-touch-icon" href="phademy-icon-192.png?v=2"><link rel="canonical" href="https://www.phademy.com/titration-calculator.html"><meta property="og:site_name" content="Phademy"><meta property="og:type" content="website"><meta property="og:title" content="Titration Calculator: Concentration, Purity and Titration Curve"><meta property="og:description" content="Find an unknown concentration from titration results (with mean titre), percent purity of a sample, or draw the titration curve and equivalence point for strong and weak acids."><meta property="og:url" content="https://www.phademy.com/titration-calculator.html"><meta property="og:image" content="https://www.phademy.com/phademy-og.png?v=2"><meta name="twitter:card" content="summary_large_image"><script type="application/ld+json" data-gen>{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Phademy", "item": "https://www.phademy.com/"}, {"@type": "ListItem", "position": 2, "name": "Chemistry", "item": "https://www.phademy.com/chemistry.html"}, {"@type": "ListItem", "position": 3, "name": "Titration Calculator", "item": "https://www.phademy.com/titration-calculator.html"}]}</script></head><body data-slug="titration-calculator"><header class="site-header"><div class="container nav"><a class="brand" href="index.html"><img class="logo" src="phademy-logo.png?v=2" alt="" width="32" height="32"><span class="wordmark">phademy</span></a><nav class="nav-links"><a href="index.html">Home</a><a href="learn.html">Learn</a><a href="practise.html">Practise</a><a href="library.html">Library</a><a href="calculators.html">Calculators</a><a href="about.html">About</a><a href="contact.html">Contact</a></nav><div class="hctl"><select id="cur" aria-label="Currency"></select><a class="acct" href="account.html" aria-label="Account" title="Account"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg></a><button id="theme" aria-label="Toggle dark mode" title="Switch to dark mode"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button><button class="mobile-menu" id="menubtn">☰ Tools</button></div></div></header><main><section class="tool-hero"><div class="container"><div class="crumb"><a href="index.html">Phademy</a> / <a href="chemistry.html">Chemistry</a></div><h1 id="tool-title">Titration Calculator</h1><p id="tool-desc">Work out concentrations and purity from a titration, and plot the titration curve.</p></div></section><section class="container tool-layout"><div class="panel"><h2>Calculate</h2><form id="tool-form" class="fields"></form></div><aside class="panel side"><h3>Quick guide</h3><ul><li>Choose concentration, purity or titration curve.</li><li>Enter the volumes and concentrations (several titres can be separated by commas).</li><li>Read the result and the workings.</li></ul></aside></section><div class="ad-slot" data-slot="below-tool"></div><section class="container content-section" aria-labelledby="titration-calculator-guide"><h2 id="titration-calculator-guide">Finding an unknown with a burette</h2><p>A titration is a way of measuring how much of a substance is in a solution. You add a solution of known concentration (the titrant) from a burette to a measured volume of the unknown (the analyte) until the reaction is exactly complete, the equivalence point, usually shown by an indicator changing colour. Because you know the concentration and volume of the titrant and the reaction ratio, you can calculate what was in the flask. This calculator handles the three jobs that titration questions ask for: an unknown concentration or volume, the percent purity of a sample, and the shape of the titration curve.</p><h2>The key equation</h2><p class="formula">Ct × Vt = r × Ca × Va</p><p>Ct and Vt are the concentration and volume of the titrant, Ca and Va those of the analyte, and r is the number of moles of titrant that react with one mole of analyte. For HCl with NaOH, r = 1. For sulfuric acid with sodium hydroxide, H₂SO₄ + 2 NaOH, r = 2 when the acid is the analyte. For sodium carbonate with hydrochloric acid to the second end point, Na₂CO₃ + 2 HCl, r = 2 too. Choose r from the menu and select which of the four quantities to find.</p><h2>Using several titres</h2><p>In practice you repeat a titration until you get concordant results, which means readings that agree to within 0.10 mL. Enter them separated by commas, such as 24.3, 24.4, 24.3. The calculator averages the largest group of concordant readings, ignores any outlier and says which readings it used. If no two readings agree within 0.10 mL it uses all of them but warns you to repeat the titration.</p><div class="example"><p>25.0 mL of an unknown hydrochloric acid needs titres of 24.3, 24.4 and 24.3 mL of 0.100 M sodium hydroxide. The mean titre is 24.33 mL. The moles of NaOH are 0.100 × 0.02433 = 0.002433 mol, which equals the moles of HCl, so the HCl concentration is 0.002433 ÷ 0.0250 = 0.0973 mol/L.</p></div><h2>Percent purity</h2><p>Titration can measure how pure a solid is. Weigh the sample, dissolve it, titrate, find the moles of the substance and convert to a mass. The purity is the mass found divided by the mass of the sample. If you dissolve the sample and make it up to a volume, then titrate only a portion (a 25.0 mL pipette sample from 250 mL, for example), enter both volumes so the calculator scales the result up.</p><div class="example"><p>A 0.800 g sample of impure sodium hydroxide needs 38.4 mL of 0.500 M hydrochloric acid. The moles are 0.500 × 0.0384 = 0.0192 mol, which is 0.0192 × 39.997 = 0.768 g of NaOH. The purity is 0.768 ÷ 0.800 = 96.0%.</p></div><h2>Titration curves</h2><p>A titration curve plots pH against the volume of titrant added. The calculator draws it for a strong acid with a strong base, a strong base with a strong acid, and a weak acid with a strong base. The equivalence point is where the curve rises steeply. For a strong acid and strong base the pH there is 7. For a weak acid and strong base it is above 7, because the salt formed makes the solution slightly basic: the 0.100 M acetic acid example below reaches pH 8.72. Halfway to the equivalence point of a weak acid, the pH equals its pKa, which is a standard way to measure pKa.</p><div class="example"><p>25.0 mL of 0.100 M HCl titrated with 0.100 M NaOH has its equivalence point at 25.0 mL, pH 1.00 at the start and pH 7 at the equivalence point. For 25.0 mL of 0.100 M acetic acid, the start is pH 2.88, the half-equivalence point is pH 4.75 (the pKa), and the equivalence point is pH 8.72, best signalled by phenolphthalein.</p></div><h2>Choosing an indicator</h2><p>The indicator should change colour near the pH of the equivalence point. Phenolphthalein (pH 8.2 to 10) suits a weak acid with a strong base; methyl orange (3.1 to 4.4) and methyl red (4.4 to 6.2) suit a weak base with a strong acid; bromothymol blue (6.0 to 7.6) suits equivalence points near 7. For strong acid with strong base the jump is so large that several indicators work.</p><h2>How to use the calculator</h2><p>Choose the type of problem, then fill in the boxes. Volumes are in millilitres and concentrations in mol/L. For the titration curve, enter the concentration and volume of the solution in the flask and the concentration in the burette, and for a weak acid choose it from the list or type its Ka.</p><h2>Common mistakes</h2><ul><li><strong>Forgetting the reaction ratio.</strong> Not every acid and base react 1 : 1.</li><li><strong>Using a rough titre.</strong> Ignore the first trial and use only concordant results.</li><li><strong>Mixing mL and L.</strong> The calculator expects millilitres and converts for you.</li><li><strong>Ignoring the aliquot.</strong> If only 25 mL of a 250 mL solution was titrated, multiply by 10.</li></ul><h2>Practice questions</h2><ul><li>25.0 mL of H₂SO₄ is neutralised by 20.0 mL of 0.100 M NaOH. What is the acid concentration? <em>r = 2 titrant per analyte: 0.0400 M.</em></li><li>What volume of 0.200 M NaOH neutralises 25.0 mL of 0.100 M HCl? <em>Answer: 12.5 mL.</em></li></ul><h2>Frequently asked questions</h2><h3>What is the difference between end point and equivalence point?</h3><p>The equivalence point is where the reaction is exactly complete. The end point is where the indicator changes colour. A good indicator makes them nearly the same.</p><h3>Why is the equivalence point of a weak acid above 7?</h3><p>The conjugate base of a weak acid reacts with water to make hydroxide ions, so the solution at equivalence is slightly basic.</p><h3>Can I titrate polyprotic acids?</h3><p>The curve mode handles monoprotic acids. For a polyprotic acid in the concentration mode, use r to reflect how many moles of titrant react per mole of acid.</p>
-<div class="ad-slot" data-slot="content"></div><!--ph-platform--><h2 style="margin-top:42px">Keep learning on Phademy</h2><div class="related"><a class="card" href="learn/chemistry/chapter-15-volumetric-analysis.html"><div class="icon">§</div><h3>Lesson: Volumetric Analysis</h3><p>Chemistry · SS2. Read the full chapter with worked examples.</p><span class="arrow">Open →</span></a><a class="card" href="practise.html"><div class="icon">✓</div><h3>Practise with CBT</h3><p>Timed practice with marking, results and step-by-step solutions.</p><span class="arrow">Open →</span></a><a class="card" href="library.html"><div class="icon">▤</div><h3>Academic Library</h3><p>Read textbooks online, organised by class and subject.</p><span class="arrow">Open →</span></a></div><!--/ph-platform--><h2 style="margin-top:42px">Related tools</h2><div class="related"><a class="card" href="ph-calculator.html"><div class="icon">pH</div><h3>pH Calculator</h3><p>pH, pOH and concentrations, strong and weak acids and bases, and buffers, with a pH scale.</p><span class="arrow">Open tool →</span></a><a class="card" href="molarity-calculator.html"><div class="icon">M</div><h3>Molarity Calculator</h3><p>Find molarity, the mass to weigh out, or the volume needed, from a formula or molar mass.</p><span class="arrow">Open tool →</span></a><a class="card" href="stoichiometry-calculator.html"><div class="icon">⇄</div><h3>Stoichiometry Calculator</h3><p>Balance an equation, then find the moles, mass and gas volume of every substance from one known amount.</p><span class="arrow">Open tool →</span></a></div><p class="note">Last updated November 2026. Results depend on the values and assumptions entered. Calculations run in your browser; your entries are not sent automatically to Phademy.</p></section></main><footer class="footer"><div class="container footer-inner"><div>© 2026 Phademy. Simple tools for everyday decisions.</div><div class="footer-links"><a href="learn.html">Learn</a><a href="practise.html">Practise</a><a href="library.html">Library</a><a href="planner.html">Planner</a><a href="calculators.html">All calculators</a><a href="mathematics.html">Mathematics</a><a href="physics.html">Physics</a><a href="chemistry.html">Chemistry</a><a href="about.html">About</a><a href="contact.html">Contact</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></div></div><!--ph-disc--><div class="container"><p class="disc">Disclaimer: Phademy is an independent educational platform. We are not affiliated with, endorsed, or sponsored by JAMB, WAEC, NECO, or any official examination body. All practice materials are provided strictly for study and revision purposes.</p></div><!--/ph-disc--></footer><script src="phademy.js?v=a8f42e08" defer></script></body></html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <script data-ti>try{var t=localStorage.getItem("theme")||(matchMedia("(prefers-color-scheme:dark)").matches?"dark":"light");document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Titration Calculator: Concentration, Purity and Titration Curve</title>
+  <meta name="description" content="Find an unknown concentration from titration results (with mean titre), percent purity of a sample, or draw the titration curve and equivalence point for strong and weak acids.">
+  <meta name="robots" content="index,follow">
+  <meta name="theme-color" content="#134955">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700;900&display=swap">
+  <link rel="stylesheet" href="phademy.css?v=foundation1">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="phademy-icon-192.png?v=2">
+  <link rel="apple-touch-icon" href="phademy-icon-192.png?v=2">
+  <link rel="canonical" href="https://www.phademy.com/titration-calculator.html">
+  <meta property="og:site_name" content="Phademy">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Titration Calculator: Concentration, Purity and Titration Curve">
+  <meta property="og:description" content="Find an unknown concentration from titration results (with mean titre), percent purity of a sample, or draw the titration curve and equivalence point for strong and weak acids.">
+  <meta property="og:url" content="https://www.phademy.com/titration-calculator.html">
+  <meta property="og:image" content="https://www.phademy.com/phademy-og.png?v=2">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json" data-gen>{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Phademy", "item": "https://www.phademy.com/"}, {"@type": "ListItem", "position": 2, "name": "Chemistry", "item": "https://www.phademy.com/chemistry.html"}, {"@type": "ListItem", "position": 3, "name": "Titration Calculator", "item": "https://www.phademy.com/titration-calculator.html"}]}</script>
+</head>
+<body data-slug="titration-calculator">
+<header class="site-header">
+  <div class="container nav">
+    <a class="brand" href="index.html"><img class="logo" src="phademy-logo.png?v=2" alt="" width="32" height="32"><span class="wordmark">phademy</span></a>
+    <nav class="nav-links">
+      <a href="index.html">Home</a><a href="learn.html">Learn</a><a href="practise.html">Practise</a><a href="library.html">Library</a><a href="calculators.html">Calculators</a><a href="about.html">About</a><a href="contact.html">Contact</a>
+    </nav>
+    <div class="hctl">
+      <select id="cur" aria-label="Currency"></select><a class="acct" href="account.html" aria-label="Account" title="Account"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg></a><button id="theme" aria-label="Toggle dark mode" title="Switch to dark mode"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button><button class="mobile-menu" id="menubtn">☰ Tools</button>
+    </div>
+  </div>
+</header>
+<main>
+  <section class="tool-hero">
+    <div class="container">
+      <div class="crumb"><a href="index.html">Phademy</a> / <a href="chemistry.html">Chemistry</a></div>
+      <h1 id="tool-title">Titration Calculator</h1>
+      <p id="tool-desc">Work out concentrations and purity from a titration, and plot the titration curve.</p>
+    </div>
+  </section>
+  <section class="container tool-layout">
+    <div class="panel">
+      <h2>Calculate</h2>
+      <form id="tool-form" class="fields"></form>
+    </div>
+    <aside class="panel side">
+      <h3>Quick guide</h3>
+      <ul>
+        <li>Choose concentration, purity or titration curve.</li>
+        <li>Enter the volumes and concentrations (several titres can be separated by commas).</li>
+        <li>Read the result and the workings.</li>
+      </ul>
+    </aside>
+  </section>
+  <div class="ad-slot" data-slot="below-tool"></div>
+  <section class="container content-section" aria-labelledby="titration-calculator-guide">
+    <h2 id="titration-calculator-guide">Finding an unknown with a burette</h2>
+    <p>A titration is a way of measuring how much of a substance is in a solution. You add a solution of known concentration (the titrant) from a burette to a measured volume of the unknown (the analyte) until the reaction is exactly complete, the equivalence point, usually shown by an indicator changing colour. Because you know the concentration and volume of the titrant and the reaction ratio, you can calculate what was in the flask. This calculator handles the three jobs that titration questions ask for: an unknown concentration or volume, the percent purity of a sample, and the shape of the titration curve.</p>
+    <h2>The key equation</h2>
+    <p class="formula">Ct × Vt = r × Ca × Va</p>
+    <p>Ct and Vt are the concentration and volume of the titrant, Ca and Va those of the analyte, and r is the number of moles of titrant that react with one mole of analyte. For HCl with NaOH, r = 1. For sulfuric acid with sodium hydroxide, H₂SO₄ + 2 NaOH, r = 2 when the acid is the analyte. For sodium carbonate with hydrochloric acid to the second end point, Na₂CO₃ + 2 HCl, r = 2 too. Choose r from the menu and select which of the four quantities to find.</p>
+    <h2>Using several titres</h2>
+    <p>In practice you repeat a titration until you get concordant results, which means readings that agree to within 0.10 mL. Enter them separated by commas, such as 24.3, 24.4, 24.3. The calculator averages the largest group of concordant readings, ignores any outlier and says which readings it used. If no two readings agree within 0.10 mL it uses all of them but warns you to repeat the titration.</p>
+    <div class="example">
+      <p>25.0 mL of an unknown hydrochloric acid needs titres of 24.3, 24.4 and 24.3 mL of 0.100 M sodium hydroxide. The mean titre is 24.33 mL. The moles of NaOH are 0.100 × 0.02433 = 0.002433 mol, which equals the moles of HCl, so the HCl concentration is 0.002433 ÷ 0.0250 = 0.0973 mol/L.</p>
+    </div>
+    <h2>Percent purity</h2>
+    <p>Titration can measure how pure a solid is. Weigh the sample, dissolve it, titrate, find the moles of the substance and convert to a mass. The purity is the mass found divided by the mass of the sample. If you dissolve the sample and make it up to a volume, then titrate only a portion (a 25.0 mL pipette sample from 250 mL, for example), enter both volumes so the calculator scales the result up.</p>
+    <div class="example">
+      <p>A 0.800 g sample of impure sodium hydroxide needs 38.4 mL of 0.500 M hydrochloric acid. The moles are 0.500 × 0.0384 = 0.0192 mol, which is 0.0192 × 39.997 = 0.768 g of NaOH. The purity is 0.768 ÷ 0.800 = 96.0%.</p>
+    </div>
+    <h2>Titration curves</h2>
+    <p>A titration curve plots pH against the volume of titrant added. The calculator draws it for a strong acid with a strong base, a strong base with a strong acid, and a weak acid with a strong base. The equivalence point is where the curve rises steeply. For a strong acid and strong base the pH there is 7. For a weak acid and strong base it is above 7, because the salt formed makes the solution slightly basic: the 0.100 M acetic acid example below reaches pH 8.72. Halfway to the equivalence point of a weak acid, the pH equals its pKa, which is a standard way to measure pKa.</p>
+    <div class="example">
+      <p>25.0 mL of 0.100 M HCl titrated with 0.100 M NaOH has its equivalence point at 25.0 mL, pH 1.00 at the start and pH 7 at the equivalence point. For 25.0 mL of 0.100 M acetic acid, the start is pH 2.88, the half-equivalence point is pH 4.75 (the pKa), and the equivalence point is pH 8.72, best signalled by phenolphthalein.</p>
+    </div>
+    <h2>Choosing an indicator</h2>
+    <p>The indicator should change colour near the pH of the equivalence point. Phenolphthalein (pH 8.2 to 10) suits a weak acid with a strong base; methyl orange (3.1 to 4.4) and methyl red (4.4 to 6.2) suit a weak base with a strong acid; bromothymol blue (6.0 to 7.6) suits equivalence points near 7. For strong acid with strong base the jump is so large that several indicators work.</p>
+    <h2>How to use the calculator</h2>
+    <p>Choose the type of problem, then fill in the boxes. Volumes are in millilitres and concentrations in mol/L. For the titration curve, enter the concentration and volume of the solution in the flask and the concentration in the burette, and for a weak acid choose it from the list or type its Ka.</p>
+    <h2>Common mistakes</h2>
+    <ul>
+      <li><strong>Forgetting the reaction ratio.</strong> Not every acid and base react 1 : 1.</li>
+      <li><strong>Using a rough titre.</strong> Ignore the first trial and use only concordant results.</li>
+      <li><strong>Mixing mL and L.</strong> The calculator expects millilitres and converts for you.</li>
+      <li><strong>Ignoring the aliquot.</strong> If only 25 mL of a 250 mL solution was titrated, multiply by 10.</li>
+    </ul>
+    <h2>Practice questions</h2>
+    <ul>
+      <li>25.0 mL of H₂SO₄ is neutralised by 20.0 mL of 0.100 M NaOH. What is the acid concentration? <em>r = 2 titrant per analyte: 0.0400 M.</em></li>
+      <li>What volume of 0.200 M NaOH neutralises 25.0 mL of 0.100 M HCl? <em>Answer: 12.5 mL.</em></li>
+    </ul>
+    <h2>Frequently asked questions</h2>
+    <h3>What is the difference between end point and equivalence point?</h3>
+    <p>The equivalence point is where the reaction is exactly complete. The end point is where the indicator changes colour. A good indicator makes them nearly the same.</p>
+    <h3>Why is the equivalence point of a weak acid above 7?</h3>
+    <p>The conjugate base of a weak acid reacts with water to make hydroxide ions, so the solution at equivalence is slightly basic.</p>
+    <h3>Can I titrate polyprotic acids?</h3>
+    <p>The curve mode handles monoprotic acids. For a polyprotic acid in the concentration mode, use r to reflect how many moles of titrant react per mole of acid.</p>
+    <div class="ad-slot" data-slot="content"></div>
+    <!--ph-platform-->
+    <h2 style="margin-top:42px">Keep learning on Phademy</h2>
+    <div class="related"><a class="card" href="learn/chemistry/chapter-15-volumetric-analysis.html">
+  <div class="icon">§</div>
+  <h3>Lesson: Volumetric Analysis</h3>
+  <p>Chemistry · SS2. Read the full chapter with worked examples.</p>
+  <span class="arrow">Open →</span>
+</a><a class="card" href="practise.html">
+  <div class="icon">✓</div>
+  <h3>Practise with CBT</h3>
+  <p>Timed practice with marking, results and step-by-step solutions.</p>
+  <span class="arrow">Open →</span>
+</a><a class="card" href="library.html">
+  <div class="icon">▤</div>
+  <h3>Academic Library</h3>
+  <p>Read textbooks online, organised by class and subject.</p>
+  <span class="arrow">Open →</span>
+</a></div>
+    <!--/ph-platform-->
+    <h2 style="margin-top:42px">Related tools</h2>
+    <div class="related"><a class="card" href="ph-calculator.html">
+  <div class="icon">pH</div>
+  <h3>pH Calculator</h3>
+  <p>pH, pOH and concentrations, strong and weak acids and bases, and buffers, with a pH scale.</p>
+  <span class="arrow">Open tool →</span>
+</a><a class="card" href="molarity-calculator.html">
+  <div class="icon">M</div>
+  <h3>Molarity Calculator</h3>
+  <p>Find molarity, the mass to weigh out, or the volume needed, from a formula or molar mass.</p>
+  <span class="arrow">Open tool →</span>
+</a><a class="card" href="stoichiometry-calculator.html">
+  <div class="icon">⇄</div>
+  <h3>Stoichiometry Calculator</h3>
+  <p>Balance an equation, then find the moles, mass and gas volume of every substance from one known amount.</p>
+  <span class="arrow">Open tool →</span>
+</a></div>
+    <p class="note">Last updated November 2026. Results depend on the values and assumptions entered. Calculations run in your browser; your entries are not sent automatically to Phademy.</p>
+  </section>
+</main>
+<footer class="footer">
+  <div class="container footer-inner">
+    <div>
+      © 2026 Phademy. Learn. Practise. Prepare. Progress.
+    </div>
+    <div class="footer-links">
+      <a href="learn.html">Learn</a><a href="practise.html">Practise</a><a href="library.html">Library</a><a href="planner.html">Planner</a><a href="calculators.html">All calculators</a><a href="mathematics.html">Mathematics</a><a href="physics.html">Physics</a><a href="chemistry.html">Chemistry</a><a href="about.html">About</a><a href="contact.html">Contact</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a>
+    </div>
+  </div>
+  <!--ph-disc-->
+  <div class="container">
+    <p class="disc">
+      Disclaimer: Phademy is an independent educational platform. We are not affiliated with, endorsed, or sponsored by JAMB, WAEC, NECO, or any official examination body. All practice materials are provided strictly for study and revision purposes.
+    </p>
+  </div>
+  <!--/ph-disc-->
+</footer>
+<script src="phademy.js?v=a8f42e08" defer></script>
+</body>
+</html>

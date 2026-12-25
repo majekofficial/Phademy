@@ -1,2 +1,177 @@
-<!doctype html><html lang="en"><head><script data-ti>try{var t=localStorage.getItem("theme")||(matchMedia("(prefers-color-scheme:dark)").matches?"dark":"light");document.documentElement.setAttribute("data-theme",t)}catch(e){}</script><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Thermodynamics Calculator: First Law, Gas Work, Efficiency</title><meta name="description" content="Solve first law problems, work done by an ideal gas in isothermal, isobaric, adiabatic and constant-volume processes, Carnot efficiency, COP and entropy change."><meta name="robots" content="index,follow"><meta name="theme-color" content="#134955"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700;900&display=swap"><link rel="stylesheet" href="phademy.css?v=9e54fbc4"><link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="phademy-icon-192.png?v=2"><link rel="apple-touch-icon" href="phademy-icon-192.png?v=2"><link rel="canonical" href="https://www.phademy.com/thermodynamics-calculator.html"><meta property="og:site_name" content="Phademy"><meta property="og:type" content="website"><meta property="og:title" content="Thermodynamics Calculator: First Law, Gas Work, Efficiency"><meta property="og:description" content="Solve first law problems, work done by an ideal gas in isothermal, isobaric, adiabatic and constant-volume processes, Carnot efficiency, COP and entropy change."><meta property="og:url" content="https://www.phademy.com/thermodynamics-calculator.html"><meta property="og:image" content="https://www.phademy.com/phademy-og.png?v=2"><meta name="twitter:card" content="summary_large_image"><script type="application/ld+json" data-gen>{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Phademy", "item": "https://www.phademy.com/"}, {"@type": "ListItem", "position": 2, "name": "Physics", "item": "https://www.phademy.com/physics.html"}, {"@type": "ListItem", "position": 3, "name": "Thermodynamics Calculator", "item": "https://www.phademy.com/thermodynamics-calculator.html"}]}</script></head><body data-slug="thermodynamics-calculator"><header class="site-header"><div class="container nav"><a class="brand" href="index.html"><img class="logo" src="phademy-logo.png?v=2" alt="" width="32" height="32"><span class="wordmark">phademy</span></a><nav class="nav-links"><a href="index.html">Home</a><a href="learn.html">Learn</a><a href="practise.html">Practise</a><a href="library.html">Library</a><a href="calculators.html">Calculators</a><a href="about.html">About</a><a href="contact.html">Contact</a></nav><div class="hctl"><select id="cur" aria-label="Currency"></select><a class="acct" href="account.html" aria-label="Account" title="Account"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg></a><button id="theme" aria-label="Toggle dark mode" title="Switch to dark mode"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button><button class="mobile-menu" id="menubtn">☰ Tools</button></div></div></header><main><section class="tool-hero"><div class="container"><div class="crumb"><a href="index.html">Phademy</a> / <a href="physics.html">Physics</a></div><h1 id="tool-title">Thermodynamics Calculator</h1><p id="tool-desc">Solve first-law, gas-process, heat-engine and entropy problems, with a P-V graph.</p></div></section><section class="container tool-layout"><div class="panel"><h2>Calculate</h2><form id="tool-form" class="fields"></form></div><aside class="panel side"><h3>Quick guide</h3><ul><li>Choose the type of problem.</li><li>Enter the values you know (temperatures in kelvin or degrees Celsius as shown).</li><li>Read the result, the graph and the workings.</li></ul></aside></section><div class="ad-slot" data-slot="below-tool"></div><section class="container content-section" aria-labelledby="thermodynamics-calculator-guide"><h2 id="thermodynamics-calculator-guide">Energy, heat and work in one calculator</h2><p>Thermodynamics describes how energy moves between a system and its surroundings as heat and work. This calculator covers four topics: the first law, the four basic processes of an ideal gas (with a pressure-volume graph), heat engines, refrigerators and heat pumps, and entropy. If you only need Q = mcΔT or latent heat, use the Heat Calculator; this one starts where that one stops.</p><h2>The first law</h2><p class="formula">ΔU = Q − W</p><p>The change in internal energy equals the heat added to the system minus the work the system does. Heat is positive when it flows in, and work is positive when the system pushes outward on its surroundings, as when a gas expands. This is the sign convention used in most physics courses; some chemistry texts define work as done <em>on</em> the system, which flips the sign of W. If you enter any two of ΔU, Q and W, the calculator finds the third and explains what each sign means.</p><div class="example"><p>A gas absorbs 500 J of heat and does 200 J of work. Its internal energy rises by 500 − 200 = 300 J.</p></div><h2>The four gas processes</h2><p>For an ideal gas, choose the process, the type of gas and the starting state. The calculator finds the final state, the work, the heat and the change in internal energy, and draws the process on a pressure-volume graph, where the area under the curve is the work done.</p><ul><li><strong>Isothermal</strong> (constant temperature): ΔU = 0, so all the heat becomes work. W = nRT ln(V₂ ÷ V₁).</li><li><strong>Isobaric</strong> (constant pressure): W = PΔV, ΔU = nCvΔT and Q = nCpΔT.</li><li><strong>Adiabatic</strong> (no heat flow): Q = 0, so W = −ΔU. The gas cools as it expands: T₂ = T₁ (V₁ ÷ V₂)^(γ − 1).</li><li><strong>Isochoric</strong> (constant volume): W = 0, so all the heat goes into internal energy.</li></ul><p>The gas type sets Cv: 3R/2 for monatomic gases such as helium, 5R/2 for diatomic gases such as nitrogen and oxygen, and 3R for polyatomic gases such as carbon dioxide.</p><div class="example"><p>One mole of a monatomic gas at 300 K expands from 10 L to 20 L. Isothermally it does 1,729 J of work and its energy does not change. At constant pressure it does 2,494 J of work, its temperature doubles to 600 K, ΔU = 3,741 J and Q = 6,236 J. For a diatomic gas expanding adiabatically it cools to 227.4 K and does 1,510 J of work at the expense of its internal energy.</p></div><h2>Heat engines, refrigerators and heat pumps</h2><p class="formula">Carnot efficiency η = 1 − Tc ÷ Th   COP (refrigerator) = Tc ÷ (Th − Tc)</p><p>A heat engine takes heat Qh from a hot reservoir, turns part of it into work W, and rejects the rest, Qc, to a cold reservoir. Its efficiency is W ÷ Qh. No engine can beat the Carnot efficiency set by the two temperatures (in kelvin), which the calculator gives along with the maximum work and the wasted heat. You can also enter two of Qh, Qc and W for a real engine to find its efficiency. For refrigerators and heat pumps the measure of performance is the coefficient of performance, COP: heat moved per unit of work.</p><div class="example"><p>Between 600 K and 300 K the best possible efficiency is 50%, so 1,000 J of heat gives at most 500 J of work. An air conditioner holding a room at 270 K against 300 K outside has a maximum COP of 270 ÷ 30 = 9.</p></div><h2>Entropy</h2><p class="formula">ΔS = Q ÷ T   ΔS = mc ln(T₂ ÷ T₁)</p><p>Entropy measures how spread out energy is. Melting at a fixed temperature gives ΔS = Q ÷ T: melting 1 kg of ice (334,000 J at 273.15 K) raises the entropy by 1,223 J/K. Heating 1 kg of water from 20 °C to 80 °C raises it by about 780 J/K. The calculator also finds the entropy change of an ideal gas and the total entropy change when heat flows from hot to cold. That total is always positive, which is the second law: 1,000 J flowing from 500 K to 300 K produces +1.33 J/K.</p><h2>Where thermodynamics is used</h2><p>Power stations, car engines and jet turbines are all heat engines, and their designers use efficiency limits like the Carnot value to see how much improvement is possible. Refrigerators, air conditioners and heat pumps are rated by their COP. Chemists use entropy to decide whether reactions can happen by themselves, and meteorologists use adiabatic cooling to explain why rising air forms clouds. Anyone who has felt a bicycle pump warm up while pumping has felt adiabatic compression.</p><h2>Which process am I looking at?</h2><p>Ask what stays fixed. If the gas is in a rigid container, the volume is constant (isochoric). If a piston moves freely under a constant weight, the pressure is constant (isobaric). If the gas is in thermal contact with a large bath and changes slowly, the temperature is constant (isothermal). If the container is insulated or the change is very fast, no heat flows (adiabatic).</p><h2>How to use the calculator</h2><p>Pick the type of problem and fill in the boxes. Temperatures can be in kelvin or degrees Celsius; the calculator converts for you. Gas volumes are in litres. Gas processes also draw an energy balance chart of Q, W and ΔU.</p><h2>Common mistakes</h2><ul><li><strong>Using Celsius in gas or Carnot formulas.</strong> Temperatures must be in kelvin; the unit selector handles this.</li><li><strong>Mixing up the sign of work.</strong> Here W is work done <em>by</em> the gas.</li><li><strong>Forgetting that ΔU depends only on temperature change</strong> for an ideal gas, whatever the process.</li><li><strong>Expecting an engine to reach 100% efficiency.</strong> That would need a cold reservoir at absolute zero.</li></ul><h2>Practice questions</h2><ul><li>A gas is compressed, so 400 J of work is done on it, while it loses 150 J of heat. What is ΔU? <em>W = −400 J, Q = −150 J, so ΔU = −150 − (−400) = +250 J.</em></li><li>What is the maximum efficiency of an engine running between 500 K and 300 K? <em>Answer: 40%.</em></li></ul><h2>Frequently asked questions</h2><h3>Why is no heat exchanged in an adiabatic process?</h3><p>Either the system is insulated, or the process is so fast that heat has no time to flow, as when air is compressed in a bicycle pump.</p><h3>What does the area under the P-V curve mean?</h3><p>It is the work done by the gas as it expands, or the work done on it if it is compressed.</p><h3>Can entropy ever decrease?</h3><p>Locally, yes: a refrigerator lowers the entropy of its contents. But the total entropy of the system and its surroundings never decreases in a natural process.</p>
-<div class="ad-slot" data-slot="content"></div><!--ph-platform--><h2 style="margin-top:42px">Keep learning on Phademy</h2><div class="related"><a class="card" href="learn/chemistry/chapter-19-energy-changes-in-chemical-reactions.html"><div class="icon">§</div><h3>Lesson: Energy Changes in Chemical Reactions</h3><p>Chemistry · SS2. Read the full chapter with worked examples.</p><span class="arrow">Open →</span></a><a class="card" href="practise.html"><div class="icon">✓</div><h3>Practise with CBT</h3><p>Timed practice with marking, results and step-by-step solutions.</p><span class="arrow">Open →</span></a><a class="card" href="library.html"><div class="icon">▤</div><h3>Academic Library</h3><p>Read textbooks online, organised by class and subject.</p><span class="arrow">Open →</span></a></div><!--/ph-platform--><h2 style="margin-top:42px">Related tools</h2><div class="related"><a class="card" href="heat-calculator.html"><div class="icon">°C</div><h3>Specific Heat Capacity Calculator</h3><p>Calculate heat energy, specific heat capacity and latent heat.</p><span class="arrow">Open tool →</span></a><a class="card" href="gas-laws-calculator.html"><div class="icon">PV</div><h3>Gas Laws Calculator</h3><p>Ideal gas law, Boyle's, Charles's, Gay-Lussac's, combined, Dalton's, Graham's laws and gas density.</p><span class="arrow">Open tool →</span></a><a class="card" href="work-energy-power-calculator.html"><div class="icon">J</div><h3>Work, Energy and Power Calculator</h3><p>Calculate work, power, kinetic energy and potential energy.</p><span class="arrow">Open tool →</span></a></div><p class="note">Last updated November 2026. Results depend on the values and assumptions entered. Calculations run in your browser; your entries are not sent automatically to Phademy.</p></section></main><footer class="footer"><div class="container footer-inner"><div>© 2026 Phademy. Simple tools for everyday decisions.</div><div class="footer-links"><a href="learn.html">Learn</a><a href="practise.html">Practise</a><a href="library.html">Library</a><a href="planner.html">Planner</a><a href="calculators.html">All calculators</a><a href="mathematics.html">Mathematics</a><a href="physics.html">Physics</a><a href="chemistry.html">Chemistry</a><a href="about.html">About</a><a href="contact.html">Contact</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></div></div><!--ph-disc--><div class="container"><p class="disc">Disclaimer: Phademy is an independent educational platform. We are not affiliated with, endorsed, or sponsored by JAMB, WAEC, NECO, or any official examination body. All practice materials are provided strictly for study and revision purposes.</p></div><!--/ph-disc--></footer><script src="phademy.js?v=a8f42e08" defer></script></body></html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <script data-ti>try{var t=localStorage.getItem("theme")||(matchMedia("(prefers-color-scheme:dark)").matches?"dark":"light");document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Thermodynamics Calculator: First Law, Gas Work, Efficiency</title>
+  <meta name="description" content="Solve first law problems, work done by an ideal gas in isothermal, isobaric, adiabatic and constant-volume processes, Carnot efficiency, COP and entropy change.">
+  <meta name="robots" content="index,follow">
+  <meta name="theme-color" content="#134955">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700;900&display=swap">
+  <link rel="stylesheet" href="phademy.css?v=foundation1">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="phademy-icon-192.png?v=2">
+  <link rel="apple-touch-icon" href="phademy-icon-192.png?v=2">
+  <link rel="canonical" href="https://www.phademy.com/thermodynamics-calculator.html">
+  <meta property="og:site_name" content="Phademy">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Thermodynamics Calculator: First Law, Gas Work, Efficiency">
+  <meta property="og:description" content="Solve first law problems, work done by an ideal gas in isothermal, isobaric, adiabatic and constant-volume processes, Carnot efficiency, COP and entropy change.">
+  <meta property="og:url" content="https://www.phademy.com/thermodynamics-calculator.html">
+  <meta property="og:image" content="https://www.phademy.com/phademy-og.png?v=2">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json" data-gen>{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Phademy", "item": "https://www.phademy.com/"}, {"@type": "ListItem", "position": 2, "name": "Physics", "item": "https://www.phademy.com/physics.html"}, {"@type": "ListItem", "position": 3, "name": "Thermodynamics Calculator", "item": "https://www.phademy.com/thermodynamics-calculator.html"}]}</script>
+</head>
+<body data-slug="thermodynamics-calculator">
+<header class="site-header">
+  <div class="container nav">
+    <a class="brand" href="index.html"><img class="logo" src="phademy-logo.png?v=2" alt="" width="32" height="32"><span class="wordmark">phademy</span></a>
+    <nav class="nav-links">
+      <a href="index.html">Home</a><a href="learn.html">Learn</a><a href="practise.html">Practise</a><a href="library.html">Library</a><a href="calculators.html">Calculators</a><a href="about.html">About</a><a href="contact.html">Contact</a>
+    </nav>
+    <div class="hctl">
+      <select id="cur" aria-label="Currency"></select><a class="acct" href="account.html" aria-label="Account" title="Account"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg></a><button id="theme" aria-label="Toggle dark mode" title="Switch to dark mode"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button><button class="mobile-menu" id="menubtn">☰ Tools</button>
+    </div>
+  </div>
+</header>
+<main>
+  <section class="tool-hero">
+    <div class="container">
+      <div class="crumb"><a href="index.html">Phademy</a> / <a href="physics.html">Physics</a></div>
+      <h1 id="tool-title">Thermodynamics Calculator</h1>
+      <p id="tool-desc">Solve first-law, gas-process, heat-engine and entropy problems, with a P-V graph.</p>
+    </div>
+  </section>
+  <section class="container tool-layout">
+    <div class="panel">
+      <h2>Calculate</h2>
+      <form id="tool-form" class="fields"></form>
+    </div>
+    <aside class="panel side">
+      <h3>Quick guide</h3>
+      <ul>
+        <li>Choose the type of problem.</li>
+        <li>Enter the values you know (temperatures in kelvin or degrees Celsius as shown).</li>
+        <li>Read the result, the graph and the workings.</li>
+      </ul>
+    </aside>
+  </section>
+  <div class="ad-slot" data-slot="below-tool"></div>
+  <section class="container content-section" aria-labelledby="thermodynamics-calculator-guide">
+    <h2 id="thermodynamics-calculator-guide">Energy, heat and work in one calculator</h2>
+    <p>Thermodynamics describes how energy moves between a system and its surroundings as heat and work. This calculator covers four topics: the first law, the four basic processes of an ideal gas (with a pressure-volume graph), heat engines, refrigerators and heat pumps, and entropy. If you only need Q = mcΔT or latent heat, use the Heat Calculator; this one starts where that one stops.</p>
+    <h2>The first law</h2>
+    <p class="formula">ΔU = Q − W</p>
+    <p>The change in internal energy equals the heat added to the system minus the work the system does. Heat is positive when it flows in, and work is positive when the system pushes outward on its surroundings, as when a gas expands. This is the sign convention used in most physics courses; some chemistry texts define work as done <em>on</em> the system, which flips the sign of W. If you enter any two of ΔU, Q and W, the calculator finds the third and explains what each sign means.</p>
+    <div class="example">
+      <p>A gas absorbs 500 J of heat and does 200 J of work. Its internal energy rises by 500 − 200 = 300 J.</p>
+    </div>
+    <h2>The four gas processes</h2>
+    <p>For an ideal gas, choose the process, the type of gas and the starting state. The calculator finds the final state, the work, the heat and the change in internal energy, and draws the process on a pressure-volume graph, where the area under the curve is the work done.</p>
+    <ul>
+      <li><strong>Isothermal</strong> (constant temperature): ΔU = 0, so all the heat becomes work. W = nRT ln(V₂ ÷ V₁).</li>
+      <li><strong>Isobaric</strong> (constant pressure): W = PΔV, ΔU = nCvΔT and Q = nCpΔT.</li>
+      <li><strong>Adiabatic</strong> (no heat flow): Q = 0, so W = −ΔU. The gas cools as it expands: T₂ = T₁ (V₁ ÷ V₂)^(γ − 1).</li>
+      <li><strong>Isochoric</strong> (constant volume): W = 0, so all the heat goes into internal energy.</li>
+    </ul>
+    <p>The gas type sets Cv: 3R/2 for monatomic gases such as helium, 5R/2 for diatomic gases such as nitrogen and oxygen, and 3R for polyatomic gases such as carbon dioxide.</p>
+    <div class="example">
+      <p>One mole of a monatomic gas at 300 K expands from 10 L to 20 L. Isothermally it does 1,729 J of work and its energy does not change. At constant pressure it does 2,494 J of work, its temperature doubles to 600 K, ΔU = 3,741 J and Q = 6,236 J. For a diatomic gas expanding adiabatically it cools to 227.4 K and does 1,510 J of work at the expense of its internal energy.</p>
+    </div>
+    <h2>Heat engines, refrigerators and heat pumps</h2>
+    <p class="formula">Carnot efficiency η = 1 − Tc ÷ Th COP (refrigerator) = Tc ÷ (Th − Tc)</p>
+    <p>A heat engine takes heat Qh from a hot reservoir, turns part of it into work W, and rejects the rest, Qc, to a cold reservoir. Its efficiency is W ÷ Qh. No engine can beat the Carnot efficiency set by the two temperatures (in kelvin), which the calculator gives along with the maximum work and the wasted heat. You can also enter two of Qh, Qc and W for a real engine to find its efficiency. For refrigerators and heat pumps the measure of performance is the coefficient of performance, COP: heat moved per unit of work.</p>
+    <div class="example">
+      <p>Between 600 K and 300 K the best possible efficiency is 50%, so 1,000 J of heat gives at most 500 J of work. An air conditioner holding a room at 270 K against 300 K outside has a maximum COP of 270 ÷ 30 = 9.</p>
+    </div>
+    <h2>Entropy</h2>
+    <p class="formula">ΔS = Q ÷ T ΔS = mc ln(T₂ ÷ T₁)</p>
+    <p>Entropy measures how spread out energy is. Melting at a fixed temperature gives ΔS = Q ÷ T: melting 1 kg of ice (334,000 J at 273.15 K) raises the entropy by 1,223 J/K. Heating 1 kg of water from 20 °C to 80 °C raises it by about 780 J/K. The calculator also finds the entropy change of an ideal gas and the total entropy change when heat flows from hot to cold. That total is always positive, which is the second law: 1,000 J flowing from 500 K to 300 K produces +1.33 J/K.</p>
+    <h2>Where thermodynamics is used</h2>
+    <p>Power stations, car engines and jet turbines are all heat engines, and their designers use efficiency limits like the Carnot value to see how much improvement is possible. Refrigerators, air conditioners and heat pumps are rated by their COP. Chemists use entropy to decide whether reactions can happen by themselves, and meteorologists use adiabatic cooling to explain why rising air forms clouds. Anyone who has felt a bicycle pump warm up while pumping has felt adiabatic compression.</p>
+    <h2>Which process am I looking at?</h2>
+    <p>Ask what stays fixed. If the gas is in a rigid container, the volume is constant (isochoric). If a piston moves freely under a constant weight, the pressure is constant (isobaric). If the gas is in thermal contact with a large bath and changes slowly, the temperature is constant (isothermal). If the container is insulated or the change is very fast, no heat flows (adiabatic).</p>
+    <h2>How to use the calculator</h2>
+    <p>Pick the type of problem and fill in the boxes. Temperatures can be in kelvin or degrees Celsius; the calculator converts for you. Gas volumes are in litres. Gas processes also draw an energy balance chart of Q, W and ΔU.</p>
+    <h2>Common mistakes</h2>
+    <ul>
+      <li><strong>Using Celsius in gas or Carnot formulas.</strong> Temperatures must be in kelvin; the unit selector handles this.</li>
+      <li><strong>Mixing up the sign of work.</strong> Here W is work done <em>by</em> the gas.</li>
+      <li><strong>Forgetting that ΔU depends only on temperature change</strong> for an ideal gas, whatever the process.</li>
+      <li><strong>Expecting an engine to reach 100% efficiency.</strong> That would need a cold reservoir at absolute zero.</li>
+    </ul>
+    <h2>Practice questions</h2>
+    <ul>
+      <li>A gas is compressed, so 400 J of work is done on it, while it loses 150 J of heat. What is ΔU? <em>W = −400 J, Q = −150 J, so ΔU = −150 − (−400) = +250 J.</em></li>
+      <li>What is the maximum efficiency of an engine running between 500 K and 300 K? <em>Answer: 40%.</em></li>
+    </ul>
+    <h2>Frequently asked questions</h2>
+    <h3>Why is no heat exchanged in an adiabatic process?</h3>
+    <p>Either the system is insulated, or the process is so fast that heat has no time to flow, as when air is compressed in a bicycle pump.</p>
+    <h3>What does the area under the P-V curve mean?</h3>
+    <p>It is the work done by the gas as it expands, or the work done on it if it is compressed.</p>
+    <h3>Can entropy ever decrease?</h3>
+    <p>Locally, yes: a refrigerator lowers the entropy of its contents. But the total entropy of the system and its surroundings never decreases in a natural process.</p>
+    <div class="ad-slot" data-slot="content"></div>
+    <!--ph-platform-->
+    <h2 style="margin-top:42px">Keep learning on Phademy</h2>
+    <div class="related"><a class="card" href="learn/chemistry/chapter-19-energy-changes-in-chemical-reactions.html">
+  <div class="icon">§</div>
+  <h3>Lesson: Energy Changes in Chemical Reactions</h3>
+  <p>Chemistry · SS2. Read the full chapter with worked examples.</p>
+  <span class="arrow">Open →</span>
+</a><a class="card" href="practise.html">
+  <div class="icon">✓</div>
+  <h3>Practise with CBT</h3>
+  <p>Timed practice with marking, results and step-by-step solutions.</p>
+  <span class="arrow">Open →</span>
+</a><a class="card" href="library.html">
+  <div class="icon">▤</div>
+  <h3>Academic Library</h3>
+  <p>Read textbooks online, organised by class and subject.</p>
+  <span class="arrow">Open →</span>
+</a></div>
+    <!--/ph-platform-->
+    <h2 style="margin-top:42px">Related tools</h2>
+    <div class="related"><a class="card" href="heat-calculator.html">
+  <div class="icon">°C</div>
+  <h3>Specific Heat Capacity Calculator</h3>
+  <p>Calculate heat energy, specific heat capacity and latent heat.</p>
+  <span class="arrow">Open tool →</span>
+</a><a class="card" href="gas-laws-calculator.html">
+  <div class="icon">PV</div>
+  <h3>Gas Laws Calculator</h3>
+  <p>Ideal gas law, Boyle's, Charles's, Gay-Lussac's, combined, Dalton's, Graham's laws and gas density.</p>
+  <span class="arrow">Open tool →</span>
+</a><a class="card" href="work-energy-power-calculator.html">
+  <div class="icon">J</div>
+  <h3>Work, Energy and Power Calculator</h3>
+  <p>Calculate work, power, kinetic energy and potential energy.</p>
+  <span class="arrow">Open tool →</span>
+</a></div>
+    <p class="note">Last updated November 2026. Results depend on the values and assumptions entered. Calculations run in your browser; your entries are not sent automatically to Phademy.</p>
+  </section>
+</main>
+<footer class="footer">
+  <div class="container footer-inner">
+    <div>
+      © 2026 Phademy. Learn. Practise. Prepare. Progress.
+    </div>
+    <div class="footer-links">
+      <a href="learn.html">Learn</a><a href="practise.html">Practise</a><a href="library.html">Library</a><a href="planner.html">Planner</a><a href="calculators.html">All calculators</a><a href="mathematics.html">Mathematics</a><a href="physics.html">Physics</a><a href="chemistry.html">Chemistry</a><a href="about.html">About</a><a href="contact.html">Contact</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a>
+    </div>
+  </div>
+  <!--ph-disc-->
+  <div class="container">
+    <p class="disc">
+      Disclaimer: Phademy is an independent educational platform. We are not affiliated with, endorsed, or sponsored by JAMB, WAEC, NECO, or any official examination body. All practice materials are provided strictly for study and revision purposes.
+    </p>
+  </div>
+  <!--/ph-disc-->
+</footer>
+<script src="phademy.js?v=a8f42e08" defer></script>
+</body>
+</html>
