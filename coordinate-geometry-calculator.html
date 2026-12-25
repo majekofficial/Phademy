@@ -1,2 +1,194 @@
-<!doctype html><html lang="en"><head><script data-ti>try{var t=localStorage.getItem("theme")||(matchMedia("(prefers-color-scheme:dark)").matches?"dark":"light");document.documentElement.setAttribute("data-theme",t)}catch(e){}</script><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Coordinate Geometry Calculator: Circles, Triangles, Lines</title><meta name="description" content="Solve coordinate geometry problems: circle equations, triangle centres and area, dividing a line in a ratio, polygon area, and distance from a point to a line."><meta name="robots" content="index,follow"><meta name="theme-color" content="#134955"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700;900&display=swap"><link rel="stylesheet" href="phademy.css?v=9e54fbc4"><link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="phademy-icon-192.png?v=2"><link rel="apple-touch-icon" href="phademy-icon-192.png?v=2"><link rel="canonical" href="https://www.phademy.com/coordinate-geometry-calculator.html"><meta property="og:site_name" content="Phademy"><meta property="og:type" content="website"><meta property="og:title" content="Coordinate Geometry Calculator: Circles, Triangles, Lines"><meta property="og:description" content="Solve coordinate geometry problems: circle equations, triangle centres and area, dividing a line in a ratio, polygon area, and distance from a point to a line."><meta property="og:url" content="https://www.phademy.com/coordinate-geometry-calculator.html"><meta property="og:image" content="https://www.phademy.com/phademy-og.png?v=2"><meta name="twitter:card" content="summary_large_image"><script type="application/ld+json" data-gen>{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Phademy", "item": "https://www.phademy.com/"}, {"@type": "ListItem", "position": 2, "name": "Mathematics", "item": "https://www.phademy.com/mathematics.html"}, {"@type": "ListItem", "position": 3, "name": "Coordinate Geometry Calculator", "item": "https://www.phademy.com/coordinate-geometry-calculator.html"}]}</script></head><body data-slug="coordinate-geometry-calculator"><header class="site-header"><div class="container nav"><a class="brand" href="index.html"><img class="logo" src="phademy-logo.png?v=2" alt="" width="32" height="32"><span class="wordmark">phademy</span></a><nav class="nav-links"><a href="index.html">Home</a><a href="learn.html">Learn</a><a href="practise.html">Practise</a><a href="library.html">Library</a><a href="calculators.html">Calculators</a><a href="about.html">About</a><a href="contact.html">Contact</a></nav><div class="hctl"><select id="cur" aria-label="Currency"></select><a class="acct" href="account.html" aria-label="Account" title="Account"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg></a><button id="theme" aria-label="Toggle dark mode" title="Switch to dark mode"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button><button class="mobile-menu" id="menubtn">☰ Tools</button></div></div></header><main><section class="tool-hero"><div class="container"><div class="crumb"><a href="index.html">Phademy</a> / <a href="mathematics.html">Mathematics</a></div><h1 id="tool-title">Coordinate Geometry Calculator</h1><p id="tool-desc">Work with points, lines, circles and shapes on the coordinate plane, with a graph for every answer.</p></div></section><section class="container tool-layout"><div class="panel"><h2>Calculate</h2><form id="tool-form" class="fields"></form></div><aside class="panel side"><h3>Quick guide</h3><ul><li>Choose the type of problem.</li><li>Enter your points or equation coefficients.</li><li>Check the graph and the step-by-step working.</li></ul></aside></section><div class="ad-slot" data-slot="below-tool"></div><section class="container content-section" aria-labelledby="coordinate-geometry-calculator-guide"><h2 id="coordinate-geometry-calculator-guide">Geometry on the coordinate plane</h2><p>Coordinate geometry turns shapes into numbers. A point becomes an (x, y) pair, a line becomes an equation, and questions about distance, area and intersection become algebra. This calculator covers the problems that go beyond the basic slope, distance and midpoint of two points (which the Slope Calculator already handles): circles, triangles, dividing a line in a ratio, the distance from a point to a line, and the area of any polygon. Every answer is drawn on a graph.</p><h2>What you can solve</h2><ul><li><strong>Circles:</strong> equation from a centre and radius, from the general form, from three points, or from the ends of a diameter. You can also test a line against a circle to see whether it cuts, touches or misses it.</li><li><strong>Triangle from three points:</strong> side lengths, perimeter, area, angles, type, centroid, circumcentre, incentre and orthocentre.</li><li><strong>Dividing a line segment:</strong> the point that splits a segment in the ratio m : n, inside it or outside it.</li><li><strong>Point and line:</strong> the distance from a point to a line, the closest point, the mirror image, and the parallel and perpendicular lines through the point.</li><li><strong>Polygon area:</strong> the area, perimeter and centroid from a list of corners.</li></ul><h2>Key formulas</h2><p class="formula">Circle: (x − h)² + (y − k)² = r²</p><p class="formula">General form: x² + y² + Dx + Ey + F = 0, centre (−D/2, −E/2), r² = D²/4 + E²/4 − F</p><p class="formula">Section formula: P = ((n·x₁ + m·x₂) ÷ (m + n), (n·y₁ + m·y₂) ÷ (m + n))</p><p class="formula">Distance from (x₀, y₀) to ax + by + c = 0: |ax₀ + by₀ + c| ÷ √(a² + b²)</p><p class="formula">Shoelace area = ½ |Σ (xᵢ·yᵢ₊₁ − xᵢ₊₁·yᵢ)|</p><h2>Worked examples</h2><h3>Circle from three points</h3><div class="example"><p>The points (0, 5), (5, 0) and (0, −5) lie on a circle. The centre is the point equally far from all three, which is (0, 0), and the radius is 5. The equation is x² + y² = 25.</p></div><h3>Does a line meet a circle?</h3><div class="example"><p>Take the circle x² + y² = 25 and the line x + y − 1 = 0. The distance from the centre to the line is 1 ÷ √2 = 0.7071, which is less than the radius 5, so the line cuts the circle twice, at (−3, 4) and (4, −3). The chord between them has length 2 × √(25 − 0.5) = 9.899. If the distance had equalled the radius, the line would be a tangent; if larger, it would miss the circle.</p></div><h3>Dividing a segment</h3><div class="example"><p>The point that divides the segment from (1, 2) to (9, 10) in the ratio 3 : 1 is ((1 × 1 + 3 × 9) ÷ 4, (1 × 2 + 3 × 10) ÷ 4) = (7, 8). An external division in the same ratio uses ((3 × 9 − 1 × 1) ÷ 2, (3 × 10 − 1 × 2) ÷ 2) = (13, 14).</p></div><h3>Triangle from its corners</h3><div class="example"><p>For the corners (0, 0), (6, 0) and (2, 5) the area is 15, the sides are 6, 6.403 and 5.385, and the centroid (the average of the corners) is (2.667, 1.667). The circumcentre, equally distant from all three corners, is (3, 1.7) with circumradius 3.448.</p></div><h3>Distance from a point to a line</h3><div class="example"><p>The distance from (3, 4) to the line 3x + 4y − 5 = 0 is |9 + 16 − 5| ÷ 5 = 4. The closest point on the line is (0.6, 0.8). The parallel line through (3, 4) is 3x + 4y − 25 = 0, and the perpendicular line is 4x − 3y = 0.</p></div><h2>Triangle centres in plain words</h2><ul><li><strong>Centroid:</strong> the balance point, where the three medians meet.</li><li><strong>Circumcentre:</strong> the centre of the circle through all three corners.</li><li><strong>Incentre:</strong> the centre of the largest circle that fits inside the triangle.</li><li><strong>Orthocentre:</strong> where the three altitudes meet. It always lies on the same straight line as the centroid and circumcentre.</li></ul><h2>Common mistakes</h2><ul><li><strong>Sign errors in circle equations.</strong> A centre at (2, −3) gives (x − 2)² + (y + 3)², so the sign inside the bracket is the opposite of the coordinate.</li><li><strong>Forgetting to take the square root</strong> when finding the radius from r².</li><li><strong>Listing polygon corners out of order.</strong> The shoelace formula needs the corners in order around the shape. If the sides cross, the calculator warns you.</li><li><strong>Mixing up the ratio.</strong> In this calculator m is the part from point 1 to P and n is the part from P to point 2.</li><li><strong>Writing a line with the wrong constant.</strong> For ax + by + c = 0, move every term to one side first.</li></ul><h2>How to use the calculator</h2><p>Pick the type of problem from the first menu, then fill in the boxes that appear. For circles, a second menu asks what you know: centre and radius, the general form, three points, the ends of a diameter, or a line to test against the circle. Numbers can be whole numbers, decimals or fractions. As soon as every box is filled, the result cards, a graph and the step-by-step working appear. The graph uses equal scales on both axes, so circles look like circles and right angles look like right angles.</p><h2>Where coordinate geometry is used</h2><p>Computer graphics and games use it to place objects, detect collisions and draw circles. Surveyors and map makers use the shoelace formula to find the area of a plot from its corner coordinates. Engineers use the distance from a point to a line to check clearances, and robotics relies on circle and line intersections for path planning.</p><h2>Practice questions</h2><ul><li>Find the equation of the circle with diameter ends (1, 2) and (7, 10). <em>Answer: (x − 4)² + (y − 6)² = 25.</em></li><li>What are the centre and radius of x² + y² − 4x + 6y − 12 = 0? <em>Answer: centre (2, −3), radius 5.</em></li><li>Find the area of the polygon with corners (1, 1), (5, 1), (5, 4) and (1, 4). <em>Answer: 12.</em></li></ul><h2>Frequently asked questions</h2><h3>How do I turn a circle equation into the general form?</h3><p>Expand the brackets and move everything to one side. For (x − 2)² + (y + 3)² = 25 you get x² + y² − 4x + 6y − 12 = 0. The calculator shows both forms.</p><h3>What does it mean when the radius squared is negative?</h3><p>Then no real circle exists. If r² is exactly 0 the equation describes a single point.</p><h3>How do I find where two lines cross?</h3><p>Solve the two equations together. The Simultaneous Equations Calculator does this step by step.</p><h3>Why does the shoelace formula work?</h3><p>Each term x·y′ − x′·y is twice the signed area of a triangle formed by the origin and one side of the polygon. Adding them around the shape cancels everything outside the polygon, and the absolute value removes the direction.</p>
-<div class="ad-slot" data-slot="content"></div><!--ph-platform--><h2 style="margin-top:42px">Keep learning on Phademy</h2><div class="related"><a class="card" href="learn.html"><div class="icon">§</div><h3>Lessons on Phademy</h3><p>Read Chemistry, English Language and Biology lessons for SS1 to SS3.</p><span class="arrow">Open →</span></a><a class="card" href="practise.html"><div class="icon">✓</div><h3>Practise with CBT</h3><p>Timed practice with marking, results and step-by-step solutions.</p><span class="arrow">Open →</span></a><a class="card" href="library.html"><div class="icon">▤</div><h3>Academic Library</h3><p>Read textbooks online, organised by class and subject.</p><span class="arrow">Open →</span></a></div><!--/ph-platform--><h2 style="margin-top:42px">Related tools</h2><div class="related"><a class="card" href="slope-calculator.html"><div class="icon">∠</div><h3>Slope Calculator</h3><p>Find the gradient and equation of a line from two points.</p><span class="arrow">Open tool →</span></a><a class="card" href="trigonometry-calculator.html"><div class="icon">sin</div><h3>Trigonometry Calculator</h3><p>Solve right-angled and general triangles, find sin, cos and tan, and use inverse trig.</p><span class="arrow">Open tool →</span></a><a class="card" href="area-calculator.html"><div class="icon">▭</div><h3>Area Calculator</h3><p>Calculate area for 11 common shapes using your preferred length unit.</p><span class="arrow">Open tool →</span></a></div><p class="note">Last updated November 2026. Results depend on the values and assumptions entered. Calculations run in your browser; your entries are not sent automatically to Phademy.</p></section></main><footer class="footer"><div class="container footer-inner"><div>© 2026 Phademy. Simple tools for everyday decisions.</div><div class="footer-links"><a href="learn.html">Learn</a><a href="practise.html">Practise</a><a href="library.html">Library</a><a href="planner.html">Planner</a><a href="calculators.html">All calculators</a><a href="mathematics.html">Mathematics</a><a href="physics.html">Physics</a><a href="chemistry.html">Chemistry</a><a href="about.html">About</a><a href="contact.html">Contact</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></div></div><!--ph-disc--><div class="container"><p class="disc">Disclaimer: Phademy is an independent educational platform. We are not affiliated with, endorsed, or sponsored by JAMB, WAEC, NECO, or any official examination body. All practice materials are provided strictly for study and revision purposes.</p></div><!--/ph-disc--></footer><script src="phademy.js?v=a8f42e08" defer></script></body></html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <script data-ti>try{var t=localStorage.getItem("theme")||(matchMedia("(prefers-color-scheme:dark)").matches?"dark":"light");document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Coordinate Geometry Calculator: Circles, Triangles, Lines</title>
+  <meta name="description" content="Solve coordinate geometry problems: circle equations, triangle centres and area, dividing a line in a ratio, polygon area, and distance from a point to a line.">
+  <meta name="robots" content="index,follow">
+  <meta name="theme-color" content="#134955">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700;900&display=swap">
+  <link rel="stylesheet" href="phademy.css?v=foundation1">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="phademy-icon-192.png?v=2">
+  <link rel="apple-touch-icon" href="phademy-icon-192.png?v=2">
+  <link rel="canonical" href="https://www.phademy.com/coordinate-geometry-calculator.html">
+  <meta property="og:site_name" content="Phademy">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Coordinate Geometry Calculator: Circles, Triangles, Lines">
+  <meta property="og:description" content="Solve coordinate geometry problems: circle equations, triangle centres and area, dividing a line in a ratio, polygon area, and distance from a point to a line.">
+  <meta property="og:url" content="https://www.phademy.com/coordinate-geometry-calculator.html">
+  <meta property="og:image" content="https://www.phademy.com/phademy-og.png?v=2">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json" data-gen>{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Phademy", "item": "https://www.phademy.com/"}, {"@type": "ListItem", "position": 2, "name": "Mathematics", "item": "https://www.phademy.com/mathematics.html"}, {"@type": "ListItem", "position": 3, "name": "Coordinate Geometry Calculator", "item": "https://www.phademy.com/coordinate-geometry-calculator.html"}]}</script>
+</head>
+<body data-slug="coordinate-geometry-calculator">
+<header class="site-header">
+  <div class="container nav">
+    <a class="brand" href="index.html"><img class="logo" src="phademy-logo.png?v=2" alt="" width="32" height="32"><span class="wordmark">phademy</span></a>
+    <nav class="nav-links">
+      <a href="index.html">Home</a><a href="learn.html">Learn</a><a href="practise.html">Practise</a><a href="library.html">Library</a><a href="calculators.html">Calculators</a><a href="about.html">About</a><a href="contact.html">Contact</a>
+    </nav>
+    <div class="hctl">
+      <select id="cur" aria-label="Currency"></select><a class="acct" href="account.html" aria-label="Account" title="Account"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg></a><button id="theme" aria-label="Toggle dark mode" title="Switch to dark mode"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button><button class="mobile-menu" id="menubtn">☰ Tools</button>
+    </div>
+  </div>
+</header>
+<main>
+  <section class="tool-hero">
+    <div class="container">
+      <div class="crumb"><a href="index.html">Phademy</a> / <a href="mathematics.html">Mathematics</a></div>
+      <h1 id="tool-title">Coordinate Geometry Calculator</h1>
+      <p id="tool-desc">Work with points, lines, circles and shapes on the coordinate plane, with a graph for every answer.</p>
+    </div>
+  </section>
+  <section class="container tool-layout">
+    <div class="panel">
+      <h2>Calculate</h2>
+      <form id="tool-form" class="fields"></form>
+    </div>
+    <aside class="panel side">
+      <h3>Quick guide</h3>
+      <ul>
+        <li>Choose the type of problem.</li>
+        <li>Enter your points or equation coefficients.</li>
+        <li>Check the graph and the step-by-step working.</li>
+      </ul>
+    </aside>
+  </section>
+  <div class="ad-slot" data-slot="below-tool"></div>
+  <section class="container content-section" aria-labelledby="coordinate-geometry-calculator-guide">
+    <h2 id="coordinate-geometry-calculator-guide">Geometry on the coordinate plane</h2>
+    <p>Coordinate geometry turns shapes into numbers. A point becomes an (x, y) pair, a line becomes an equation, and questions about distance, area and intersection become algebra. This calculator covers the problems that go beyond the basic slope, distance and midpoint of two points (which the Slope Calculator already handles): circles, triangles, dividing a line in a ratio, the distance from a point to a line, and the area of any polygon. Every answer is drawn on a graph.</p>
+    <h2>What you can solve</h2>
+    <ul>
+      <li><strong>Circles:</strong> equation from a centre and radius, from the general form, from three points, or from the ends of a diameter. You can also test a line against a circle to see whether it cuts, touches or misses it.</li>
+      <li><strong>Triangle from three points:</strong> side lengths, perimeter, area, angles, type, centroid, circumcentre, incentre and orthocentre.</li>
+      <li><strong>Dividing a line segment:</strong> the point that splits a segment in the ratio m : n, inside it or outside it.</li>
+      <li><strong>Point and line:</strong> the distance from a point to a line, the closest point, the mirror image, and the parallel and perpendicular lines through the point.</li>
+      <li><strong>Polygon area:</strong> the area, perimeter and centroid from a list of corners.</li>
+    </ul>
+    <h2>Key formulas</h2>
+    <p class="formula">Circle: (x − h)² + (y − k)² = r²</p>
+    <p class="formula">General form: x² + y² + Dx + Ey + F = 0, centre (−D/2, −E/2), r² = D²/4 + E²/4 − F</p>
+    <p class="formula">Section formula: P = ((n·x₁ + m·x₂) ÷ (m + n), (n·y₁ + m·y₂) ÷ (m + n))</p>
+    <p class="formula">Distance from (x₀, y₀) to ax + by + c = 0: |ax₀ + by₀ + c| ÷ √(a² + b²)</p>
+    <p class="formula">Shoelace area = ½ |Σ (xᵢ·yᵢ₊₁ − xᵢ₊₁·yᵢ)|</p>
+    <h2>Worked examples</h2>
+    <h3>Circle from three points</h3>
+    <div class="example">
+      <p>The points (0, 5), (5, 0) and (0, −5) lie on a circle. The centre is the point equally far from all three, which is (0, 0), and the radius is 5. The equation is x² + y² = 25.</p>
+    </div>
+    <h3>Does a line meet a circle?</h3>
+    <div class="example">
+      <p>Take the circle x² + y² = 25 and the line x + y − 1 = 0. The distance from the centre to the line is 1 ÷ √2 = 0.7071, which is less than the radius 5, so the line cuts the circle twice, at (−3, 4) and (4, −3). The chord between them has length 2 × √(25 − 0.5) = 9.899. If the distance had equalled the radius, the line would be a tangent; if larger, it would miss the circle.</p>
+    </div>
+    <h3>Dividing a segment</h3>
+    <div class="example">
+      <p>The point that divides the segment from (1, 2) to (9, 10) in the ratio 3 : 1 is ((1 × 1 + 3 × 9) ÷ 4, (1 × 2 + 3 × 10) ÷ 4) = (7, 8). An external division in the same ratio uses ((3 × 9 − 1 × 1) ÷ 2, (3 × 10 − 1 × 2) ÷ 2) = (13, 14).</p>
+    </div>
+    <h3>Triangle from its corners</h3>
+    <div class="example">
+      <p>For the corners (0, 0), (6, 0) and (2, 5) the area is 15, the sides are 6, 6.403 and 5.385, and the centroid (the average of the corners) is (2.667, 1.667). The circumcentre, equally distant from all three corners, is (3, 1.7) with circumradius 3.448.</p>
+    </div>
+    <h3>Distance from a point to a line</h3>
+    <div class="example">
+      <p>The distance from (3, 4) to the line 3x + 4y − 5 = 0 is |9 + 16 − 5| ÷ 5 = 4. The closest point on the line is (0.6, 0.8). The parallel line through (3, 4) is 3x + 4y − 25 = 0, and the perpendicular line is 4x − 3y = 0.</p>
+    </div>
+    <h2>Triangle centres in plain words</h2>
+    <ul>
+      <li><strong>Centroid:</strong> the balance point, where the three medians meet.</li>
+      <li><strong>Circumcentre:</strong> the centre of the circle through all three corners.</li>
+      <li><strong>Incentre:</strong> the centre of the largest circle that fits inside the triangle.</li>
+      <li><strong>Orthocentre:</strong> where the three altitudes meet. It always lies on the same straight line as the centroid and circumcentre.</li>
+    </ul>
+    <h2>Common mistakes</h2>
+    <ul>
+      <li><strong>Sign errors in circle equations.</strong> A centre at (2, −3) gives (x − 2)² + (y + 3)², so the sign inside the bracket is the opposite of the coordinate.</li>
+      <li><strong>Forgetting to take the square root</strong> when finding the radius from r².</li>
+      <li><strong>Listing polygon corners out of order.</strong> The shoelace formula needs the corners in order around the shape. If the sides cross, the calculator warns you.</li>
+      <li><strong>Mixing up the ratio.</strong> In this calculator m is the part from point 1 to P and n is the part from P to point 2.</li>
+      <li><strong>Writing a line with the wrong constant.</strong> For ax + by + c = 0, move every term to one side first.</li>
+    </ul>
+    <h2>How to use the calculator</h2>
+    <p>Pick the type of problem from the first menu, then fill in the boxes that appear. For circles, a second menu asks what you know: centre and radius, the general form, three points, the ends of a diameter, or a line to test against the circle. Numbers can be whole numbers, decimals or fractions. As soon as every box is filled, the result cards, a graph and the step-by-step working appear. The graph uses equal scales on both axes, so circles look like circles and right angles look like right angles.</p>
+    <h2>Where coordinate geometry is used</h2>
+    <p>Computer graphics and games use it to place objects, detect collisions and draw circles. Surveyors and map makers use the shoelace formula to find the area of a plot from its corner coordinates. Engineers use the distance from a point to a line to check clearances, and robotics relies on circle and line intersections for path planning.</p>
+    <h2>Practice questions</h2>
+    <ul>
+      <li>Find the equation of the circle with diameter ends (1, 2) and (7, 10). <em>Answer: (x − 4)² + (y − 6)² = 25.</em></li>
+      <li>What are the centre and radius of x² + y² − 4x + 6y − 12 = 0? <em>Answer: centre (2, −3), radius 5.</em></li>
+      <li>Find the area of the polygon with corners (1, 1), (5, 1), (5, 4) and (1, 4). <em>Answer: 12.</em></li>
+    </ul>
+    <h2>Frequently asked questions</h2>
+    <h3>How do I turn a circle equation into the general form?</h3>
+    <p>Expand the brackets and move everything to one side. For (x − 2)² + (y + 3)² = 25 you get x² + y² − 4x + 6y − 12 = 0. The calculator shows both forms.</p>
+    <h3>What does it mean when the radius squared is negative?</h3>
+    <p>Then no real circle exists. If r² is exactly 0 the equation describes a single point.</p>
+    <h3>How do I find where two lines cross?</h3>
+    <p>Solve the two equations together. The Simultaneous Equations Calculator does this step by step.</p>
+    <h3>Why does the shoelace formula work?</h3>
+    <p>Each term x·y′ − x′·y is twice the signed area of a triangle formed by the origin and one side of the polygon. Adding them around the shape cancels everything outside the polygon, and the absolute value removes the direction.</p>
+    <div class="ad-slot" data-slot="content"></div>
+    <!--ph-platform-->
+    <h2 style="margin-top:42px">Keep learning on Phademy</h2>
+    <div class="related"><a class="card" href="learn.html">
+  <div class="icon">§</div>
+  <h3>Lessons on Phademy</h3>
+  <p>Read Chemistry, English Language, Biology, Mathematics and Physics lessons for SS1 to SS3.</p>
+  <span class="arrow">Open →</span>
+</a><a class="card" href="practise.html">
+  <div class="icon">✓</div>
+  <h3>Practise with CBT</h3>
+  <p>Timed practice with marking, results and step-by-step solutions.</p>
+  <span class="arrow">Open →</span>
+</a><a class="card" href="library.html">
+  <div class="icon">▤</div>
+  <h3>Academic Library</h3>
+  <p>Read textbooks online, organised by class and subject.</p>
+  <span class="arrow">Open →</span>
+</a></div>
+    <!--/ph-platform-->
+    <h2 style="margin-top:42px">Related tools</h2>
+    <div class="related"><a class="card" href="slope-calculator.html">
+  <div class="icon">∠</div>
+  <h3>Slope Calculator</h3>
+  <p>Find the gradient and equation of a line from two points.</p>
+  <span class="arrow">Open tool →</span>
+</a><a class="card" href="trigonometry-calculator.html">
+  <div class="icon">sin</div>
+  <h3>Trigonometry Calculator</h3>
+  <p>Solve right-angled and general triangles, find sin, cos and tan, and use inverse trig.</p>
+  <span class="arrow">Open tool →</span>
+</a><a class="card" href="area-calculator.html">
+  <div class="icon">▭</div>
+  <h3>Area Calculator</h3>
+  <p>Calculate area for 11 common shapes using your preferred length unit.</p>
+  <span class="arrow">Open tool →</span>
+</a></div>
+    <p class="note">Last updated November 2026. Results depend on the values and assumptions entered. Calculations run in your browser; your entries are not sent automatically to Phademy.</p>
+  </section>
+</main>
+<footer class="footer">
+  <div class="container footer-inner">
+    <div>
+      © 2026 Phademy. Learn. Practise. Prepare. Progress.
+    </div>
+    <div class="footer-links">
+      <a href="learn.html">Learn</a><a href="practise.html">Practise</a><a href="library.html">Library</a><a href="planner.html">Planner</a><a href="calculators.html">All calculators</a><a href="mathematics.html">Mathematics</a><a href="physics.html">Physics</a><a href="chemistry.html">Chemistry</a><a href="about.html">About</a><a href="contact.html">Contact</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a>
+    </div>
+  </div>
+  <!--ph-disc-->
+  <div class="container">
+    <p class="disc">
+      Disclaimer: Phademy is an independent educational platform. We are not affiliated with, endorsed, or sponsored by JAMB, WAEC, NECO, or any official examination body. All practice materials are provided strictly for study and revision purposes.
+    </p>
+  </div>
+  <!--/ph-disc-->
+</footer>
+<script src="phademy.js?v=a8f42e08" defer></script>
+</body>
+</html>

@@ -1,0 +1,288 @@
+<!--phademy
+{
+ "output": "learn/physics/topic-40-basic-electronics.html",
+ "nav": "learn",
+ "scripts": [
+  "consent.js?v=b6",
+  "platform.js?v=b6"
+ ],
+ "title": "Basic Electronics: Physics SS3 Notes | Phademy",
+ "description": "Basic electronics: intrinsic and extrinsic semiconductors, n-type and p-type materials, the p-n junction diode, half-wave and full-wave rectification, transistors as amplifiers and switches, and AND, OR, NOT, NAND and NOR logic gates with truth tables.",
+ "canonical": "https://www.phademy.com/learn/physics/topic-40-basic-electronics.html",
+ "robots": "index,follow"
+}
+-->
+<!--extra-head-->
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "LearningResource", "name": "Basic Electronics", "description": "Basic electronics: intrinsic and extrinsic semiconductors, n-type and p-type materials, the p-n junction diode, half-wave and full-wave rectification, transistors as amplifiers and switches, and AND, OR, NOT, NAND and NOR logic gates with truth tables.", "url": "https://www.phademy.com/learn/physics/topic-40-basic-electronics.html", "inLanguage": "en", "educationalLevel": "Senior Secondary School SS3", "about": "Physics", "isPartOf": {"@type": "Course", "name": "Physics by topic", "url": "https://www.phademy.com/learn/physics/", "provider": {"@type": "Organization", "name": "Progress Hub Academy (Phademy)", "url": "https://www.phademy.com/"}}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.phademy.com/"}, {"@type": "ListItem", "position": 2, "name": "Learn", "item": "https://www.phademy.com/learn.html"}, {"@type": "ListItem", "position": 3, "name": "Physics", "item": "https://www.phademy.com/learn/physics/"}, {"@type": "ListItem", "position": 4, "name": "Basic Electronics", "item": "https://www.phademy.com/learn/physics/topic-40-basic-electronics.html"}]}]}</script>
+<!--/extra-head-->
+{{> platform-head}}
+<body data-page="chapter" data-u="learn/physics/topic-40-basic-electronics.html" data-t="Basic Electronics" data-s="Physics" data-c="SS3">
+{{> platform-icons}}
+<a class="skip" href="#main">Skip to content</a>
+<div id="rp"></div>
+<header class="hero slim">
+  <div class="wrap">
+{{> platform-topbar}}
+    <div class="ph">
+      <div class="crumbs"><a href="../../index.html">Home</a> / <a href="../../learn.html">Learn</a> / <a href="index.html">Physics</a> / Topic 40</div>
+      <h1>Basic Electronics</h1>
+      <p>Physics · Topic 40 · Book Three · SS3 · WAEC · NECO · UTME</p>
+    </div>
+  </div>
+</header>
+{{> platform-drawer}}
+<main id="main">
+  <div class="wrap stack pull">
+    <article class="card" style="padding:18px 16px">
+      <div class="tools"><button class="btn out" id="fdn" aria-label="Smaller text">A−</button><button class="btn out" id="fup" aria-label="Larger text">A+</button><button class="btn tl" id="markdone" aria-pressed="false">Mark as completed</button></div>
+      <details class="toc">
+        <summary>On this page (12 sections)</summary>
+        <ol>
+          <li><a href="#introduction">40.1 Introduction</a></li>
+          <li><a href="#semiconductors">40.2 Semiconductors and Intrinsic Material</a></li>
+          <li><a href="#extrinsic">40.3 Extrinsic Semiconductors: n-type and p-type</a></li>
+          <li><a href="#diode">40.4 The p-n Junction Diode</a></li>
+          <li><a href="#rectification">40.5 Rectification: Half-wave and Full-wave</a></li>
+          <li><a href="#transistor">40.6 The Transistor in Outline</a></li>
+          <li><a href="#amplifier-switch">40.7 Transistor as Amplifier and Switch</a></li>
+          <li><a href="#logic-gates">40.8 Logic Gates: AND, OR and NOT</a></li>
+          <li><a href="#nand-nor">40.9 NAND, NOR and Combinations of Gates</a></li>
+          <li><a href="#applications">40.10 Applications of Electronics</a></li>
+          <li><a href="#chapter-summary">40.11 Chapter Summary</a></li>
+          <li><a href="#key-terms">40.12 Key Terms</a></li>
+        </ol>
+      </details>
+      <div class="reader">
+        <details class="fold" id="introduction">
+          <summary><span class="fold-t">40.1 Introduction</span><span class="fold-hint">Tap to read the introduction</span><span class="fold-chev" aria-hidden="true">▾</span></summary>
+          <div class="fold-body">
+          <p>A phone charger turns alternating current from the mains into steady direct current. A radio turns a signal too weak to move a loudspeaker into sound that fills a room. A computer decides, millions of times a second, whether signals are "on" or "off". Behind all of these are the devices of <strong>basic electronics</strong>: semiconductors, diodes, transistors and logic gates. This topic covers intrinsic and extrinsic semiconductors, the p-n junction diode and rectification, the transistor as amplifier and switch, and logic gates with their truth tables.</p>
+          </div>
+        </details>
+
+        <h2 id="semiconductors">40.2 Semiconductors and Intrinsic Material</h2>
+        <p>By how easily they carry current, materials fall into three groups. In a <strong>conductor</strong> such as copper, many electrons are free to move, so resistance is low. In an <strong>insulator</strong> such as glass, electrons are held tightly to their atoms, so resistance is very high. Between them lie the <strong>semiconductors</strong>, chiefly silicon and germanium. A pure semiconductor conducts poorly, but its conductivity can be increased enormously and controlled precisely by adding tiny amounts of impurity. That controllability makes semiconductors the foundation of modern electronics.</p>
+        <p>Silicon atoms have four electrons in the outer shell. In the crystal each atom shares these with four neighbours, forming <strong>covalent bonds</strong> in a regular lattice. At absolute zero every electron is locked in a bond and the crystal is an insulator. At room temperature, thermal vibration occasionally breaks a bond. The freed electron can wander through the crystal carrying current. The empty place left in the bond is a <strong>hole</strong>: a neighbouring bound electron can jump into it, so the hole appears to move the opposite way. A hole behaves as a positive charge carrier, equal in magnitude to the electron's charge.</p>
+        <p>A pure crystal is an <strong>intrinsic semiconductor</strong>. Each freed electron leaves one hole, so numbers of free electrons and holes are equal, and both carry current. As temperature rises more bonds break, so conductivity <em>increases</em> with temperature — opposite to a metal, whose resistance rises when heated. Even so, carriers in pure silicon are few. The great step is to add impurity deliberately: <strong>doping</strong>.</p>
+
+        <h2 id="extrinsic">40.3 Extrinsic Semiconductors: n-type and p-type</h2>
+        <p>A doped semiconductor is an <strong>extrinsic semiconductor</strong>. The impurity added is minute — perhaps one atom in ten million — yet it can multiply the carriers thousands of times. There are two kinds.</p>
+        <p><strong>n-type.</strong> Add a Group V element such as phosphorus or arsenic, with five outer electrons. Four form bonds with neighbouring silicon atoms; the fifth is loosely held and soon breaks free. Each impurity atom <em>donates</em> one free electron and is called a <strong>donor</strong>. Free electrons now far outnumber holes: electrons are the <strong>majority carriers</strong>, holes the <strong>minority carriers</strong>. Because the majority carriers are negative, the material is <strong>n-type</strong>. It is still electrically neutral overall: each donor that loses an electron becomes a fixed positive ion, balancing the free electron.</p>
+        <p><strong>p-type.</strong> Add instead a Group III element such as boron or aluminium, with three outer electrons. Only three of the four surrounding bonds can be completed; the fourth is short of an electron — there is a hole, which wanders through the crystal as electrons jump into it. Each impurity <em>accepts</em> an electron and is an <strong>acceptor</strong>. Holes are the majority carriers, electrons the minority; because the majority carriers behave as positive, the material is <strong>p-type</strong>. Again it is neutral overall: each acceptor becomes a fixed negative ion balancing the mobile hole.</p>
+        <p>Neither type alone does anything remarkable. The useful behaviour begins when p-type and n-type are joined in one crystal.</p>
+
+        <h2 id="diode">40.4 The p-n Junction Diode</h2>
+        <p>Where p-type and n-type meet in a single crystal is a <strong>p-n junction</strong>. A device of one junction, with a lead to each side, is a <strong>semiconductor diode</strong>. The p-side is the <strong>anode</strong>, the n-side the <strong>cathode</strong>. Its symbol is a triangle pointing to a bar: conventional current flows easily in the direction of the triangle, hardly at all in reverse. The diode is a one-way valve for current.</p>
+        <p>With no battery connected, electrons diffuse from the n-side across the junction and holes from the p-side, recombining near it. This leaves a thin <strong>depletion layer</strong> emptied of mobile carriers, containing only fixed positive donor ions on the n-side and fixed negative acceptor ions on the p-side. The separated charge sets up a potential barrier — about 0.7 V for silicon, 0.3 V for germanium — opposing further diffusion.</p>
+        <p><strong>Forward bias</strong> — battery positive to the p-side, negative to the n-side — pushes majority carriers towards the junction, narrowing the depletion layer and lowering the barrier. Near the barrier voltage, carriers cross in large numbers and current rises steeply. A conducting silicon diode drops roughly 0.7 V across itself; the rest of the supply voltage appears across other components in series, and a resistor is usually included to limit the current.</p>
+        <p><strong>Reverse bias</strong> — positive to the n-side, negative to the p-side — pulls majority carriers away, widening the depletion layer. Almost no current flows, only a tiny <strong>leakage current</strong> carried by minority carriers, until the <strong>breakdown voltage</strong> is reached and current rises suddenly. Ordinary diodes are used well below breakdown.</p>
+        <p>Special diodes include the <strong>light-emitting diode (LED)</strong>, which gives out light when forward current causes electrons and holes to recombine at the junction, and the <strong>photodiode</strong>, where light falling on the junction creates electron-hole pairs and produces a current. The <strong>solar cell</strong> is a large-area junction turning light directly into electrical energy.</p>
+        <details class="fold">
+          <summary><span class="fold-t">Worked example 40.1</span><span class="fold-hint">Current through a diode and series resistor</span><span class="fold-chev" aria-hidden="true">▾</span></summary>
+          <div class="fold-body">
+          <p>A silicon diode in series with a 470 Ω resistor is connected across a 9.0 V battery in the forward direction. Taking the diode drop as 0.7 V, calculate (a) the current, (b) the power dissipated in the resistor.</p>
+          <div class="working">
+<span class="step">(a) Voltage across the resistor:</span>
+<span class="step cont">V<sub>R</sub> = 9.0 − 0.7</span>
+<span class="step cont ans">V<sub>R</sub> = <strong>8.3 V</strong></span>
+<span class="step cont">I = <span class="frac"><span class="num">V<sub>R</sub></span><span class="den">R</span></span></span>
+<span class="step cont">= <span class="frac"><span class="num">8.3</span><span class="den">470</span></span></span>
+<span class="step cont ans">I ≈ <strong>0.0177 A ≈ 17.7 mA</strong></span>
+<span class="step">(b) P = I<sup>2</sup>R</span>
+<span class="step cont">= (0.0177)<sup>2</sup> × 470</span>
+<span class="step cont ans">P ≈ <strong>0.147 W</strong></span>
+</div>
+          <p>Reversing the battery would reverse-bias the diode and reduce the current to the tiny leakage value — effectively zero. That contrast is the point of the diode.</p>
+          </div>
+        </details>
+        <details class="fold">
+          <summary><span class="fold-t">Worked example 40.2</span><span class="fold-hint">Choosing the series resistor for an LED</span><span class="fold-chev" aria-hidden="true">▾</span></summary>
+          <div class="fold-body">
+          <p>An LED drops 2.0 V at its normal current of 20 mA and is to run from a 5.0 V supply. Calculate (a) the series resistance required, (b) the power dissipated in it.</p>
+          <div class="working">
+<span class="step">I = 20 mA = 0.020 A</span>
+<span class="step">(a) V<sub>R</sub> = 5.0 − 2.0 = 3.0 V</span>
+<span class="step cont">R = <span class="frac"><span class="num">V<sub>R</sub></span><span class="den">I</span></span></span>
+<span class="step cont">= <span class="frac"><span class="num">3.0</span><span class="den">0.020</span></span></span>
+<span class="step cont ans">R = <strong>150 Ω</strong></span>
+<span class="step">(b) P = I<sup>2</sup>R</span>
+<span class="step cont">= (0.020)<sup>2</sup> × 150</span>
+<span class="step cont ans">P = <strong>0.060 W</strong></span>
+</div>
+          <p>Never connect an LED directly across a supply: once its forward voltage is reached, a small voltage rise gives a large current rise and destroys it.</p>
+          </div>
+        </details>
+
+        <h2 id="rectification">40.5 Rectification: Half-wave and Full-wave</h2>
+        <p>Mains electricity is alternating, reversing 50 times per second in Nigeria, but most electronic equipment needs direct current. Converting a.c. to d.c. is <strong>rectification</strong>, done by diodes. Usually a transformer first steps the voltage down and isolates the equipment from the mains.</p>
+        <p><strong>Half-wave rectification</strong> uses a single diode in series with the load. Current flows only on half-cycles when the diode is forward biased, giving pulses in one direction with gaps between them. Half the wave is wasted and the output falls to zero 50 times a second: it has large <strong>ripple</strong>.</p>
+        <p><strong>Full-wave rectification</strong> uses both half-cycles. In the <strong>centre-tapped</strong> circuit, two diodes conduct on alternate half-cycles from a centre-tapped transformer secondary, each sending current through the load in the same direction. In the <strong>bridge rectifier</strong>, four diodes are arranged so that whichever way the input swings, one pair conducts and load current keeps the same direction. The bridge needs no centre tap and is commonest. Output is a continuous series of humps, ripple frequency twice the mains frequency — 100 Hz.</p>
+        <p>A large <strong>smoothing capacitor</strong> across the load charges near each peak and discharges slowly between humps, holding the voltage up and greatly reducing ripple. A <strong>regulator</strong> can then hold the output almost constant. Transformer, rectifier, smoothing and regulator form the d.c. power supply inside almost every electronic device.</p>
+        <details class="fold">
+          <summary><span class="fold-t">Worked example 40.3</span><span class="fold-hint">Output of a full-wave bridge rectifier</span><span class="fold-chev" aria-hidden="true">▾</span></summary>
+          <div class="fold-body">
+          <p>A transformer secondary supplies 12 V r.m.s. to a bridge rectifier with silicon diodes. Estimate (a) the peak load voltage, (b) the average output before smoothing, taking the average of a full-wave rectified sine wave as 2V<sub>peak</sub>/π. Allow 0.7 V per conducting diode.</p>
+          <div class="working">
+<span class="step">(a) V<sub>peak</sub> = √2 × V<sub>r.m.s.</sub></span>
+<span class="step cont">= 1.414 × 12</span>
+<span class="step cont ans">V<sub>peak</sub> ≈ <strong>17.0 V</strong></span>
+<span class="step cont">Two diodes conduct at a time:</span>
+<span class="step cont">drops = 2 × 0.7 = 1.4 V</span>
+<span class="step cont">Peak load voltage = 17.0 − 1.4</span>
+<span class="step cont ans">≈ <strong>15.6 V</strong></span>
+<span class="step">(b) V<sub>average</sub> = <span class="frac"><span class="num">2 × 15.6</span><span class="den">π</span></span></span>
+<span class="step cont">= <span class="frac"><span class="num">31.2</span><span class="den">3.142</span></span></span>
+<span class="step cont ans">V<sub>average</sub> ≈ <strong>9.9 V</strong></span>
+</div>
+          <p>With smoothing, the output rises towards the 15.6 V peak and stays there with small ripple, instead of following the humps to zero.</p>
+          </div>
+        </details>
+
+        <h2 id="transistor">40.6 The Transistor in Outline</h2>
+        <p>The <strong>transistor</strong> (1947) replaced the bulky thermionic valve and made modern electronics possible. A <strong>bipolar junction transistor</strong> has three semiconductor layers in one crystal, with a lead to each: <strong>emitter</strong>, <strong>base</strong> and <strong>collector</strong>. In an <strong>n-p-n</strong> transistor the layers are n, p, n; in a <strong>p-n-p</strong>, p, n, p. The base is very thin and lightly doped; the emitter is heavily doped.</p>
+        <p>In normal use of an n-p-n transistor, the emitter-base junction is forward biased and the collector-base junction reverse biased. The emitter injects electrons into the thin base. A few recombine there and leave as the small <strong>base current</strong> I<sub>B</sub>; most cross the base and are swept into the collector, forming the much larger <strong>collector current</strong> I<sub>C</sub>. Hence</p>
+        <blockquote><p><strong>I<sub>E</sub> = I<sub>C</sub> + I<sub>B</sub></strong> &nbsp; and &nbsp; <strong>I<sub>C</sub> = β I<sub>B</sub></strong></p></blockquote>
+        <p>where β, the <strong>current gain</strong>, is typically 50 to 500. A small base current controls a collector current β times larger; the extra energy comes from the power supply, not from the input signal. In a <strong>field-effect transistor (FET)</strong> a gate voltage controls the current instead; MOSFETs of this type, billions on one silicon chip as an <strong>integrated circuit</strong>, build computer processors.</p>
+        <details class="fold">
+          <summary><span class="fold-t">Worked example 40.4</span><span class="fold-hint">Collector and emitter currents from current gain</span><span class="fold-chev" aria-hidden="true">▾</span></summary>
+          <div class="fold-body">
+          <p>A transistor has current gain β = 80 and base current 0.050 mA. Calculate (a) the collector current, (b) the emitter current.</p>
+          <div class="working">
+<span class="step">(a) I<sub>C</sub> = β I<sub>B</sub></span>
+<span class="step cont">= 80 × 0.050 mA</span>
+<span class="step cont ans">I<sub>C</sub> = <strong>4.0 mA</strong></span>
+<span class="step">(b) I<sub>E</sub> = I<sub>C</sub> + I<sub>B</sub></span>
+<span class="step cont">= 4.0 + 0.050</span>
+<span class="step cont ans">I<sub>E</sub> = <strong>4.05 mA</strong></span>
+</div>
+          <p>Collector and emitter currents are nearly equal, yet the small base current controls both: doubling I<sub>B</sub> doubles I<sub>C</sub>.</p>
+          </div>
+        </details>
+
+        <h2 id="amplifier-switch">40.7 Transistor as Amplifier and Switch</h2>
+        <p><strong>Amplifier.</strong> In a common-emitter amplifier the input signal is applied to the base on top of a steady bias current, and a collector resistor joins the collector to the positive supply. When the signal raises I<sub>B</sub> slightly, I<sub>C</sub> rises β times as much, the drop across the collector resistor increases, and the collector voltage falls. A small input variation thus gives a much larger output variation: the signal is <strong>amplified</strong>, though inverted. Stages in cascade build very large gains, as in a radio, where microvolts from the aerial must become volts at the loudspeaker. <strong>Voltage gain</strong> is output voltage change divided by input voltage change; 2.4 V out for 0.020 V in is a gain of 120.</p>
+        <p><strong>Switch.</strong> Driven to extremes, a transistor is a switch with no moving parts. With no base current, I<sub>C</sub> is almost zero: <strong>cut-off</strong>, switch open. With base current large enough that the collector circuit cannot supply βI<sub>B</sub>, the transistor is fully on and collector-emitter voltage falls to a fraction of a volt: <strong>saturation</strong>, switch closed. A small base current through a base resistor can thus switch a lamp, buzzer or relay controlling a motor — fast, silently, millions of times per second. This use, on an enormous scale in integrated circuits, underlies digital electronics.</p>
+
+        <h2 id="logic-gates">40.8 Logic Gates: AND, OR and NOT</h2>
+        <p>Digital circuits use two states, the binary digits <strong>0</strong> and <strong>1</strong>. In <strong>positive logic</strong>, 1 is a high voltage (say +5 V) and 0 a low voltage (near 0 V). A <strong>logic gate</strong> is a transistor circuit whose output is 0 or 1 by a definite rule from its inputs, set out in a <strong>truth table</strong> listing every input combination.</p>
+        <p>The <strong>AND gate</strong> gives 1 only when <em>both</em> inputs are 1: Y = A·B. Like two switches in series, both must be closed to light the lamp — for example, a machine that runs only when the guard is shut <em>and</em> the button pressed. The <strong>OR gate</strong> gives 1 when <em>either</em> input, or both, is 1: Y = A + B (the plus means OR). Like switches in parallel, either lights the lamp — an alarm triggered by door <em>or</em> window sensor. The <strong>NOT gate</strong> (inverter) has one input and gives the opposite: Y = NOT A. It reverses a signal, turning a "daylight" signal into a "darkness" signal that switches on a lamp.</p>
+        <div class="tw">
+          <table>
+            <thead><tr><th>A</th><th>B</th><th>Y = A AND B</th><th>Y = A OR B</th><th>Y = NOT A</th></tr></thead>
+            <tbody>
+              <tr><td>0</td><td>0</td><td>0</td><td>0</td><td>1</td></tr>
+              <tr><td>0</td><td>1</td><td>0</td><td>1</td><td>1</td></tr>
+              <tr><td>1</td><td>0</td><td>0</td><td>1</td><td>0</td></tr>
+              <tr><td>1</td><td>1</td><td>1</td><td>1</td><td>0</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>Read row by row: AND gives 1 only in the last row; OR gives 0 only in the first; NOT simply reverses A.</p>
+
+        <h2 id="nand-nor">40.9 NAND, NOR and Combinations of Gates</h2>
+        <p>Following an AND or OR gate with a NOT gate gives two more. The <strong>NAND gate</strong>, Y = NOT (A AND B), gives 0 only when both inputs are 1. The <strong>NOR gate</strong>, Y = NOT (A OR B), gives 1 only when both inputs are 0. Both are easy to manufacture in integrated circuits, and either alone can be combined to make every other gate: each is a <strong>universal gate</strong>.</p>
+        <div class="tw">
+          <table>
+            <thead><tr><th>A</th><th>B</th><th>Y = NAND</th><th>Y = NOR</th></tr></thead>
+            <tbody>
+              <tr><td>0</td><td>0</td><td>1</td><td>1</td></tr>
+              <tr><td>0</td><td>1</td><td>1</td><td>0</td></tr>
+              <tr><td>1</td><td>0</td><td>1</td><td>0</td></tr>
+              <tr><td>1</td><td>1</td><td>0</td><td>0</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>Gates combine by feeding one output into another input. For a combination's truth table, work stage by stage for each row — earlier gates first, then later ones — keeping intermediate columns. They earn marks and prevent mistakes.</p>
+        <details class="fold">
+          <summary><span class="fold-t">Worked example 40.5</span><span class="fold-hint">Truth table for a combination of gates</span><span class="fold-chev" aria-hidden="true">▾</span></summary>
+          <div class="fold-body">
+          <p>A and B feed an OR gate; C feeds a NOT gate; their outputs feed an AND gate giving Y = (A OR B) AND (NOT C). Draw up the truth table.</p>
+          <div class="working">
+<span class="step">For each row find A OR B,</span>
+<span class="step cont">then NOT C,</span>
+<span class="step cont">then AND the two results.</span>
+</div>
+          <div class="tw">
+            <table>
+              <thead><tr><th>A</th><th>B</th><th>C</th><th>A OR B</th><th>NOT C</th><th>Y</th></tr></thead>
+              <tbody>
+                <tr><td>0</td><td>0</td><td>0</td><td>0</td><td>1</td><td>0</td></tr>
+                <tr><td>0</td><td>0</td><td>1</td><td>0</td><td>0</td><td>0</td></tr>
+                <tr><td>0</td><td>1</td><td>0</td><td>1</td><td>1</td><td>1</td></tr>
+                <tr><td>0</td><td>1</td><td>1</td><td>1</td><td>0</td><td>0</td></tr>
+                <tr><td>1</td><td>0</td><td>0</td><td>1</td><td>1</td><td>1</td></tr>
+                <tr><td>1</td><td>0</td><td>1</td><td>1</td><td>0</td><td>0</td></tr>
+                <tr><td>1</td><td>1</td><td>0</td><td>1</td><td>1</td><td>1</td></tr>
+                <tr><td>1</td><td>1</td><td>1</td><td>1</td><td>0</td><td>0</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p>Y is 1 exactly when at least one of A, B is 1 <em>and</em> C is 0. Three inputs give 2<sup>3</sup> = 8 rows; every combination must appear.</p>
+          </div>
+        </details>
+        <p>Gate combinations add binary numbers, store information, count pulses and make decisions. A computer processor is an immense combination of gates switching between 0 and 1.</p>
+
+        <h2 id="applications">40.10 Applications of Electronics</h2>
+        <p><strong>Diodes</strong> rectify in power supplies and chargers, protect against reversed connections, detect radio signals and, as LEDs, give indicator lights, displays and efficient lighting. Photodiodes and solar cells power sensors, calculators, rooftop systems and satellites. <strong>Transistors</strong> amplify in radios, televisions, hearing aids and phones, and switch in motor controls, alarms and automatic street lights. In <strong>integrated circuits</strong> they form computer and phone processors and memories, and controllers in cars, washing machines and medical equipment. <strong>Logic gates</strong> run alarms, safety interlocks, traffic lights and every digital computer. Next we turn to rockets and satellites.</p>
+
+        <h2 id="chapter-summary">40.11 Chapter Summary</h2>
+        <ul>
+          <li>Semiconductors (silicon, germanium) conduct between conductors and insulators; doping controls their conductivity.</li>
+          <li>Intrinsic: pure crystal, equal free electrons and holes from broken covalent bonds; conductivity rises with temperature.</li>
+          <li>Extrinsic: n-type — Group V donor, majority electrons; p-type — Group III acceptor, majority holes. Both neutral overall.</li>
+          <li>Diode: depletion layer and barrier (about 0.7 V, silicon). Forward bias: large current. Reverse bias: tiny leakage until breakdown. LEDs emit light; photodiodes and solar cells respond to it.</li>
+          <li>Rectification: half-wave (one diode, ripple at mains frequency); full-wave centre-tapped or bridge (ripple at twice mains frequency); smoothing capacitor and regulator give steady d.c.</li>
+          <li>Transistor: emitter, base, collector; I<sub>C</sub> = βI<sub>B</sub>, I<sub>E</sub> = I<sub>C</sub> + I<sub>B</sub>. Extra energy comes from the supply.</li>
+          <li>Amplifier: small input variations give large (inverted) output variations. Switch: cut-off (off) to saturation (fully on).</li>
+          <li>Logic: 0 low, 1 high. AND both; OR either; NOT opposite; NAND = NOT-AND; NOR = NOT-OR. Truth tables have 2<sup>n</sup> rows for n inputs; combinations are worked stage by stage.</li>
+        </ul>
+
+        <h2 id="key-terms">40.12 Key Terms</h2>
+        <div class="tw">
+          <table>
+            <thead><tr><th>Term</th><th>Meaning</th></tr></thead>
+            <tbody>
+              <tr><td>Semiconductor</td><td>Material such as silicon, conducting between conductor and insulator; controlled by doping.</td></tr>
+              <tr><td>Hole</td><td>Empty place in a covalent bond, behaving as a mobile positive carrier.</td></tr>
+              <tr><td>Intrinsic semiconductor</td><td>Pure crystal; equal numbers of free electrons and holes.</td></tr>
+              <tr><td>Doping</td><td>Adding a controlled impurity to change conductivity.</td></tr>
+              <tr><td>n-type / p-type</td><td>Doped with Group V donor (majority electrons) / Group III acceptor (majority holes).</td></tr>
+              <tr><td>p-n junction diode</td><td>One p-n junction; conducts easily from anode (p) to cathode (n) only.</td></tr>
+              <tr><td>Depletion layer</td><td>Region round the junction emptied of mobile carriers.</td></tr>
+              <tr><td>Forward / reverse bias</td><td>Connection lowering / raising the junction barrier.</td></tr>
+              <tr><td>Rectification</td><td>Converting a.c. to d.c. with diodes.</td></tr>
+              <tr><td>Ripple</td><td>Residual variation in rectified output; reduced by smoothing.</td></tr>
+              <tr><td>Transistor</td><td>Emitter-base-collector device; small base current controls larger collector current.</td></tr>
+              <tr><td>Current gain, β</td><td>Ratio I<sub>C</sub>/I<sub>B</sub>.</td></tr>
+              <tr><td>Cut-off / saturation</td><td>Transistor fully off / fully on, in switching.</td></tr>
+              <tr><td>Logic gate</td><td>Circuit whose binary output follows a definite rule from its inputs.</td></tr>
+              <tr><td>Truth table</td><td>Output listed for every input combination.</td></tr>
+              <tr><td>Integrated circuit</td><td>Many components formed on one silicon chip.</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+      <section class="side">
+        <div class="card" style="background:var(--t-yellow);box-shadow:none">
+          <div class="sec-h">
+            <h2>Practise this topic</h2>
+            <span class="tag soon">Coming soon</span>
+          </div>
+          <p style="margin:0">Topic learning activities are being developed. Use the chapter summary and key terms to consolidate the ideas covered in this lesson.</p>
+        </div>
+      </section>
+      <section class="card side">
+        <div class="sec-h">
+          <h2>Related calculators</h2>
+        </div>
+        <div class="ct"><a class="pop" data-name="ohms law calculator" href="../../ohms-law-calculator.html"><span class="ic"><svg aria-hidden="true" class="i"><use href="#zap"/></svg></span><strong>Ohm's Law Calculator</strong><small>Find voltage, current, resistance or power from V = IR.</small></a><a class="pop" data-name="electric circuits calculator" href="../../electric-circuits-calculator.html"><span class="ic"><svg aria-hidden="true" class="i"><use href="#zap"/></svg></span><strong>Electric Circuits Calculator</strong><small>Work out series and parallel circuits, current and voltage.</small></a></div>
+      </section>
+      <div class="pager"><a href="topic-39-wave-particle-paradox.html"><small>← Previous</small><strong>Wave-Particle Paradox</strong></a><a href="topic-41-rockets-and-satellites.html"><small>Next →</small><strong>Rockets and Satellites</strong></a></div>
+    </article>
+  </div>
+{{> platform-footer}}
+</main>
+{{> platform-bnav}}
+{{scripts}}
+</body>
+</html>

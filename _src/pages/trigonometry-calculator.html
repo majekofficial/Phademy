@@ -1,0 +1,159 @@
+<!--phademy
+{
+ "output": "trigonometry-calculator.html",
+ "scripts": [
+  "phademy.js?v=a8f42e08"
+ ],
+ "title": "Trigonometry Calculator: Triangles, sin cos tan, Inverse Trig",
+ "description": "Solve right-angled triangles, use the sine and cosine rules, find sin, cos and tan of any angle, or find an angle from a ratio. See the working and a diagram.",
+ "canonical": "https://www.phademy.com/trigonometry-calculator.html",
+ "robots": "index,follow"
+}
+-->
+<!--extra-head-->
+<script type="application/ld+json" data-gen>{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Phademy", "item": "https://www.phademy.com/"}, {"@type": "ListItem", "position": 2, "name": "Mathematics", "item": "https://www.phademy.com/mathematics.html"}, {"@type": "ListItem", "position": 3, "name": "Trigonometry Calculator", "item": "https://www.phademy.com/trigonometry-calculator.html"}]}</script>
+<!--/extra-head-->
+{{> calc-head}}
+<body data-slug="trigonometry-calculator">
+{{> calc-header}}
+<main>
+  <section class="tool-hero">
+    <div class="container">
+      <div class="crumb"><a href="index.html">Phademy</a> / <a href="mathematics.html">Mathematics</a></div>
+      <h1 id="tool-title">Trigonometry Calculator</h1>
+      <p id="tool-desc">Solve triangles, find sin, cos and tan, and work out angles, with diagrams and full working.</p>
+    </div>
+  </section>
+  <section class="container tool-layout">
+    <div class="panel">
+      <h2>Calculate</h2>
+      <form id="tool-form" class="fields"></form>
+    </div>
+    <aside class="panel side">
+      <h3>Quick guide</h3>
+      <ul>
+        <li>Choose what you want to do.</li>
+        <li>Enter the values you know; angles are in degrees.</li>
+        <li>Open the workings to see each step and the diagram.</li>
+      </ul>
+    </aside>
+  </section>
+  <div class="ad-slot" data-slot="below-tool"></div>
+  <section class="container content-section" aria-labelledby="trigonometry-calculator-guide">
+    <h2 id="trigonometry-calculator-guide">What this trigonometry calculator does</h2>
+    <p>Trigonometry links the angles of a triangle to the lengths of its sides. This calculator handles the four jobs students meet most often: solving a right-angled triangle, solving any triangle with the sine and cosine rules, finding sin, cos and tan of any angle, and working backwards from a ratio to an angle. Every answer comes with the working and a labelled diagram, so you can check your own method as well as the result.</p>
+    <h2>The three ratios and SOH-CAH-TOA</h2>
+    <p>In a right-angled triangle, label the sides from the point of view of the angle you are looking at: the <strong>hypotenuse</strong> is the longest side (opposite the right angle), the <strong>opposite</strong> side faces the angle, and the <strong>adjacent</strong> side sits next to it.</p>
+    <p class="formula">sin θ = opposite ÷ hypotenuse</p>
+    <p class="formula">cos θ = adjacent ÷ hypotenuse</p>
+    <p class="formula">tan θ = opposite ÷ adjacent</p>
+    <p>The memory aid SOH-CAH-TOA lists them in order. Pythagoras' theorem, a² + b² = c², connects the three sides, and the two acute angles always add up to 90°.</p>
+    <h2>Solving any triangle</h2>
+    <p>When there is no right angle, two rules do the work. Use the <strong>sine rule</strong> when you know a matching side and angle pair. Use the <strong>cosine rule</strong> when you know all three sides, or two sides and the angle between them.</p>
+    <p class="formula">a ÷ sin A = b ÷ sin B = c ÷ sin C</p>
+    <p class="formula">a² = b² + c² − 2bc cos A</p>
+    <p class="formula">Area = ½ × a × b × sin C</p>
+    <ul>
+      <li><strong>SSS</strong> (three sides): cosine rule for two angles, then subtract from 180°.</li>
+      <li><strong>SAS</strong> (two sides and the angle between): cosine rule for the third side, then find the other angles.</li>
+      <li><strong>ASA or AAS</strong> (two angles and a side): the third angle is 180° minus the other two, then use the sine rule.</li>
+      <li><strong>SSA</strong> (two sides and an angle not between them): the sine rule, but be careful, because this case can have two answers, one answer or none.</li>
+    </ul>
+    <h2>Worked examples</h2>
+    <h3>Right-angled triangle from two sides</h3>
+    <div class="example">
+      <p>The two shorter sides are 3 and 4. Then c = √(3² + 4²) = 5. Angle A = tan⁻¹(3 ÷ 4) = 36.87°, and angle B = 90° − 36.87° = 53.13°.</p>
+    </div>
+    <h3>A leaning ladder</h3>
+    <div class="example">
+      <p>A 10 m ladder leans against a wall at 30° to the ground. The height reached is the side opposite the angle: 10 × sin 30° = 5 m. The distance from the wall is the adjacent side: 10 × cos 30° = 8.66 m.</p>
+    </div>
+    <h3>Three sides known</h3>
+    <div class="example">
+      <p>With sides 7, 8 and 9, the cosine rule gives cos A = (8² + 9² − 7²) ÷ (2 × 8 × 9) = 0.6667, so A = 48.19°. In the same way B = 58.41°, and C = 180° − 48.19° − 58.41° = 73.40°.</p>
+    </div>
+    <h3>The ambiguous case</h3>
+    <div class="example">
+      <p>Suppose a = 7, b = 10 and angle A = 40°. The sine rule gives sin B = 10 × sin 40° ÷ 7 = 0.9183. That gives B = 66.67° or B = 180° − 66.67° = 113.33°. Both fit inside a triangle, so there are two valid triangles, with c = 10.43 or c = 4.889. The calculator shows both and draws them.</p>
+    </div>
+    <h2>Exact values and the unit circle</h2>
+    <p>Some angles have neat exact values worth knowing for exams: sin 30° = 1/2, sin 45° = √2/2, sin 60° = √3/2, and tan 45° = 1. The calculator gives the exact form whenever the angle is a multiple of 30° or 45°, and draws the angle on the unit circle, where the cosine is the horizontal coordinate and the sine is the vertical one. That picture explains why sin 150° = sin 30° but cos 150° is negative.</p>
+    <h2>Degrees and radians</h2>
+    <p>A full turn is 360° or 2π radians, so 180° = π radians and 1 radian ≈ 57.30°. Choose the angle unit in the ratio mode; you can also type multiples of π, for example 1/6 for π/6 (30°).</p>
+    <h2>Common mistakes</h2>
+    <ul>
+      <li><strong>Wrong calculator mode.</strong> If sin 30 does not give 0.5, a handheld calculator is in radian mode. This tool always tells you which unit it is using.</li>
+      <li><strong>Mixing up opposite and adjacent.</strong> They depend on which angle you are using. Redraw the triangle and mark the angle first.</li>
+      <li><strong>Forgetting the second solution.</strong> sin θ = 0.5 has solutions at 30° and 150° in one turn. The inverse mode lists every angle between 0° and 360°.</li>
+      <li><strong>Rounding too early.</strong> Keep full precision until the last step.</li>
+      <li><strong>Using SSA without checking.</strong> If the side opposite the given angle is shorter than the other given side, check for a second triangle.</li>
+    </ul>
+    <h2>How to use the calculator</h2>
+    <ul>
+      <li><strong>Right-angled triangle:</strong> choose what you know (two legs, a leg and the hypotenuse, or an angle and a side). Enter the values and read the missing sides, both acute angles, the area and the perimeter.</li>
+      <li><strong>Any triangle:</strong> choose SSS, SAS, ASA/AAS or SSA, enter the labelled values, and the calculator picks the right rule. In the SSA case it warns you when there are two solutions or none.</li>
+      <li><strong>Ratios of an angle:</strong> type any angle in degrees, radians or multiples of π. You get all six ratios, the quadrant, the reference angle and the exact value where one exists.</li>
+      <li><strong>Inverse trig:</strong> pick sin, cos or tan, enter the ratio, and get every angle between 0° and 360°, plus the general solution that repeats every turn.</li>
+    </ul>
+    <h2>Where trigonometry is used</h2>
+    <p>Surveyors find the height of a building from a measured distance and angle of elevation. Engineers resolve forces into horizontal and vertical components. Navigators use bearings and the cosine rule to find the distance between two points. Anything that rotates or oscillates, from sound waves to alternating current, is described with sine and cosine.</p>
+    <h2>Practice questions</h2>
+    <ul>
+      <li>A right-angled triangle has a hypotenuse of 13 and one leg of 5. Find the other leg and both angles. <em>Answer: 12, 22.62° and 67.38°.</em></li>
+      <li>A ramp rises 1.2 m over a horizontal distance of 10 m. What angle does it make with the ground? <em>Answer: tan⁻¹(1.2 ÷ 10) = 6.84°.</em></li>
+      <li>Solve sin θ = −0.5 for 0° ≤ θ &lt; 360°. <em>Answer: 210° and 330°.</em></li>
+      <li>In a triangle, A = 40°, B = 65° and side a = 12. Find the other sides. <em>Answer: C = 75°, b = 16.92 and c = 18.03.</em></li>
+    </ul>
+    <h2>Frequently asked questions</h2>
+    <h3>What does SOH-CAH-TOA stand for?</h3>
+    <p>Sine = Opposite ÷ Hypotenuse, Cosine = Adjacent ÷ Hypotenuse, Tangent = Opposite ÷ Adjacent.</p>
+    <h3>Why is tan 90° undefined?</h3>
+    <p>Because tan θ = sin θ ÷ cos θ, and cos 90° = 0. Dividing by zero has no value, so the tangent graph has a vertical asymptote there. The same happens at 270°.</p>
+    <h3>Is sin⁻¹ the same as 1 ÷ sin?</h3>
+    <p>No. sin⁻¹(x) means the angle whose sine is x (the inverse function). The reciprocal 1 ÷ sin θ is called cosecant, written csc θ.</p>
+    <h3>When can a triangle have two solutions?</h3>
+    <p>Only in the SSA case, when the given angle is acute and the side opposite it is shorter than the other given side but long enough to reach. Then the sine rule produces an acute and an obtuse possibility for the second angle.</p>
+    <div class="ad-slot" data-slot="content"></div>
+    <!--ph-platform-->
+    <h2 style="margin-top:42px">Keep learning on Phademy</h2>
+    <div class="related"><a class="card" href="learn.html">
+  <div class="icon">§</div>
+  <h3>Lessons on Phademy</h3>
+  <p>Read Chemistry, English Language, Biology, Mathematics and Physics lessons for SS1 to SS3.</p>
+  <span class="arrow">Open →</span>
+</a><a class="card" href="practise.html">
+  <div class="icon">✓</div>
+  <h3>Practise with CBT</h3>
+  <p>Timed practice with marking, results and step-by-step solutions.</p>
+  <span class="arrow">Open →</span>
+</a><a class="card" href="library.html">
+  <div class="icon">▤</div>
+  <h3>Academic Library</h3>
+  <p>Read textbooks online, organised by class and subject.</p>
+  <span class="arrow">Open →</span>
+</a></div>
+    <!--/ph-platform-->
+    <h2 style="margin-top:42px">Related tools</h2>
+    <div class="related"><a class="card" href="slope-calculator.html">
+  <div class="icon">∠</div>
+  <h3>Slope Calculator</h3>
+  <p>Find the gradient and equation of a line from two points.</p>
+  <span class="arrow">Open tool →</span>
+</a><a class="card" href="scientific-calculator.html">
+  <div class="icon">π</div>
+  <h3>Scientific Calculator</h3>
+  <p>Trigonometry, logarithms, powers, roots and factorials in Deg or Rad.</p>
+  <span class="arrow">Open tool →</span>
+</a><a class="card" href="area-calculator.html">
+  <div class="icon">▭</div>
+  <h3>Area Calculator</h3>
+  <p>Calculate area for 11 common shapes using your preferred length unit.</p>
+  <span class="arrow">Open tool →</span>
+</a></div>
+    <p class="note">Last updated November 2026. Results depend on the values and assumptions entered. Calculations run in your browser; your entries are not sent automatically to Phademy.</p>
+  </section>
+</main>
+{{> calc-footer}}
+{{scripts}}
+</body>
+</html>

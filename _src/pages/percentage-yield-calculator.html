@@ -1,0 +1,148 @@
+<!--phademy
+{
+ "output": "percentage-yield-calculator.html",
+ "scripts": [
+  "phademy.js?v=a8f42e08"
+ ],
+ "title": "Percentage Yield Calculator: Actual vs Theoretical Yield",
+ "description": "Calculate percentage yield from actual and theoretical yield, or enter a balanced equation and a reactant amount to find the theoretical yield and percent yield.",
+ "canonical": "https://www.phademy.com/percentage-yield-calculator.html",
+ "robots": "index,follow"
+}
+-->
+<!--extra-head-->
+<script type="application/ld+json" data-gen>{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Phademy", "item": "https://www.phademy.com/"}, {"@type": "ListItem", "position": 2, "name": "Chemistry", "item": "https://www.phademy.com/chemistry.html"}, {"@type": "ListItem", "position": 3, "name": "Percentage Yield Calculator", "item": "https://www.phademy.com/percentage-yield-calculator.html"}]}</script>
+<!--/extra-head-->
+{{> calc-head}}
+<body data-slug="percentage-yield-calculator">
+{{> calc-header}}
+<main>
+  <section class="tool-hero">
+    <div class="container">
+      <div class="crumb"><a href="index.html">Phademy</a> / <a href="chemistry.html">Chemistry</a></div>
+      <h1 id="tool-title">Percentage Yield Calculator</h1>
+      <p id="tool-desc">Find percentage yield, theoretical yield or actual yield, with the working.</p>
+    </div>
+  </section>
+  <section class="container tool-layout">
+    <div class="panel">
+      <h2>Calculate</h2>
+      <form id="tool-form" class="fields"></form>
+    </div>
+    <aside class="panel side">
+      <h3>Quick guide</h3>
+      <ul>
+        <li>Choose a simple calculation or one from an equation.</li>
+        <li>Enter the yields (or the equation and the reactant amount).</li>
+        <li>Read the percentage yield and the workings.</li>
+      </ul>
+    </aside>
+  </section>
+  <div class="ad-slot" data-slot="below-tool"></div>
+  <section class="container content-section" aria-labelledby="percentage-yield-calculator-guide">
+    <h2 id="percentage-yield-calculator-guide">How much of the possible product did you actually get?</h2>
+    <p>The theoretical yield is the most product a reaction could possibly give, calculated from the balanced equation. The actual yield is what you really collect, which is almost always less. Some product stays on the glassware, some reactant forms side products, some reaction is reversible, and some is lost during filtering, drying and transferring. The percentage yield compares the two, and it is a standard way to judge how well an experiment or a production process went.</p>
+    <h2>The formula</h2>
+    <p class="formula">percentage yield = actual yield ÷ theoretical yield × 100</p>
+    <p>Both yields must be in the same unit: both in grams, or both in moles. This calculator can find the percentage yield, the actual yield (from a percentage and a theoretical yield) or the theoretical yield (from an actual yield and a percentage). It can also work out the theoretical yield for you from a balanced equation.</p>
+    <div class="example">
+      <p>A student expects 10.0 g of product and collects 8.5 g. The percentage yield is 8.5 ÷ 10.0 × 100 = 85%.</p>
+    </div>
+    <h2>Starting from the equation</h2>
+    <p>When you have only the reactant amount, the calculator finds the theoretical yield in three steps. It converts the reactant to moles, uses the mole ratio in the balanced equation to find the moles of product, then converts to a mass. The equation is balanced for you if it is not already.</p>
+    <div class="example">
+      <p>Magnesium burns: 2 Mg + O₂ → 2 MgO. Starting with 2.43 g of magnesium (0.0999 mol), the theoretical amount of magnesium oxide is 0.0999 mol, which is 0.0999 × 40.304 = 4.03 g. If the student collects 3.0 g, the percentage yield is 3.0 ÷ 4.03 × 100 = 74.4%.</p>
+    </div>
+    <p>The calculation assumes the reactant you enter is the limiting reactant. If you have amounts of several reactants, use the Limiting Reagent calculator first to find which one controls the reaction.</p>
+    <h2>How to use the calculator</h2>
+    <ul>
+      <li><strong>Simple mode:</strong> choose what you want to find, and enter the other two values in the same unit.</li>
+      <li><strong>Equation mode:</strong> type the equation, the formula and amount of the limiting reactant (with its unit), the formula of the product you collected and its actual yield. The result shows the theoretical yield, the actual yield, the percentage yield and a meter.</li>
+    </ul>
+    <h2>Why yields are below 100%</h2>
+    <ul>
+      <li><strong>Incomplete reactions.</strong> Reversible reactions stop at equilibrium with some reactant left.</li>
+      <li><strong>Side reactions</strong> use up reactants to make unwanted products.</li>
+      <li><strong>Mechanical losses</strong> occur when transferring, filtering and washing.</li>
+      <li><strong>Impure reactants</strong> contain less of the substance than the label suggests.</li>
+    </ul>
+    <h2>Yields above 100%</h2>
+    <p>A percentage yield over 100% is not possible for a pure product, and it should make you suspicious. The usual causes are a product that is still wet or contains solvent, a product contaminated with a reactant or by-product, or an arithmetic or weighing error. The calculator warns you when it sees such a value.</p>
+    <h2>What counts as a good yield?</h2>
+    <p>It depends on the reaction. Simple inorganic preparations and neutralisations often reach 90% or more. Multi-step organic syntheses may be well below that, since each step loses some product: three steps of 80% each leave only about 51% overall. In industry, a few percentage points can mean large sums of money, so processes are optimised for yield.</p>
+    <h2>A gas example</h2>
+    <div class="example">
+      <p>2.43 g of magnesium (0.100 mol) reacts with excess acid: Mg + 2 HCl → MgCl₂ + H₂. The theoretical amount of hydrogen is 0.100 mol, which is 2.4 L at 24 L/mol. If 1.8 L is collected, the percentage yield is 1.8 ÷ 2.4 × 100 = 75%. In equation mode you can enter the actual yield in litres or millilitres of gas and choose the molar volume.</p>
+    </div>
+    <h2>Percentage yield over several steps</h2>
+    <p>When a product is made in a sequence of reactions, the overall yield is the product of the yields of each step. Three steps with yields of 80%, 90% and 75% give 0.80 × 0.90 × 0.75 = 54% overall. That is why chemists try to design syntheses with as few steps as possible, and why a small improvement in a single step can matter.</p>
+    <h2>Ways to improve a yield</h2>
+    <ul>
+      <li>Use a slight excess of the cheaper reactant so the other is fully used.</li>
+      <li>Control temperature and time to favour the wanted product.</li>
+      <li>Remove the product as it forms, which pushes a reversible reaction forward.</li>
+      <li>Rinse glassware and filter paper carefully to recover every bit of product.</li>
+    </ul>
+    <h2>Common mistakes</h2>
+    <ul>
+      <li><strong>Using different units</strong> for actual and theoretical yield.</li>
+      <li><strong>Calculating the theoretical yield from the excess reactant.</strong> It must come from the limiting one.</li>
+      <li><strong>Forgetting to balance the equation,</strong> so the mole ratio is wrong.</li>
+      <li><strong>Confusing percentage yield with percent purity or atom economy.</strong> Yield compares amounts of one product; purity compares a substance with impurities; atom economy compares atoms in reactants with atoms in the wanted product.</li>
+    </ul>
+    <h2>Practice questions</h2>
+    <ul>
+      <li>The theoretical yield is 25.0 g and 18.5 g is obtained. <em>Answer: 74%.</em></li>
+      <li>A reaction has a theoretical yield of 40.0 g and a percentage yield of 65%. What is the actual yield? <em>Answer: 26.0 g.</em></li>
+    </ul>
+    <h2>Frequently asked questions</h2>
+    <h3>Is 100% yield possible?</h3>
+    <p>Only in theory. Real reactions always lose some product, though very efficient reactions can approach 99%.</p>
+    <h3>Do I need the same unit for both yields?</h3>
+    <p>Yes. Mixing grams and moles gives a meaningless ratio.</p>
+    <h3>What if I collect more than the theoretical yield?</h3>
+    <p>Check for moisture, impurities and measurement errors. A true yield cannot exceed 100%.</p>
+    <div class="ad-slot" data-slot="content"></div>
+    <!--ph-platform-->
+    <h2 style="margin-top:42px">Keep learning on Phademy</h2>
+    <div class="related"><a class="card" href="learn/chemistry/chapter-12-stoichiometry-and-chemical-equations.html">
+  <div class="icon">§</div>
+  <h3>Lesson: Stoichiometry and Chemical Equations</h3>
+  <p>Chemistry · SS2. Read the full chapter with worked examples.</p>
+  <span class="arrow">Open →</span>
+</a><a class="card" href="practise.html">
+  <div class="icon">✓</div>
+  <h3>Practise with CBT</h3>
+  <p>Timed practice with marking, results and step-by-step solutions.</p>
+  <span class="arrow">Open →</span>
+</a><a class="card" href="library.html">
+  <div class="icon">▤</div>
+  <h3>Academic Library</h3>
+  <p>Read textbooks online, organised by class and subject.</p>
+  <span class="arrow">Open →</span>
+</a></div>
+    <!--/ph-platform-->
+    <h2 style="margin-top:42px">Related tools</h2>
+    <div class="related"><a class="card" href="limiting-reagent-calculator.html">
+  <div class="icon">LR</div>
+  <h3>Limiting Reagent Calculator</h3>
+  <p>Find the limiting reagent, the excess left over and the theoretical yield of every product.</p>
+  <span class="arrow">Open tool →</span>
+</a><a class="card" href="stoichiometry-calculator.html">
+  <div class="icon">⇄</div>
+  <h3>Stoichiometry Calculator</h3>
+  <p>Balance an equation, then find the moles, mass and gas volume of every substance from one known amount.</p>
+  <span class="arrow">Open tool →</span>
+</a><a class="card" href="percentage-calculator.html">
+  <div class="icon">∑</div>
+  <h3>Percentage Calculator</h3>
+  <p>Find a percentage of a number with clear results and worked examples.</p>
+  <span class="arrow">Open tool →</span>
+</a></div>
+    <p class="note">Last updated November 2026. Results depend on the values and assumptions entered. Calculations run in your browser; your entries are not sent automatically to Phademy.</p>
+  </section>
+</main>
+{{> calc-footer}}
+{{scripts}}
+</body>
+</html>

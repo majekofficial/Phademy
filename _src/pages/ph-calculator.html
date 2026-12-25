@@ -1,0 +1,139 @@
+<!--phademy
+{
+ "output": "ph-calculator.html",
+ "scripts": [
+  "phademy.js?v=a8f42e08"
+ ],
+ "title": "pH Calculator: Acids, Bases, Weak Acids and Buffers",
+ "description": "Convert between pH, pOH, [H+] and [OH-], find the pH of strong and weak acids and bases (exact), and use the Henderson-Hasselbalch equation for buffers.",
+ "canonical": "https://www.phademy.com/ph-calculator.html",
+ "robots": "index,follow"
+}
+-->
+<!--extra-head-->
+<script type="application/ld+json" data-gen>{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Phademy", "item": "https://www.phademy.com/"}, {"@type": "ListItem", "position": 2, "name": "Chemistry", "item": "https://www.phademy.com/chemistry.html"}, {"@type": "ListItem", "position": 3, "name": "pH Calculator", "item": "https://www.phademy.com/ph-calculator.html"}]}</script>
+<!--/extra-head-->
+{{> calc-head}}
+<body data-slug="ph-calculator">
+{{> calc-header}}
+<main>
+  <section class="tool-hero">
+    <div class="container">
+      <div class="crumb"><a href="index.html">Phademy</a> / <a href="chemistry.html">Chemistry</a></div>
+      <h1 id="tool-title">pH Calculator</h1>
+      <p id="tool-desc">Find the pH of strong and weak acids, bases and buffers, with every step and a pH scale.</p>
+    </div>
+  </section>
+  <section class="container tool-layout">
+    <div class="panel">
+      <h2>Calculate</h2>
+      <form id="tool-form" class="fields"></form>
+    </div>
+    <aside class="panel side">
+      <h3>Quick guide</h3>
+      <ul>
+        <li>Choose the type of pH problem.</li>
+        <li>Enter the concentration and, for weak acids, choose the acid or type its Ka.</li>
+        <li>Read the pH, the percent ionisation and the scale.</li>
+      </ul>
+    </aside>
+  </section>
+  <div class="ad-slot" data-slot="below-tool"></div>
+  <section class="container content-section" aria-labelledby="ph-calculator-guide">
+    <h2 id="ph-calculator-guide">What pH measures</h2>
+    <p>pH is a number that tells you how acidic or basic a solution is. It is defined as the negative base-10 logarithm of the hydrogen ion concentration, so each step of 1 in pH is a ten-fold change in [H⁺]. At 25 °C, pure water has a pH of 7. Lower values are acidic and higher values are basic. This calculator converts between pH, pOH, [H⁺] and [OH⁻], finds the pH of strong acids and bases, solves weak acids and bases exactly, and handles buffer solutions with the Henderson-Hasselbalch equation, with a coloured pH scale showing the result.</p>
+    <h2>The basic relationships</h2>
+    <p class="formula">pH = −log₁₀[H⁺] pOH = −log₁₀[OH⁻]</p>
+    <p class="formula">pH + pOH = 14 [H⁺] × [OH⁻] = 10⁻¹⁴ (at 25 °C)</p>
+    <div class="example">
+      <p>If [H⁺] = 1 × 10⁻³ mol/L then pH = 3. A solution with pH 3 has 1000 times as many hydrogen ions as one with pH 6. If [OH⁻] = 1 × 10⁻⁴ mol/L then pOH = 4 and pH = 10.</p>
+    </div>
+    <h2>Strong acids and bases</h2>
+    <p>Strong acids such as hydrochloric and nitric acid ionise completely, so [H⁺] equals the acid concentration times the number of hydrogen ions each formula unit releases. Strong bases such as sodium hydroxide and barium hydroxide work the same way for [OH⁻].</p>
+    <div class="example">
+      <p>0.01 M HCl has [H⁺] = 0.01 and pH 2. 0.01 M NaOH has [OH⁻] = 0.01, so pOH 2 and pH 12. 0.005 M Ba(OH)₂ gives 0.01 M hydroxide (two per formula unit) and also pH 12. Treating H₂SO₄ as releasing two ions is an approximation, since its second hydrogen is only partly ionised.</p>
+    </div>
+    <p>For very dilute solutions the water itself contributes ions. A 10⁻⁸ M solution of HCl does not have pH 8: the exact answer is 6.98, still acidic. The calculator uses the exact equation, so it stays correct at these low concentrations.</p>
+    <h2>Weak acids and bases</h2>
+    <p class="formula">Ka = [H⁺][A⁻] ÷ [HA] x = (−Ka + √(Ka² + 4 Ka c)) ÷ 2</p>
+    <p>A weak acid only partly ionises, so its pH depends on both its concentration and its acid constant Ka (or pKa = −log Ka). Choose a common acid from the list or type your own Ka or pKa. The calculator solves the equilibrium exactly, rather than relying on the usual square-root shortcut, and tells you when the shortcut would have been inaccurate. It also gives the percent ionisation and the concentrations of the ions.</p>
+    <div class="example">
+      <p>0.1 M acetic acid (Ka = 1.8 × 10⁻⁵): x = 1.33 × 10⁻³ mol/L, so pH = 2.88 and about 1.33% of the acid is ionised. The same concentration of a strong acid would have pH 1. For 0.1 M ammonia (Kb = 1.8 × 10⁻⁵), [OH⁻] = 1.33 × 10⁻³, pOH = 2.88 and pH = 11.13.</p>
+    </div>
+    <h2>Buffers</h2>
+    <p class="formula">pH = pKa + log₁₀([A⁻] ÷ [HA])</p>
+    <p>A buffer is a mixture of a weak acid and its conjugate base that resists changes in pH. The Henderson-Hasselbalch equation gives its pH from the ratio of the two. When the acid and base are equal, pH = pKa. A buffer works best within one pH unit of the pKa. You can also run the equation backwards to find the ratio you need for a target pH.</p>
+    <div class="example">
+      <p>An acetate buffer (pKa 4.74) with 0.20 M acetate and 0.10 M acetic acid has pH = 4.74 + log 2 = 5.05. To reach pH 5.0 you need a base-to-acid ratio of 10^(5.0 − 4.74) = 1.8 to 1.</p>
+    </div>
+    <h2>Reading the pH scale picture</h2>
+    <p>The coloured bar runs from 0 to 14. The marker shows your result, and the labels above show familiar substances for comparison: stomach acid near pH 1.5, lemon juice about 2.5, coffee about 5, pure water 7, blood 7.4, sea water about 8.1, household ammonia about 11 and bleach about 12.5.</p>
+    <h2>How to use the calculator</h2>
+    <p>Choose what you want to do. To convert between quantities, say which one you know (pH, pOH, [H⁺] or [OH⁻]) and enter it; you can type concentrations as 1e-5. For a strong acid or base, enter the concentration and the number of H⁺ or OH⁻ ions released by one formula unit. For a weak acid or base, pick it from the list or type its Ka, Kb, pKa or pKb, then enter the concentration. For a buffer, enter the amounts of conjugate base and weak acid (concentrations or moles work equally, as only the ratio matters). The pH scale picture and the cards below update at once.</p>
+    <h2>Where pH matters</h2>
+    <p>Swimming pools are kept at about pH 7.2 to 7.8 so that chlorine works and eyes are comfortable. Blood is held within 7.35 and 7.45 by buffers, and a shift of a few tenths is dangerous. Farmers test soil pH because many crops grow best between 6 and 7, and brewers, cheese makers and cosmetic chemists all control pH. In the laboratory it decides how indicators change colour and how fast many reactions run.</p>
+    <h2>Common mistakes</h2>
+    <ul>
+      <li><strong>Treating a weak acid as strong.</strong> A 0.1 M weak acid is far less acidic than a 0.1 M strong acid.</li>
+      <li><strong>Forgetting to double for two hydrogens or hydroxides.</strong> Ba(OH)₂ releases two OH⁻ per formula unit.</li>
+      <li><strong>Adding pH values.</strong> pH is logarithmic, so mixing solutions means mixing concentrations first.</li>
+      <li><strong>Using 14 at other temperatures.</strong> pH + pOH = 14 holds at 25 °C; the sum changes slightly with temperature.</li>
+      <li><strong>Entering a pH where a concentration is needed,</strong> or the other way round. Check the label on the box.</li>
+    </ul>
+    <h2>Practice questions</h2>
+    <ul>
+      <li>What is the pH of 0.001 M HCl? <em>Answer: 3.</em></li>
+      <li>What is the pH of 0.05 M KOH? <em>Answer: 12.70.</em></li>
+      <li>What is [H⁺] at pH 8.5? <em>Answer: 3.16 × 10⁻⁹ mol/L.</em></li>
+    </ul>
+    <h2>Frequently asked questions</h2>
+    <h3>Can pH be negative or above 14?</h3>
+    <p>Yes. Concentrated strong acids (above 1 M) can have a negative pH, and concentrated strong bases can exceed 14.</p>
+    <h3>Why is pH a logarithm?</h3>
+    <p>Hydrogen ion concentrations span many powers of ten, from about 1 mol/L down to 10⁻¹⁴ mol/L. A logarithmic scale makes that range manageable.</p>
+    <h3>What does a high Ka mean?</h3>
+    <p>A stronger acid. Ka is the equilibrium constant for ionisation, so a larger value means more ionisation and a lower pKa.</p>
+    <div class="ad-slot" data-slot="content"></div>
+    <!--ph-platform-->
+    <h2 style="margin-top:42px">Keep learning on Phademy</h2>
+    <div class="related"><a class="card" href="learn/chemistry/chapter-14-acids-bases-and-salts.html">
+  <div class="icon">§</div>
+  <h3>Lesson: Acids, Bases and Salts</h3>
+  <p>Chemistry · SS2. Read the full chapter with worked examples.</p>
+  <span class="arrow">Open →</span>
+</a><a class="card" href="practise.html">
+  <div class="icon">✓</div>
+  <h3>Practise with CBT</h3>
+  <p>Timed practice with marking, results and step-by-step solutions.</p>
+  <span class="arrow">Open →</span>
+</a><a class="card" href="library.html">
+  <div class="icon">▤</div>
+  <h3>Academic Library</h3>
+  <p>Read textbooks online, organised by class and subject.</p>
+  <span class="arrow">Open →</span>
+</a></div>
+    <!--/ph-platform-->
+    <h2 style="margin-top:42px">Related tools</h2>
+    <div class="related"><a class="card" href="molarity-calculator.html">
+  <div class="icon">M</div>
+  <h3>Molarity Calculator</h3>
+  <p>Find molarity, the mass to weigh out, or the volume needed, from a formula or molar mass.</p>
+  <span class="arrow">Open tool →</span>
+</a><a class="card" href="titration-calculator.html">
+  <div class="icon">⚗</div>
+  <h3>Titration Calculator</h3>
+  <p>Unknown concentration from a titre, percent purity and titration curves with the equivalence point.</p>
+  <span class="arrow">Open tool →</span>
+</a><a class="card" href="logarithm-calculator.html">
+  <div class="icon">log</div>
+  <h3>Logarithm Calculator</h3>
+  <p>Calculate logarithms to any valid base with change-of-base working.</p>
+  <span class="arrow">Open tool →</span>
+</a></div>
+    <p class="note">Last updated November 2026. Results depend on the values and assumptions entered. Calculations run in your browser; your entries are not sent automatically to Phademy.</p>
+  </section>
+</main>
+{{> calc-footer}}
+{{scripts}}
+</body>
+</html>

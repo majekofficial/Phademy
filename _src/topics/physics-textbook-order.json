@@ -1,0 +1,685 @@
+{
+ "subject": "Physics",
+ "slug": "physics",
+ "icon": "zap",
+ "blurb": "Measurement, motion, energy, heat, waves, electricity and modern physics — in textbook topic order, Book One to Book Three.",
+ "description": "Read Physics lessons in textbook topic order (Book One, Book Two and Book Three) with worked examples, summaries and key terms. Free on Phademy, no sign-up.",
+ "intro": "Lessons follow <strong>textbook topic order</strong> — Book One (topics 1–11), Book Two (12–27) and Book Three (28–41) — not class levels. Class (SS1–SS3) and WAEC/NECO/UTME are shown as small tags on each topic. <strong>All 41 topics and the Physics Practical are live — the complete textbook.</strong> Scalars and Vectors (12) and Motion 2 (13) link to the sections already taught inside the motion lessons.",
+ "source": "Ibrahim's textbook contents pages (Book One, Book Two, Book Three)",
+ "status": "COMPLETE 2026-12-24: all 41 topics + Physics Practical written in Ibrahim order, house style, wired and verified locally. Not pushed/live.",
+ "topics": [
+  {
+   "book": "Book One",
+   "n": 1,
+   "title": "Quantities, Units and Measurements",
+   "match": "full",
+   "existing": [
+    "chapter-1-introduction-to-physics-and-measurement.html"
+   ],
+   "blurb": "SI units, prefixes, measuring instruments and errors",
+   "exams": [
+    "WAEC",
+    "NECO",
+    "UTME"
+   ],
+   "level": "SS1"
+  },
+  {
+   "book": "Book One",
+   "n": 2,
+   "title": "Motion 1",
+   "match": "full",
+   "existing": [
+    "chapter-2-motion-distance-displacement-speed-and-velocity.html",
+    "chapter-3-equations-of-motion-and-motion-graphs.html"
+   ],
+   "blurb": "Distance, displacement, speed, velocity, acceleration and motion graphs",
+   "exams": [
+    "WAEC",
+    "NECO",
+    "UTME"
+   ],
+   "level": "SS1"
+  },
+  {
+   "book": "Book One",
+   "n": 3,
+   "title": "Work, Energy and Power",
+   "match": "full",
+   "existing": [
+    "topic-3-work-energy-and-power.html"
+   ],
+   "blurb": "Work done, kinetic and potential energy, power and efficiency",
+   "exams": [
+    "WAEC",
+    "NECO",
+    "UTME"
+   ],
+   "level": "SS1"
+  },
+  {
+   "book": "Book One",
+   "n": 4,
+   "title": "Heat Energy 1",
+   "match": "full",
+   "existing": [
+    "topic-4-heat-energy-1.html"
+   ],
+   "blurb": "Heat and temperature, thermal expansion, change of state and heat transfer",
+   "exams": [
+    "WAEC",
+    "NECO",
+    "UTME"
+   ],
+   "level": "SS1"
+  },
+  {
+   "book": "Book One",
+   "n": 5,
+   "title": "Electric Charges",
+   "match": "full",
+   "existing": [
+    "topic-5-electric-charges.html"
+   ],
+   "blurb": "Electric charge, charging by friction and induction, gold-leaf electroscope",
+   "exams": [
+    "WAEC",
+    "NECO",
+    "UTME"
+   ],
+   "level": "SS1"
+  },
+  {
+   "book": "Book One",
+   "n": 6,
+   "title": "Description and Property of Fields",
+   "match": "full",
+   "existing": [
+    "topic-6-description-and-property-of-fields.html"
+   ],
+   "blurb": "Fields around masses, charges and magnets; field lines and strength",
+   "exams": [
+    "WAEC",
+    "NECO",
+    "UTME"
+   ],
+   "level": "SS1"
+  },
+  {
+   "book": "Book One",
+   "n": 7,
+   "title": "Electric Field",
+   "match": "full",
+   "existing": [
+    "topic-7-electric-field.html"
+   ],
+   "blurb": "Electric field patterns, potential and capacitance in outline",
+   "exams": [
+    "WAEC",
+    "NECO",
+    "UTME"
+   ],
+   "level": "SS1"
+  },
+  {
+   "book": "Book One",
+   "n": 8,
+   "title": "Particle Nature of Matter",
+   "match": "full",
+   "existing": [
+    "topic-8-particle-nature-of-matter.html"
+   ],
+   "blurb": "Kinetic theory, Brownian motion and states of matter",
+   "exams": [
+    "WAEC",
+    "NECO",
+    "UTME"
+   ],
+   "level": "SS1"
+  },
+  {
+   "book": "Book One",
+   "n": 9,
+   "title": "Elastic Properties of Solids",
+   "match": "full",
+   "existing": [
+    "topic-9-elastic-properties-of-solids.html"
+   ],
+   "blurb": "Hooke's law, Young modulus and energy stored in a stretched wire",
+   "exams": [
+    "WAEC",
+    "NECO",
+    "UTME"
+   ],
+   "level": "SS1"
+  },
+  {
+   "book": "Book One",
+   "n": 10,
+   "title": "Crystal Structure",
+   "match": "full",
+   "existing": [
+    "topic-10-crystal-structure.html"
+   ],
+   "blurb": "Crystal structure, amorphous and crystalline solids",
+   "exams": [
+    "WAEC",
+    "NECO",
+    "UTME"
+   ],
+   "level": "SS1"
+  },
+  {
+   "book": "Book One",
+   "n": 11,
+   "title": "Fluids at Rest and in Motion",
+   "match": "full",
+   "existing": [
+    "topic-11-fluids-at-rest-and-in-motion.html"
+   ],
+   "blurb": "Pressure, upthrust, Archimedes' principle and floating",
+   "exams": [
+    "WAEC",
+    "NECO",
+    "UTME"
+   ],
+   "level": "SS1"
+  },
+  {
+   "book": "Book Two",
+   "n": 12,
+   "title": "Scalars and Vectors",
+   "match": "full",
+   "existing": [
+    "topic-12-scalars-and-vectors.html"
+   ],
+   "blurb": "Resultant of vectors, resolution and vector diagrams",
+   "exams": [
+    "WAEC",
+    "NECO",
+    "UTME"
+   ],
+   "level": "SS2"
+  },
+  {
+   "book": "Book Two",
+   "n": 13,
+   "title": "Motion 2",
+   "match": "full",
+   "existing": [
+    "topic-13-motion-2.html"
+   ],
+   "blurb": "Equations of motion, free fall and graphs in greater depth",
+   "exams": [
+    "WAEC",
+    "NECO",
+    "UTME"
+   ],
+   "level": "SS2"
+  },
+  {
+   "book": "Book Two",
+   "n": 14,
+   "title": "Projectiles",
+   "match": "full",
+   "existing": [
+    "topic-14-projectiles.html"
+   ],
+   "blurb": "Projectile range, maximum height and time of flight",
+   "exams": [
+    "WAEC",
+    "NECO",
+    "UTME"
+   ],
+   "level": "SS2"
+  },
+  {
+   "book": "Book Two",
+   "n": 15,
+   "title": "Equilibrium of Forces",
+   "match": "full",
+   "existing": [
+    "topic-15-equilibrium-of-forces.html"
+   ],
+   "blurb": "Resultant and equilibrant, moments, centre of gravity and stability",
+   "exams": [
+    "WAEC",
+    "NECO",
+    "UTME"
+   ],
+   "level": "SS2"
+  },
+  {
+   "book": "Book Two",
+   "n": 16,
+   "title": "Simple Harmonic Motion (S.H.M)",
+   "match": "full",
+   "existing": [
+    "topic-16-simple-harmonic-motion.html"
+   ],
+   "blurb": "Oscillations, pendulum, mass-spring systems and resonance",
+   "exams": [
+    "WAEC",
+    "NECO",
+    "UTME"
+   ],
+   "level": "SS2"
+  },
+  {
+   "book": "Book Two",
+   "n": 17,
+   "title": "Linear Momentum",
+   "match": "full",
+   "existing": [
+    "topic-17-linear-momentum.html"
+   ],
+   "blurb": "Momentum, impulse and collisions",
+   "exams": [
+    "WAEC",
+    "NECO",
+    "UTME"
+   ],
+   "level": "SS2"
+  },
+  {
+   "book": "Book Two",
+   "n": 18,
+   "title": "Mechanical Energy and Machines",
+   "match": "full",
+   "existing": [
+    "topic-18-mechanical-energy-and-machines.html"
+   ],
+   "blurb": "Mechanical energy, simple machines, mechanical advantage and efficiency",
+   "exams": [
+    "WAEC",
+    "NECO",
+    "UTME"
+   ],
+   "level": "SS2"
+  },
+  {
+   "book": "Book Two",
+   "n": 19,
+   "title": "Heat Energy 2: Temperature and Its Measurement",
+   "match": "full",
+   "existing": [
+    "topic-19-temperature-and-its-measurement.html"
+   ],
+   "blurb": "Thermometers, temperature scales and fixed points",
+   "exams": [
+    "WAEC",
+    "NECO",
+    "UTME"
+   ],
+   "level": "SS2"
+  },
+  {
+   "book": "Book Two",
+   "n": 20,
+   "title": "Measurement of Heat Energy",
+   "match": "full",
+   "existing": [
+    "topic-20-measurement-of-heat-energy.html"
+   ],
+   "blurb": "Specific heat capacity, latent heat and calorimetry",
+   "exams": [
+    "WAEC",
+    "NECO",
+    "UTME"
+   ],
+   "level": "SS2"
+  },
+  {
+   "book": "Book Two",
+   "n": 21,
+   "title": "The Gas Laws",
+   "match": "full",
+   "existing": [
+    "topic-21-the-gas-laws.html"
+   ],
+   "blurb": "Boyle's, Charles' and pressure laws; ideal gas equation",
+   "exams": [
+    "WAEC",
+    "NECO",
+    "UTME"
+   ],
+   "level": "SS2"
+  },
+  {
+   "book": "Book Two",
+   "n": 22,
+   "title": "Waves",
+   "match": "full",
+   "existing": [
+    "topic-22-waves.html"
+   ],
+   "blurb": "Wave properties, reflection, refraction, diffraction and interference",
+   "exams": [
+    "WAEC",
+    "NECO",
+    "UTME"
+   ],
+   "level": "SS2"
+  },
+  {
+   "book": "Book Two",
+   "n": 23,
+   "title": "Light Waves",
+   "match": "full",
+   "existing": [
+    "topic-23-light-waves.html"
+   ],
+   "blurb": "Reflection and refraction of light, mirrors and lenses",
+   "exams": [
+    "WAEC",
+    "NECO",
+    "UTME"
+   ],
+   "level": "SS2"
+  },
+  {
+   "book": "Book Two",
+   "n": 24,
+   "title": "Refraction of Light Waves",
+   "match": "full",
+   "existing": [
+    "topic-24-refraction-of-light-waves.html"
+   ],
+   "blurb": "Refractive index, total internal reflection and optical fibres",
+   "exams": [
+    "WAEC",
+    "NECO",
+    "UTME"
+   ],
+   "level": "SS2"
+  },
+  {
+   "book": "Book Two",
+   "n": 25,
+   "title": "Optical Instruments and Their Applications",
+   "match": "full",
+   "existing": [
+    "topic-25-optical-instruments-and-their-applications.html"
+   ],
+   "blurb": "Microscope, telescope, camera, projector and the human eye",
+   "exams": [
+    "WAEC",
+    "NECO",
+    "UTME"
+   ],
+   "level": "SS2"
+  },
+  {
+   "book": "Book Two",
+   "n": 26,
+   "title": "Sound Waves",
+   "match": "full",
+   "existing": [
+    "topic-26-sound-waves.html"
+   ],
+   "blurb": "Production and propagation of sound, echoes and resonance",
+   "exams": [
+    "WAEC",
+    "NECO",
+    "UTME"
+   ],
+   "level": "SS2"
+  },
+  {
+   "book": "Book Two",
+   "n": 27,
+   "title": "Pressure in Fluids",
+   "match": "full",
+   "existing": [
+    "topic-27-pressure-in-fluids.html"
+   ],
+   "blurb": "Pressure in liquids and gases, manometers and barometers",
+   "exams": [
+    "WAEC",
+    "NECO",
+    "UTME"
+   ],
+   "level": "SS2"
+  },
+  {
+   "book": "Book Three",
+   "n": 28,
+   "title": "Electromagnetic Waves",
+   "match": "full",
+   "existing": [
+    "topic-28-electromagnetic-waves.html"
+   ],
+   "blurb": "Electromagnetic spectrum, uses and dangers of each radiation",
+   "exams": [
+    "WAEC",
+    "NECO",
+    "UTME"
+   ],
+   "level": "SS3"
+  },
+  {
+   "book": "Book Three",
+   "n": 29,
+   "title": "Gravitational Field",
+   "match": "full",
+   "existing": [
+    "topic-29-gravitational-field.html"
+   ],
+   "blurb": "Gravitational field strength, potential and satellites in outline",
+   "exams": [
+    "WAEC",
+    "NECO",
+    "UTME"
+   ],
+   "level": "SS3"
+  },
+  {
+   "book": "Book Three",
+   "n": 30,
+   "title": "Electric Field",
+   "match": "full",
+   "existing": [
+    "topic-30-electric-field.html"
+   ],
+   "blurb": "Electric field strength, potential difference and capacitance",
+   "exams": [
+    "WAEC",
+    "NECO",
+    "UTME"
+   ],
+   "level": "SS3"
+  },
+  {
+   "book": "Book Three",
+   "n": 31,
+   "title": "Current Electricity",
+   "match": "full",
+   "existing": [
+    "topic-31-current-electricity.html"
+   ],
+   "blurb": "Current, voltage, resistance, Ohm's law and electrical power",
+   "exams": [
+    "WAEC",
+    "NECO",
+    "UTME"
+   ],
+   "level": "SS3"
+  },
+  {
+   "book": "Book Three",
+   "n": 32,
+   "title": "Electrical Conduction Through Liquids and Gases",
+   "match": "full",
+   "existing": [
+    "topic-32-electrical-conduction-through-liquids-and-gases.html"
+   ],
+   "blurb": "Electrolysis, conduction in gases and cathode rays",
+   "exams": [
+    "WAEC",
+    "NECO",
+    "UTME"
+   ],
+   "level": "SS3"
+  },
+  {
+   "book": "Book Three",
+   "n": 33,
+   "title": "Magnetic Field",
+   "match": "full",
+   "existing": [
+    "topic-33-magnetic-field.html"
+   ],
+   "blurb": "Magnetic fields, electromagnets, force on a conductor and motors",
+   "exams": [
+    "WAEC",
+    "NECO",
+    "UTME"
+   ],
+   "level": "SS3"
+  },
+  {
+   "book": "Book Three",
+   "n": 34,
+   "title": "Electromagnetic Field",
+   "match": "full",
+   "existing": [
+    "topic-34-electromagnetic-field.html"
+   ],
+   "blurb": "Electromagnetic induction, generators and transformers",
+   "exams": [
+    "WAEC",
+    "NECO",
+    "UTME"
+   ],
+   "level": "SS3"
+  },
+  {
+   "book": "Book Three",
+   "n": 35,
+   "title": "Simple Alternating Current (A.C.) Circuits",
+   "match": "full",
+   "existing": [
+    "topic-35-simple-alternating-current-circuits.html"
+   ],
+   "blurb": "Alternating current, reactance, impedance and resonance",
+   "exams": [
+    "WAEC",
+    "NECO",
+    "UTME"
+   ],
+   "level": "SS3"
+  },
+  {
+   "book": "Book Three",
+   "n": 36,
+   "title": "Models of the Atom",
+   "match": "full",
+   "existing": [
+    "topic-36-models-of-the-atom.html"
+   ],
+   "blurb": "Atomic models, spectra and the nuclear atom",
+   "exams": [
+    "WAEC",
+    "NECO",
+    "UTME"
+   ],
+   "level": "SS3"
+  },
+  {
+   "book": "Book Three",
+   "n": 37,
+   "title": "Radioactivity, Nuclear Reactions",
+   "match": "full",
+   "existing": [
+    "topic-37-radioactivity-and-nuclear-reactions.html"
+   ],
+   "blurb": "Radioactive decay, half-life and nuclear reactions",
+   "exams": [
+    "WAEC",
+    "NECO",
+    "UTME"
+   ],
+   "level": "SS3"
+  },
+  {
+   "book": "Book Three",
+   "n": 38,
+   "title": "Energy Quantization",
+   "match": "full",
+   "existing": [
+    "topic-38-energy-quantization.html"
+   ],
+   "blurb": "Photons, photoelectric effect and energy levels",
+   "exams": [
+    "WAEC",
+    "NECO",
+    "UTME"
+   ],
+   "level": "SS3"
+  },
+  {
+   "book": "Book Three",
+   "n": 39,
+   "title": "Wave-Particle Paradox",
+   "match": "full",
+   "existing": [
+    "topic-39-wave-particle-paradox.html"
+   ],
+   "blurb": "Wave-particle duality and uncertainty in outline",
+   "exams": [
+    "WAEC",
+    "NECO",
+    "UTME"
+   ],
+   "level": "SS3"
+  },
+  {
+   "book": "Book Three",
+   "n": 40,
+   "title": "Basic Electronics",
+   "match": "full",
+   "existing": [
+    "topic-40-basic-electronics.html"
+   ],
+   "blurb": "Semiconductors, diodes, transistors and logic gates",
+   "exams": [
+    "WAEC",
+    "NECO",
+    "UTME"
+   ],
+   "level": "SS3"
+  },
+  {
+   "book": "Book Three",
+   "n": 41,
+   "title": "Rockets and Satellites",
+   "match": "full",
+   "existing": [
+    "topic-41-rockets-and-satellites.html"
+   ],
+   "blurb": "Rockets, satellites, orbits and escape velocity",
+   "exams": [
+    "WAEC",
+    "NECO",
+    "UTME"
+   ],
+   "level": "SS3"
+  }
+ ],
+ "extras": [
+  {
+   "title": "Physics Practical",
+   "existing": [
+    "physics-practical.html"
+   ],
+   "match": "full",
+   "level": "SS3",
+   "exams": [
+    "WAEC",
+    "NECO"
+   ],
+   "blurb": "Practical skills, measurements, graphs and examination technique",
+   "note": "Listed after topic 41 in the textbook, before Answers."
+  }
+ ]
+}

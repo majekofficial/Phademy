@@ -1,0 +1,455 @@
+{
+ "subject": "Biology",
+ "slug": "biology",
+ "icon": "leaf",
+ "blurb": "Cells, nutrition, transport, coordination, heredity, ecology and first aid — in textbook chapter order, One to Twenty-Five.",
+ "description": "Read Biology lessons in textbook chapter order (Chapters One to Twenty-Five, plus Practical) with worked examples, summaries and key terms. Free on Phademy, no sign-up.",
+ "intro": "Lessons follow <strong>textbook chapter order</strong> — Chapters One to Twenty-Five, then Practical — not class levels. Class (SS1–SS3) and WAEC/NECO/UTME are shown as small tags on each chapter. <strong>All 25 chapters are live now.</strong> Where a chapter is taught inside a combined lesson, the link takes you straight to that section.",
+ "practise_tag": "19 questions live",
+ "practise_text": "Topic quizzes for Biology are live on the Practise page, with more being added. Each lesson also ends with review questions and worked answers you can use now.",
+ "area_name": "Chapters One to Twenty-Five",
+ "source": "Ibrahim's textbook contents pages (Chapters One to Twenty Five, no book divisions)",
+ "status": "APPLIED 2026-12-24: Ibrahim approved applying his textbook order. Hub generated from this file by _src/build_subject_indexes.py; lesson URLs unchanged; First Aid (25) lesson written and linked.",
+ "topics": [
+  {
+   "n": 1,
+   "title": "Science of Living Things",
+   "match": "full",
+   "existing": [
+    "chapter-1-introduction-to-biology-and-the-scientific-method.html"
+   ],
+   "blurb": "What biology is, branches, scientific method, laboratory safety and the microscope",
+   "exams": [
+    "WAEC",
+    "NECO",
+    "UTME"
+   ],
+   "level": "SS1"
+  },
+  {
+   "n": 2,
+   "title": "Recognizing Living Things",
+   "match": "full",
+   "existing": [
+    "chapter-2-characteristics-of-living-things-and-levels-of-organisation.html"
+   ],
+   "blurb": "Characteristics of living things and levels of organisation",
+   "exams": [
+    "WAEC",
+    "NECO",
+    "UTME"
+   ],
+   "level": "SS1"
+  },
+  {
+   "n": 3,
+   "title": "Classification of Living Things",
+   "match": "full",
+   "existing": [
+    "chapter-5-classification-of-living-things.html",
+    "chapter-6-monera-protista-fungi-and-viruses.html",
+    "chapter-7-kingdom-plantae.html",
+    "chapter-8-kingdom-animalia.html"
+   ],
+   "blurb": "Kingdoms, classification keys, plants and animals",
+   "exams": [
+    "WAEC",
+    "NECO",
+    "UTME"
+   ],
+   "level": "SS1"
+  },
+  {
+   "n": 4,
+   "title": "The Cell",
+   "match": "full",
+   "existing": [
+    "chapter-3-the-cell-structure-and-function.html"
+   ],
+   "blurb": "Cell structure, organelles and specialised cells",
+   "exams": [
+    "WAEC",
+    "NECO",
+    "UTME"
+   ],
+   "level": "SS1"
+  },
+  {
+   "n": 5,
+   "title": "The Cell and Its Environment",
+   "match": "full",
+   "existing": [
+    "chapter-4-movement-of-substances-into-and-out-of-cells.html"
+   ],
+   "blurb": "Diffusion, osmosis and active transport",
+   "exams": [
+    "WAEC",
+    "NECO",
+    "UTME"
+   ],
+   "level": "SS1"
+  },
+  {
+   "n": 6,
+   "title": "Nutrition",
+   "match": "full",
+   "existing": [
+    "chapter-9-nutrition-in-plants.html",
+    "chapter-10-nutrition-in-animals.html"
+   ],
+   "blurb": "Photosynthesis, food substances, balanced diet and food tests",
+   "exams": [
+    "WAEC",
+    "NECO",
+    "UTME"
+   ],
+   "level": "SS1"
+  },
+  {
+   "n": 7,
+   "title": "Feeding Mechanism and Digestive System",
+   "match": "partial",
+   "existing": [
+    "chapter-10-nutrition-in-animals.html"
+   ],
+   "blurb": "Teeth, the human digestive system and feeding in other animals",
+   "exams": [
+    "WAEC",
+    "NECO",
+    "UTME"
+   ],
+   "anchors": {
+    "chapter-10-nutrition-in-animals.html": "the-human-digestive-system"
+   },
+   "level": "SS1"
+  },
+  {
+   "n": 8,
+   "title": "Transport System",
+   "match": "full",
+   "existing": [
+    "chapter-12-transport-in-plants.html",
+    "chapter-13-transport-in-animals.html"
+   ],
+   "blurb": "Transport in plants and animals, blood and the heart",
+   "exams": [
+    "WAEC",
+    "NECO",
+    "UTME"
+   ],
+   "level": "SS2"
+  },
+  {
+   "n": 9,
+   "title": "Respiratory System",
+   "match": "full",
+   "existing": [
+    "chapter-14-respiration.html"
+   ],
+   "blurb": "Aerobic and anaerobic respiration, gaseous exchange and breathing",
+   "exams": [
+    "WAEC",
+    "NECO",
+    "UTME"
+   ],
+   "level": "SS2"
+  },
+  {
+   "n": 10,
+   "title": "Excretory System",
+   "match": "partial",
+   "existing": [
+    "chapter-15-excretion-and-homeostasis.html"
+   ],
+   "blurb": "Kidney, urine formation, skin and liver",
+   "exams": [
+    "WAEC",
+    "NECO",
+    "UTME"
+   ],
+   "anchors": {
+    "chapter-15-excretion-and-homeostasis.html": "excretion-1"
+   },
+   "level": "SS2"
+  },
+  {
+   "n": 11,
+   "title": "Regulation of Internal Environment (Homoeostasis)",
+   "match": "partial",
+   "existing": [
+    "chapter-15-excretion-and-homeostasis.html"
+   ],
+   "blurb": "Water balance, temperature control and feedback",
+   "exams": [
+    "WAEC",
+    "NECO",
+    "UTME"
+   ],
+   "anchors": {
+    "chapter-15-excretion-and-homeostasis.html": "homeostasis"
+   },
+   "level": "SS2"
+  },
+  {
+   "n": 12,
+   "title": "Nervous Co-ordination",
+   "match": "partial",
+   "existing": [
+    "chapter-17-coordination-i-the-nervous-system-and-sense-organs.html"
+   ],
+   "blurb": "Neurones, reflex action and the brain",
+   "exams": [
+    "WAEC",
+    "NECO",
+    "UTME"
+   ],
+   "anchors": {
+    "chapter-17-coordination-i-the-nervous-system-and-sense-organs.html": "organisation-of-the-human-nervous-system"
+   },
+   "level": "SS2"
+  },
+  {
+   "n": 13,
+   "title": "Endocrine Glands and Their Hormones",
+   "match": "full",
+   "existing": [
+    "chapter-18-coordination-ii-hormones-and-plant-responses.html"
+   ],
+   "blurb": "Endocrine glands, hormones and plant growth substances",
+   "exams": [
+    "WAEC",
+    "NECO",
+    "UTME"
+   ],
+   "level": "SS2"
+  },
+  {
+   "n": 14,
+   "title": "Sense Organ",
+   "match": "partial",
+   "existing": [
+    "chapter-17-coordination-i-the-nervous-system-and-sense-organs.html"
+   ],
+   "blurb": "Eye, ear, nose, tongue and skin",
+   "exams": [
+    "WAEC",
+    "NECO",
+    "UTME"
+   ],
+   "anchors": {
+    "chapter-17-coordination-i-the-nervous-system-and-sense-organs.html": "the-eye"
+   },
+   "level": "SS2"
+  },
+  {
+   "n": 15,
+   "title": "Irritability (Sensitivity)",
+   "match": "partial",
+   "existing": [
+    "chapter-18-coordination-ii-hormones-and-plant-responses.html"
+   ],
+   "blurb": "Responses in plants: tropisms and auxins",
+   "exams": [
+    "WAEC",
+    "NECO",
+    "UTME"
+   ],
+   "anchors": {
+    "chapter-18-coordination-ii-hormones-and-plant-responses.html": "responses-in-plants-tropisms"
+   },
+   "level": "SS2"
+  },
+  {
+   "n": 16,
+   "title": "Supporting Tissues in Plant",
+   "match": "partial",
+   "existing": [
+    "chapter-16-support-and-movement.html"
+   ],
+   "blurb": "Supporting tissues in plants, skeleton, bone and cartilage",
+   "exams": [
+    "WAEC",
+    "NECO",
+    "UTME"
+   ],
+   "anchors": {
+    "chapter-16-support-and-movement.html": "support-in-plants"
+   },
+   "level": "SS2"
+  },
+  {
+   "n": 17,
+   "title": "Movement",
+   "match": "partial",
+   "existing": [
+    "chapter-16-support-and-movement.html"
+   ],
+   "blurb": "Joints, muscles and locomotion in animals",
+   "exams": [
+    "WAEC",
+    "NECO",
+    "UTME"
+   ],
+   "anchors": {
+    "chapter-16-support-and-movement.html": "muscles-and-movement"
+   },
+   "level": "SS2"
+  },
+  {
+   "n": 18,
+   "title": "Reproduction",
+   "match": "full",
+   "existing": [
+    "chapter-20-reproduction-in-plants.html",
+    "chapter-21-reproduction-and-growth-in-animals.html"
+   ],
+   "blurb": "Reproduction in plants and animals",
+   "exams": [
+    "WAEC",
+    "NECO",
+    "UTME"
+   ],
+   "level": "SS2"
+  },
+  {
+   "n": 19,
+   "title": "Growth",
+   "match": "partial",
+   "existing": [
+    "chapter-21-reproduction-and-growth-in-animals.html",
+    "chapter-19-cell-division-and-chromosomes.html"
+   ],
+   "blurb": "Growth and development, metamorphosis and cell division",
+   "exams": [
+    "WAEC",
+    "NECO",
+    "UTME"
+   ],
+   "anchors": {
+    "chapter-21-reproduction-and-growth-in-animals.html": "growth-and-development",
+    "chapter-19-cell-division-and-chromosomes.html": "the-cell-cycle"
+   },
+   "level": "SS2"
+  },
+  {
+   "n": 20,
+   "title": "Biology of Heredity (Genetics) & Variation",
+   "match": "full",
+   "existing": [
+    "chapter-23-heredity-genetics.html",
+    "chapter-24-variation.html",
+    "chapter-19-cell-division-and-chromosomes.html"
+   ],
+   "blurb": "Mendel, inheritance, variation, mutation and selective breeding",
+   "exams": [
+    "WAEC",
+    "NECO",
+    "UTME"
+   ],
+   "level": "SS3"
+  },
+  {
+   "n": 21,
+   "title": "Relevance of Biology in Agriculture",
+   "match": "partial",
+   "existing": [
+    "chapter-30-applied-biology-biotechnology-and-food-production.html"
+   ],
+   "blurb": "Agriculture, food production and biotechnology",
+   "exams": [
+    "WAEC",
+    "NECO",
+    "UTME"
+   ],
+   "anchors": {
+    "chapter-30-applied-biology-biotechnology-and-food-production.html": "agriculture-and-food-production"
+   },
+   "level": "SS3"
+  },
+  {
+   "n": 22,
+   "title": "Microorganisms Around Us and Towards Better Health",
+   "match": "partial",
+   "existing": [
+    "chapter-29-microorganisms-disease-and-public-health.html",
+    "chapter-28-parasitism-pests-and-vectors.html"
+   ],
+   "blurb": "Microorganisms, disease, immunity, parasites and public health",
+   "exams": [
+    "WAEC",
+    "NECO",
+    "UTME"
+   ],
+   "anchors": {
+    "chapter-29-microorganisms-disease-and-public-health.html": "health-and-disease",
+    "chapter-28-parasitism-pests-and-vectors.html": "parasitism"
+   },
+   "level": "SS3"
+  },
+  {
+   "n": 23,
+   "title": "Ecology",
+   "match": "full",
+   "existing": [
+    "chapter-11-ecology-i-basic-concepts.html",
+    "chapter-22-ecology-ii-energy-relationships-and-cycles.html",
+    "chapter-26-adaptation-of-organisms.html",
+    "chapter-27-ecology-iii-population-pollution-and-conservation.html"
+   ],
+   "blurb": "Ecosystems, food chains, nutrient cycles, population and conservation",
+   "exams": [
+    "WAEC",
+    "NECO",
+    "UTME"
+   ],
+   "level": "SS1"
+  },
+  {
+   "n": 24,
+   "title": "Evolution (History of Life)",
+   "match": "full",
+   "existing": [
+    "chapter-25-evolution.html",
+    "chapter-26-adaptation-of-organisms.html"
+   ],
+   "blurb": "Evidence for evolution, natural selection and adaptation",
+   "exams": [
+    "WAEC",
+    "NECO",
+    "UTME"
+   ],
+   "level": "SS3"
+  },
+  {
+   "n": 25,
+   "title": "First Aid",
+   "match": "full",
+   "existing": [
+    "topic-25-first-aid.html"
+   ],
+   "blurb": "Bleeding, burns, fractures, choking, poisoning and saving life before hospital",
+   "exams": [
+    "WAEC",
+    "NECO",
+    "UTME"
+   ],
+   "level": "SS3"
+  }
+ ],
+ "extras": [
+  {
+   "title": "Biology Practical and Alternative to Practical",
+   "existing": [
+    "chapter-31-practical-biology-and-examination-skills.html"
+   ],
+   "match": "full",
+   "level": "SS3",
+   "exams": [
+    "WAEC",
+    "NECO"
+   ],
+   "blurb": "Practical skills, planning experiments and examination technique",
+   "note": "Listed after Chapter Twenty-Five in the textbook, with Exercise and Answers."
+  }
+ ]
+}
