@@ -329,3 +329,24 @@ details.fold.bar>.fold-body{padding:2px 12px 6px;border-top:1px solid var(--line
 .row.chapter .fold-body p{margin:0}
 .row.chapter .fold-body p.also{margin-top:5px}
 .row.chapter .fold-body a{color:var(--teal);font-weight:600}
+
+/* ===== Rebuild round 4 (2026-12-26): live-vs-preview mismatch.
+   Root cause was stale cached CSS (asset version never changed)
+   against new HTML. These rules also harden the card layout so it
+   cannot depend on older .row styles, and kill every default
+   summary marker so only the one chevron shows. ===== */
+details.fold.bar>summary{list-style:none}
+details.fold.bar>summary::marker{content:""}
+details.fold.bar>summary::-webkit-details-marker{display:none}
+.row.chapter{display:flex;align-items:flex-start}
+.row.chapter .num{flex:none;align-self:flex-start;display:grid;place-items:center}
+.row.chapter .ch-top .tag.read,.row.chapter .ch-top .tag.soon{margin-left:auto}
+.row.chapter details.fold.bar.view-content{display:block;width:100%;box-sizing:border-box}
+.row.chapter details.fold.bar.view-content>summary{display:flex;width:100%;box-sizing:border-box}
+/* A+ / A- scale the whole reader, headings and bars included */
+.reader h2{font-size:1.12em}
+.reader h3{font-size:1em}
+.reader details.fold.bar>summary .fold-t{font-size:.94em}
+.reader .practice-card p{font-size:.92em}
+#fdn,#fup{min-width:44px;min-height:38px;touch-action:manipulation}
+#fdn:disabled,#fup:disabled{opacity:.45}
