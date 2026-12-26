@@ -67,6 +67,260 @@ def load_partial(name, seen=()):
     return INCLUDE.sub(lambda m: load_partial(m.group(1), seen + (name,)).rstrip("\n"), text)
 
 
+# --- Rebuild round 1 transforms (2026-12-26, Ibrahim's spec) -----------------
+# Lessons keep only the chapter teaching the topic/subtopics. Learning
+# objectives, common mistakes, examination notes, standalone worked-example
+# headings and end-of-lesson questions/answers are removed at build time.
+# Introduction, each Example and Chapter Summary become slim rectangular
+# collapsible bars labelled only with that word (no "tap to view").
+# Every lesson ends with a "Practice this topic" card.
+
+REMOVE_HEADING = re.compile(
+    r"^(learning objectives|common mistakes( and .*)?|examination notes|"
+    r"(part [a-c]: )?(mixed )?review questions|"
+    r"(part [a-c]: )?answers( and explanations)?|answers to .*|"
+    r"sample practice questions.*)$", re.I)
+INTRO_HEADING = re.compile(r"^introduction$", re.I)
+SUMMARY_HEADING = re.compile(r"^(part [a-c]: )?chapter summary( map)?$", re.I)
+WORKED_HEADING = re.compile(r"^worked examples?( \(.*\))?$|^worked example:.*$", re.I)
+H2_RE = re.compile(r"<h2([^>]*)>(.*?)</h2>", re.S)
+EXAMPLE_P_RE = re.compile(r"<p>\s*<strong>\s*Example\b.*?</p>", re.S)
+
+
+def _text(fragment):
+    return " ".join(re.sub(r"<[^>]+>", " ", fragment).split())
+
+
+def _bare(heading):
+    return re.sub(r"^[\d.]+\s*", "", _text(heading)).strip()
+
+
+def _bar(label, body, element_id=None):
+    id_attr = ' id="%s"' % element_id if element_id else ""
+    return ('<details class="fold bar"%s><summary><span class="fold-t">%s</span>'
+            '<span class="fold-chev" aria-hidden="true">▾</span></summary>'
+            '<div class="fold-body">%s</div></details>\n'
+            % (id_attr, label, body.strip()))
+
+
+def _examples_to_bars(body):
+    """Wrap each Example chunk in a slim bar; keep any preamble open."""
+    starts = [m.start() for m in EXAMPLE_P_RE.finditer(body)]
+    if not starts:
+        return _bar("Example", body)
+    out = [body[:starts[0]]]
+    for i, start in enumerate(starts):
+        end = starts[i + 1] if i + 1 < len(starts) else len(body)
+        out.append(_bar("Example", body[start:end]))
+    return "".join(out)
+
+
+def _inline_examples_to_bars(text):
+    """Wrap inline <p><strong>Example…</strong>…</p> + following list/table/
+    working block in an Example bar (teaching sections only)."""
+    pattern = re.compile(
+        r"(<p>\s*<strong>\s*(?:Worked [Ee]xample|Example)\b.*?</p>\s*"
+        r"(?:<(ul|ol|table|blockquote)\b.*?</\2>\s*)?"
+        r"(?:<div class=\"working\">.*?</div>\s*)?)", re.S)
+    return pattern.sub(lambda m: _bar("Example", m.group(1)), text)
+
+
+def _question_counts():
+    counts = {}
+    data_dir = os.path.join(REPO, "data", "questions")
+    if os.path.isdir(data_dir):
+        for name in os.listdir(data_dir):
+            if name.endswith(".json") and name != "index.json":
+                with open(os.path.join(data_dir, name), encoding="utf-8") as fh:
+                    for question in json.load(fh):
+                        url = question.get("u", "")
+                        counts[url] = counts.get(url, 0) + 1
+    return counts
+
+
+QUESTION_COUNTS = None
+
+
+def transform_lesson(text, output):
+    global QUESTION_COUNTS
+    if QUESTION_COUNTS is None:
+        QUESTION_COUNTS = _question_counts()
+
+    # Existing fold cards: relabel, drop hints ("tap to view" etc.).
+    def relabel(match):
+        title = _bare(match.group(1))
+        if INTRO_HEADING.match(title):
+            label = "Introduction"
+        elif re.match(r"worked example", title, re.I):
+            label = "Example"
+        elif SUMMARY_HEADING.match(title):
+            label = "Chapter Summary"
+        else:
+            label = title
+        return ('<summary><span class="fold-t">%s</span>'
+                '<span class="fold-chev" aria-hidden="true">▾</span></summary>'
+                % label)
+    text = re.sub(
+        r'<summary><span class="fold-t">(.*?)</span>'
+        r'(?:<span class="fold-hint">.*?</span>)?'
+        r'<span class="fold-chev"[^>]*>.*?</span></summary>',
+        relabel, text, flags=re.S)
+    text = text.replace('<details class="fold"', '<details class="fold bar"')
+
+    # Section-level transform over <h2> segments.
+    matches = list(H2_RE.finditer(text))
+    removed_ids, bar_ids = set(), {}
+    segments = []
+    for i, match in enumerate(matches):
+        start = match.start()
+        end = matches[i + 1].start() if i + 1 < len(matches) else len(text)
+        for boundary in ('<section class="side">', '<section class="card side">'):
+            pos = text.find(boundary, match.end())
+            if pos != -1:
+                end = min(end, pos)
+        segments.append((match, start, end))
+
+    for match, start, end in reversed(segments):
+        attrs, heading = match.group(1), match.group(2)
+        bare = _bare(heading)
+        id_match = re.search(r'id="([^"]+)"', attrs)
+        element_id = id_match.group(1) if id_match else None
+        body = text[match.end():end]
+        # Trailing reader/article closers belong outside the segment.
+        tail = ""
+        tail_match = re.search(r"(\s*</div>\s*</article>.*)$", body, re.S)
+        if tail_match and ("side" not in body):
+            body, tail = body[:tail_match.start()], tail_match.group(1)
+        if REMOVE_HEADING.match(bare):
+            if element_id:
+                removed_ids.add(element_id)
+            # Keep any Example bars inside a removed section (round 2
+            # examples sit just before Chapter Summary).
+            kept = "".join(re.findall(
+                r'<details class="fold bar">.*?</details>\n',
+                _inline_examples_to_bars(body), re.S))
+            text = text[:start] + kept + tail + text[end:]
+        elif INTRO_HEADING.match(bare):
+            if element_id:
+                bar_ids[element_id] = "Introduction"
+            text = text[:start] + _bar("Introduction", body, element_id) + tail + text[end:]
+        elif SUMMARY_HEADING.match(bare):
+            if element_id:
+                bar_ids[element_id] = "Chapter Summary"
+            text = text[:start] + _bar("Chapter Summary", body, element_id) + tail + text[end:]
+        elif WORKED_HEADING.match(bare):
+            if element_id:
+                removed_ids.add(element_id)
+            if re.match(r"worked example:", bare, re.I):
+                replacement = _bar("Example", "<p><strong>%s</strong></p>%s"
+                                   % (_text(heading), body))
+            else:
+                replacement = _examples_to_bars(body)
+            text = text[:start] + replacement + tail + text[end:]
+
+    # Inline examples inside teaching sections.
+    text = _inline_examples_to_bars(text)
+
+    # <h3>Worked Example …</h3> subsections become Example bars too; the
+    # chunk runs to the next heading, bar or side section.
+    h3_examples = list(re.finditer(
+        r'<h3[^>]*>\s*Worked [Ee]xample.*?</h3>', text, re.S))
+    for match in reversed(h3_examples):
+        end = len(text)
+        for boundary in (r"<h2\b", r"<h3\b", r'<details class="fold bar"',
+                         r'<section class="side">', r'<section class="card side">'):
+            found = re.search(boundary, text[match.end():])
+            if found:
+                end = min(end, match.end() + found.start())
+        body = text[match.end():end]
+        tail = ""
+        tail_match = re.search(r"(\s*</div>\s*</article>.*)$", body, re.S)
+        if tail_match:
+            body, tail = body[:tail_match.start()], tail_match.group(1)
+        text = (text[:match.start()] + _bar("Example", body) + tail
+                + text[end:])
+
+    # Table of contents: drop removed entries, relabel bars, recount.
+    def toc_item(match):
+        href, label = match.group(1), _bare(match.group(2))
+        if href in removed_ids or REMOVE_HEADING.match(label) \
+                or WORKED_HEADING.match(label):
+            return ""
+        if href in bar_ids:
+            return match.group(0).replace(match.group(2), bar_ids[href])
+        return match.group(0)
+    text = re.sub(r'<li>\s*<a href="#([^"]+)">(.*?)</a>\s*</li>',
+                  toc_item, text, flags=re.S)
+    toc = re.search(r'(<details class="toc">.*?</details>)', text, re.S)
+    if toc:
+        count = toc.group(1).count('<a href="#')
+        fixed = re.sub(r"On this page \(\d+ sections\)",
+                       "On this page (%d sections)" % count, toc.group(1))
+        text = text[:toc.start()] + fixed + text[toc.end():]
+
+    # "Practice this topic" card replaces the old practise side-card.
+    root = "../" * output.count("/")
+    count = QUESTION_COUNTS.get(output, 0)
+    if count:
+        card = ('<section class="side"><div class="card practice-card">'
+                '<h2>Practice this topic</h2>'
+                '<p>%d practice question%s on this topic.</p>'
+                '<a class="practice-btn" href="%spractise.html">Start practice</a>'
+                '</div></section>\n'
+                % (count, "s" if count != 1 else "", root))
+    else:
+        card = ('<section class="side"><div class="card practice-card">'
+                '<h2>Practice this topic</h2>'
+                '<p>Practice questions for this topic are coming soon.</p>'
+                '</div></section>\n')
+    practise = re.search(
+        r'<section class="side">\s*<div class="card"[^>]*>\s*'
+        r'<div class="sec-h">\s*<h2>\s*Practise this topic\s*</h2>.*?</section>',
+        text, re.S)
+    if practise:
+        text = text[:practise.start()] + card + text[practise.end():]
+    elif "</article>" in text:
+        text = text.replace("</article>", "</article>\n" + card, 1)
+    return text
+
+
+def transform_calculator_shell(text, root):
+    """Calculator/tool pages wear the Phademy platform shell: same topbar,
+    drawer, footer and bottom nav as Learn pages. Calculator body, IDs and
+    JS hooks are untouched; the currency select (#cur) is kept compactly."""
+    if 'class="site-header"' not in text:
+        return text
+
+    def partial(name):
+        rendered = load_partial(name).replace("{{root}}", root)
+        return CURRENT.sub(
+            lambda m: ' aria-current="page"' if m.group(1) == "calculators" else "",
+            rendered)
+
+    topbar = partial("platform-topbar")
+    topbar = topbar.replace('data-theme-toggle', 'id="theme" data-theme-toggle')
+    topbar = topbar.replace(
+        '<a class="iconbtn" href="%ssearch.html"' % root,
+        '<select id="cur" class="cur-select" aria-label="Currency"></select>'
+        '<a class="iconbtn" href="%ssearch.html"' % root, 1)
+    header = ('%s\n<a class="skip" href="#main">Skip to content</a>\n'
+              '<header class="hero slim"><div class="wrap">%s</div></header>\n%s\n'
+              % (partial("platform-icons"), topbar, partial("platform-drawer")))
+    text = re.sub(r'<header class="site-header">.*?</header>\n', header,
+                  text, count=1, flags=re.S)
+    footer = partial("platform-footer") + "\n" + partial("platform-bnav") + "\n"
+    text = re.sub(r'<footer class="footer">.*?</footer>\n', footer,
+                  text, count=1, flags=re.S)
+    text = text.replace("<main>", '<main id="main">', 1)
+    if "platform.js" not in text:
+        text = text.replace(
+            "</body>",
+            '<script src="%sconsent.js?v=b6" defer></script>\n'
+            '<script src="%splatform.js?v=b6" defer></script>\n</body>'
+            % (root, root), 1)
+    return text
+
+
 def render(source_path):
     with open(source_path, encoding="utf-8") as fh:
         text = fh.read()
@@ -113,6 +367,10 @@ def render(source_path):
     text = CURRENT.sub(
         lambda m: ' aria-current="page"' if m.group(1) == nav else "", text
     )
+
+    if output.startswith("learn/") and not output.endswith("index.html"):
+        text = transform_lesson(text, output)
+    text = transform_calculator_shell(text, root)
 
     leftover = re.findall(r"\{\{[^}]+\}\}", text)
     if leftover:
