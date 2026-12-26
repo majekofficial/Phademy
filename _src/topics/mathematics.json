@@ -2,7 +2,7 @@
  "subject": "Mathematics",
  "slug": "mathematics",
  "icon": "sigma",
- "blurb": "Number, algebra, geometry, trigonometry, statistics and calculus — organised by topic, in textbook order.",
+ "blurb": "Number, algebra, geometry, trigonometry, statistics and calculus, organised by topic, in textbook order.",
  "description": "Read Mathematics lessons organised by topic in textbook order, with worked examples, summaries and review questions with answers. Free on Phademy, no sign-up.",
  "status": "PROVISIONAL order. Ibrahim will share the textbook topic list; reorder/rename areas and lessons here (src/topics/mathematics.json) and rerun src/build_subject_indexes.py + src/build.py. Lesson files/URLs do not change when order changes.",
  "areas": [

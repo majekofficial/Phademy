@@ -2,9 +2,9 @@
  "subject": "Chemistry",
  "slug": "chemistry",
  "icon": "flask",
- "blurb": "Atoms, the mole, acids and bases, rates, equilibrium, electrolysis, organic chemistry and practical skills — in textbook topic order, Book One to Book Three.",
+ "blurb": "Atoms, the mole, acids and bases, rates, equilibrium, electrolysis, organic chemistry and practical skills, in textbook topic order, Book One to Book Three.",
  "description": "Read Chemistry lessons in textbook topic order (Book One, Book Two and Book Three) with worked examples, summaries and key terms. Free on Phademy, no sign-up.",
- "intro": "Lessons follow <strong>textbook topic order</strong> — Book One (topics 1–9), Book Two (10–26) and Book Three (27–36) — not class levels. Class (SS1–SS3) and WAEC/NECO/UTME are shown as small tags on each topic. <strong>All 36 topics are live now.</strong> Where a topic is taught inside a combined lesson, the link takes you straight to that section.",
+ "intro": "Lessons follow <strong>textbook topic order</strong>: Book One (topics 1–9), Book Two (10–26) and Book Three (27–36), not class levels. Class (SS1–SS3) and WAEC/NECO/UTME are shown as small tags on each topic. <strong>All 36 topics are live now.</strong> Where a topic is taught inside a combined lesson, the link takes you straight to that section.",
  "source": "Ibrahim's textbook contents pages (Book One, Book Two, Book Three)",
  "status": "APPLIED 2026-12-24: Ibrahim approved applying his textbook order. Hub generated from this file by _src/build_subject_indexes.py; lesson URLs unchanged; Phosphorus (22) and Chemistry of Earth & Space (36) lessons written and linked.",
  "topics": [

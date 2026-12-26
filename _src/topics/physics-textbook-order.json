@@ -2,9 +2,9 @@
  "subject": "Physics",
  "slug": "physics",
  "icon": "zap",
- "blurb": "Measurement, motion, energy, heat, waves, electricity and modern physics — in textbook topic order, Book One to Book Three.",
+ "blurb": "Measurement, motion, energy, heat, waves, electricity and modern physics, in textbook topic order, Book One to Book Three.",
  "description": "Read Physics lessons in textbook topic order (Book One, Book Two and Book Three) with worked examples, summaries and key terms. Free on Phademy, no sign-up.",
- "intro": "Lessons follow <strong>textbook topic order</strong> — Book One (topics 1–11), Book Two (12–27) and Book Three (28–41) — not class levels. Class (SS1–SS3) and WAEC/NECO/UTME are shown as small tags on each topic. <strong>All 41 topics and the Physics Practical are live — the complete textbook.</strong> Scalars and Vectors (12) and Motion 2 (13) link to the sections already taught inside the motion lessons.",
+ "intro": "Lessons follow <strong>textbook topic order</strong>: Book One (topics 1–11), Book Two (12–27) and Book Three (28–41), not class levels. Class (SS1–SS3) and WAEC/NECO/UTME are shown as small tags on each topic. <strong>All 41 topics and the Physics Practical are live: the complete textbook.</strong> Scalars and Vectors (12) and Motion 2 (13) link to the sections already taught inside the motion lessons.",
  "source": "Ibrahim's textbook contents pages (Book One, Book Two, Book Three)",
  "status": "COMPLETE 2026-12-24: all 41 topics + Physics Practical written in Ibrahim order, house style, wired and verified locally. Not pushed/live.",
  "topics": [

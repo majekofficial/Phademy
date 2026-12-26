@@ -95,20 +95,44 @@ def render(d):
         out += [f'    <section class="card" aria-labelledby="{aid}">', '      <div class="sec-h">',
                 f'        <h2 id="{aid}">{area["name"]}</h2>', f'        <span class="tag">{tag}</span>', '      </div>']
         for i, l in enumerate(area["lessons"], 1):
+            # Rebuild round 3 (2026-12-26): compact chapter card. Title,
+            # slim tags and Read stay visible; chapter content (subtopics
+            # and "Also in" links) hides in a "View content" bar, same
+            # style as the Example/Introduction bars in lessons.
             tags = " · ".join(x for x in [l.get("level", "")] + l.get("exams", []) if x)
-            small = f'{html.escape(l["blurb"], quote=False)} <span class="tag">{tags}</span>' if l.get("blurb") else f'<span class="tag">{tags}</span>'
             num = l.get("n", i)
-            if l.get("file"):
-                href = l["file"] + ("#" + l["anchor"] if l.get("anchor") else "")
+            content = ""
+            if l.get("blurb") or l.get("also"):
+                body = ""
+                if l.get("blurb"):
+                    body += f'<p>{html.escape(l["blurb"], quote=False)}</p>'
                 if l.get("also"):
                     also = " · ".join(
                         f'<a href="{a["file"] + ("#" + a["anchor"] if a.get("anchor") else "")}">{html.escape(a["label"], quote=False)}</a>'
                         for a in l["also"])
-                    out.append(f'      <div class="row" data-u="learn/{slug}/{l["file"]}"><span class="num">{num}</span><div><strong><a href="{href}">{html.escape(l["title"], quote=False)}</a></strong><small>{small}<br>Also in: {also}</small></div><span class="tag">Read</span><svg class="i chev" aria-hidden="true"><use href="#chev"/></svg></div>')
-                else:
-                    out.append(f'      <a class="row" data-u="learn/{slug}/{l["file"]}" href="{href}"><span class="num">{num}</span><div><strong>{html.escape(l["title"], quote=False)}</strong><small>{small}</small></div><span class="tag">Read</span><svg class="i chev" aria-hidden="true"><use href="#chev"/></svg></a>')
+                    body += f'<p class="also">Also in: {also}</p>'
+                content = ('<details class="fold bar view-content"><summary>'
+                           '<span class="fold-t">View content</span>'
+                           '<span class="fold-chev" aria-hidden="true">▾</span>'
+                           f'</summary><div class="fold-body">{body}</div></details>')
+            tags_html = f'<p class="ch-tags">{tags}</p>' if tags else ""
+            if l.get("file"):
+                href = l["file"] + ("#" + l["anchor"] if l.get("anchor") else "")
+                out.append(
+                    f'      <div class="row chapter" data-u="learn/{slug}/{l["file"]}">'
+                    f'<span class="num">{num}</span><div class="ch-main">'
+                    f'<div class="ch-top"><strong><a href="{href}">'
+                    f'{html.escape(l["title"], quote=False)}</a></strong>'
+                    f'<a class="tag read" href="{href}">Read</a></div>'
+                    f'{tags_html}{content}</div></div>')
             else:
-                out.append(f'      <div class="row"><span class="num" style="background:var(--t-ink);color:var(--muted)">{num}</span><div><strong>{html.escape(l["title"], quote=False)}</strong><small>{small}</small></div><span class="tag soon">Planned</span></div>')
+                out.append(
+                    f'      <div class="row chapter planned">'
+                    f'<span class="num">{num}</span><div class="ch-main">'
+                    f'<div class="ch-top"><strong>'
+                    f'{html.escape(l["title"], quote=False)}</strong>'
+                    f'<span class="tag soon">Planned</span></div>'
+                    f'{tags_html}{content}</div></div>')
         out.append('    </section>')
     calc = {"mathematics": ("mathematics.html", "Mathematics calculators"),
             "physics": ("physics.html", "Physics calculators"),

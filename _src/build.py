@@ -141,6 +141,120 @@ def _question_counts():
 QUESTION_COUNTS = None
 
 
+def _flatten_fold_bars(text):
+    """Round 3: one click must show the worked solution. Existing fold
+    cards labelled "Example 2.1 ..." wrap an inline Example chunk that
+    the transforms above wrap again, giving Example bars nested inside
+    Example bars (and some empty outer bars). Drop empty bars and
+    unwrap any bar whose whole body is a single inner bar, keeping the
+    inner label ("Example") and any outer id (anchors keep working)."""
+    # Strict summaries: tempered so a match can never span past its own
+    # </summary> into later bars (a loose .*? here would swallow whole
+    # sections between a full bar and a later empty one).
+    summary = r'<summary>(?:(?!</summary>).)*</summary>'
+    empty = re.compile(
+        r'<details class="fold bar"(?: id="[^"]*")?>\s*' + summary +
+        r'\s*<div class="fold-body">\s*</div></details>\s*', re.S)
+    nested = re.compile(
+        r'<details class="fold bar"( id="[^"]*")?>\s*' + summary +
+        r'\s*<div class="fold-body">\s*'
+        r'(<details class="fold bar">(?:(?!</details>).)*</details>)'
+        r'\s*</div></details>', re.S)
+
+    def unwrap(match):
+        inner = match.group(2)
+        if match.group(1):
+            inner = inner.replace('<details class="fold bar">',
+                                  '<details class="fold bar"%s>' % match.group(1), 1)
+        return inner
+
+    while True:
+        new = nested.sub(unwrap, empty.sub("", text))
+        if new == text:
+            text = new
+            break
+        text = new
+
+    # Remaining nests: an Example bar whose body starts with an inner
+    # Example bar but has more working after it. Keep the outer bar,
+    # strip inner bars down to their body content, and label every
+    # example bar simply "Example".
+    text = re.sub(r'(<span class="fold-t">)Example[^<]*(</span>)',
+                  r'\1Example\2', text)
+    tag_re = re.compile(r'<details\b[^>]*>|</details>')
+    while True:
+        stack, spans = [], []
+        for match in tag_re.finditer(text):
+            if match.group(0).startswith("</"):
+                if stack:
+                    start, is_fold, depth = stack.pop()
+                    if is_fold:
+                        spans.append((start, match.end(), depth))
+            else:
+                is_fold = 'class="fold bar"' in match.group(0)
+                depth = sum(1 for _, fold, _ in stack if fold)
+                stack.append((match.start(), is_fold, depth))
+        # Innermost nested fold bars: inside another fold, no fold inside.
+        targets = [(s, e) for s, e, d in spans if d > 0 and not any(
+            s < s2 and e2 < e for s2, e2, _ in spans)]
+        if not targets:
+            break
+        for start, end in sorted(targets, reverse=True):
+            chunk = text[start:end]
+            body = re.search(
+                r'</summary>\s*<div class="fold-body">(.*)</div>\s*</details>$',
+                chunk, re.S)
+            if not body:
+                continue
+            replacement = body.group(1)
+            id_match = re.match(r'<details class="fold bar" id="([^"]+)"', chunk)
+            if id_match:
+                replacement = '<div id="%s">%s</div>' % (
+                    id_match.group(1), replacement)
+            text = text[:start] + replacement + text[end:]
+
+    # Flattening can leave several numbered examples merged in one bar
+    # (e.g. Examples 2.1 to 2.5). Split such bars so each example gets
+    # its own bar again.
+    stack, spans = [], []
+    for match in tag_re.finditer(text):
+        if match.group(0).startswith("</"):
+            if stack:
+                start, is_fold, depth = stack.pop()
+                if is_fold:
+                    spans.append((start, match.end(), depth))
+        else:
+            is_fold = 'class="fold bar"' in match.group(0)
+            depth = sum(1 for _, fold, _ in stack if fold)
+            stack.append((match.start(), is_fold, depth))
+    for start, end, depth in sorted(spans, reverse=True):
+        if depth:
+            continue
+        chunk = text[start:end]
+        if '<span class="fold-t">Example</span>' not in chunk:
+            continue
+        body_match = re.search(
+            r'</summary>\s*<div class="fold-body">(.*)</div>\s*</details>$',
+            chunk, re.S)
+        if not body_match:
+            continue
+        body = body_match.group(1)
+        starts = [m.start() for m in re.finditer(
+            r'<p>\s*<strong>\s*(?:Worked [Ee]xample|Example)\b', body)]
+        if len(starts) < 2:
+            continue
+        id_match = re.match(r'<details class="fold bar" id="([^"]+)"', chunk)
+        chunks = [body[:starts[1]]] + [
+            body[s:starts[i + 1] if i + 1 < len(starts) else len(body)]
+            for i, s in enumerate(starts) if i]
+        replacement = "".join(
+            _bar("Example", part,
+                 id_match.group(1) if id_match and i == 0 else None)
+            for i, part in enumerate(chunks))
+        text = text[:start] + replacement + text[end:]
+    return text
+
+
 def transform_lesson(text, output):
     global QUESTION_COUNTS
     if QUESTION_COUNTS is None:
@@ -281,7 +395,7 @@ def transform_lesson(text, output):
         text = text[:practise.start()] + card + text[practise.end():]
     elif "</article>" in text:
         text = text.replace("</article>", "</article>\n" + card, 1)
-    return text
+    return _flatten_fold_bars(text)
 
 
 def transform_calculator_shell(text, root):
