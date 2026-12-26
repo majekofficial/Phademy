@@ -234,3 +234,68 @@ body[data-page=home] .hero{padding-bottom:22px}body[data-page=home] .pull{margin
 .reader .frac .num{padding:0 .35em;border-bottom:1.5px solid currentColor}
 .reader .frac .den{padding:0 .35em}
 @media print{.reader .working{background:none}}
+
+/* ===== Rebuild round 1 (2026-12-26): one sans (Inter), compact premium
+   scale, tighter leading. Ibrahim: sizes were abnormally big, leading
+   among text too much. ===== */
+:root{--fs:14.5px}
+body{font:400 13.5px/1.45 Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+h1,h2,h3,h4,.logo,.reader h2,.reader h3{font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.hero{border-radius:0 0 18px 18px;padding:calc(10px + env(safe-area-inset-top,0px)) 0 40px}
+.hero.slim{padding-bottom:30px}
+body[data-page=home] .hero{padding-bottom:18px}
+.logo{font-size:15px}.logo b{width:26px;height:26px;border-radius:8px;font-size:14px}
+.iconbtn{width:38px;height:38px;border-radius:11px}
+.dnav a{padding:7px 10px;font-size:13px;border-radius:9px}
+.greet{margin:14px 0 12px}.greet h1{font-size:18px;line-height:1.25}
+.ph{margin:12px 0 0}.ph h1{font-size:17px;line-height:1.3}.ph p{font-size:13px;line-height:1.45}
+.crumbs{font-size:11px;margin-top:10px}
+.search{height:42px;border-radius:13px;padding:0 6px 0 13px}
+.search button{height:34px;padding:0 13px;border-radius:9px;font-size:13px}
+.pull{margin-top:-22px}.stack{padding-top:14px}.stack>*+*{margin-top:14px}
+.card{border-radius:14px;padding:13px}
+h2{font-size:14.5px}.sec-h{margin:0 0 9px}.sec-h a{font-size:12px}
+.start{border-radius:16px;padding:15px}
+.btn{min-height:38px;padding:0 14px;font-size:13px;border-radius:10px}
+.tile{padding:11px 9px;border-radius:13px;min-height:96px;gap:6px}
+.pop{border-radius:12px;padding:10px}
+.tag{font-size:10px;padding:2px 7px}
+.chip{padding:7px 11px;border-radius:11px;font-size:12px}
+.stat{border-radius:12px;padding:9px 6px}
+.bnav{border-radius:16px 16px 0 0;padding:6px 6px calc(6px + env(safe-area-inset-bottom,0px))}
+.reader{font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.5;font-size:var(--fs)}
+.reader p{margin:.55em 0}.reader li{margin:.15em 0;line-height:1.5}
+.reader h2{font-size:16px;line-height:1.3;margin:1.1em 0 .45em}
+.reader h3{font-size:14.5px;line-height:1.35;margin:.9em 0 .4em}
+@media(min-width:600px){:root{--fs:15px}}
+@media(min-width:900px){:root{--fs:15.5px}}
+/* Slim rectangular bars: Introduction / Example / Chapter Summary */
+.reader details.fold.bar{margin:.7em 0;border:1px solid var(--line);border-radius:8px;background:var(--surface)}
+.reader details.fold.bar>summary{min-height:0;padding:9px 12px;gap:8px;font-family:Inter,system-ui,sans-serif}
+.reader details.fold.bar>summary .fold-t{font-weight:600;font-size:13.5px;line-height:1.35;flex:1}
+.reader details.fold.bar>summary .fold-chev{width:20px;height:20px;font-size:12px;background:var(--t-teal)}
+.reader details.fold.bar>.fold-body{padding:2px 12px 6px}
+.reader .working{padding:8px 12px;border-radius:8px}
+.reader .working .step{line-height:1.5;padding-top:.1em;padding-bottom:.1em}
+.reader .working .note{line-height:1.45}
+/* Practice this topic card */
+.practice-card h2{margin:0 0 6px}
+.practice-card p{margin:0;color:var(--muted);font-size:13px;line-height:1.45}
+.practice-btn{display:inline-flex;align-items:center;min-height:38px;margin-top:11px;padding:0 16px;border-radius:10px;background:var(--teal);color:#fff;font-weight:600;font-size:13px}
+.cur-select{height:34px;max-width:76px;border:0;border-radius:9px;background:rgba(255,255,255,.16);color:#fff;font:600 12px Inter,system-ui,sans-serif;padding:0 6px}
+.cur-select option{color:#0E1A1D}
+
+/* ===== Rebuild round 2 (2026-12-26): worked-example alignment.
+   Ibrahim's screenshot: answer box overlapped "=", fractions broken,
+   numbers sitting on equals signs. Cause was the hanging indent
+   (padding-left + negative text-indent) colliding with inline-block
+   answer boxes and stacked fractions. Steps now sit flush, continuation
+   lines indent cleanly, fractions align on the maths axis. ===== */
+.reader .working{overflow-x:auto}
+.reader .working .step{display:block;padding:.16em 0;text-indent:0;line-height:1.55}
+.reader .working .step.cont{padding-left:1.4em;text-indent:0}
+.reader .working .step.ans{line-height:1.55}
+.reader .working .step.ans strong{display:inline-block;vertical-align:middle;margin-left:.3em;padding:.14em .6em;line-height:1.35;border:1.5px solid var(--teal);border-radius:7px;background:var(--surface);text-align:center}
+.reader .frac{display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;margin:0 .2em;line-height:1.2;font-size:.94em}
+.reader .frac .num{padding:0 .35em .05em;border-bottom:1.5px solid currentColor}
+.reader .frac .den{padding:.05em .35em 0}

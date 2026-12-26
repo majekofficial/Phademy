@@ -36,7 +36,7 @@ function calculate(slug,live){if(SOLVERS[slug])return SOLVERS[slug].run();
   else if(slug==='cgpa-calculator'){let p=0,c=0;document.querySelectorAll('#rows .row').forEach(r=>{const g=r.querySelector('.p').value,cr=Number(r.querySelector('.c').value);if(g!==''&&Number.isFinite(Number(g))&&cr>0){p+=Number(g)*cr;c+=cr}});if(c)out=fmt(p/c,2)+'<span class="sub">'+fmt(c)+' credits</span>';}
   else if(slug==='fraction-calculator'){const x=parseFraction($('#a')?.value),y=parseFraction($('#b')?.value),op=$('#op')?.value;if(x&&y){let n,d;if(op==='+'){n=x.n*y.d+y.n*x.d;d=x.d*y.d;}else if(op==='-'){n=x.n*y.d-y.n*x.d;d=x.d*y.d;}else if(op==='×'){n=x.n*y.n;d=x.d*y.d;}else{if(y.n===0)throw Error('Cannot divide by zero');n=x.n*y.d;d=x.d*y.n;}const z=reduce(n,d);out=z[1]===1?String(z[0]):z[0]+'/'+z[1];}}
  } catch(e) { out=e.message||'Check your inputs.'; }
- if(live&&out==='Enter valid values.')out='—';setResult(out);
+ if(live&&out==='Enter valid values.')out='…';setResult(out);
 }
 function card(t){return `<a class="card" href="${t.id}.html"><div class="icon">${t.icon}</div><h3>${t.name}</h3><p>${t.desc}</p><span class="arrow">Open tool →</span></a>`}
 function initHome(){const grid=$('#tool-grid'),search=$('#search'),chips=$('#chips');if(!grid)return;let cat='All';['All','Student','Math','Physics','Chemistry','Health','Time','Money','Everyday'].forEach((x,i)=>{const b=document.createElement('button');b.className='chip'+(i===0?' active':'');b.textContent=x;b.onclick=()=>{cat=x;document.querySelectorAll('.chip').forEach(c=>c.classList.remove('active'));b.classList.add('active');render()};chips.appendChild(b)});function render(){const q=(search.value||'').toLowerCase().trim();const arr=TOOLS.filter(t=>(cat==='All'||t.cat===cat)&&(!q||(t.name+' '+t.desc+' '+t.cat).toLowerCase().includes(q)));grid.innerHTML=arr.length?arr.map(card).join(''):'<div class="empty">No tools found. Try another search.</div>'}search.addEventListener('input',render);render()}
@@ -49,7 +49,7 @@ function extra(slug,form){if(SOLVERS[slug]&&SOLVERS[slug].init)SOLVERS[slug].ini
  const live=()=>calculate(slug);
  if(slug==='gpa-calculator'||slug==='cgpa-calculator'){const k=slug[0]==='g'?'gpa':'cgpa',rows=$('#rows');
   $('#addrow').onclick=()=>{for(let i=0;i<3;i++)rows.insertAdjacentHTML('beforeend',rowHTML(k))};
-  $('#clear').onclick=()=>{form.querySelectorAll('input').forEach(i=>i.value='');form.querySelectorAll('select').forEach(s=>s.value='');$('#result').innerHTML='<small>Result</small><strong>—</strong>'};
+  $('#clear').onclick=()=>{form.querySelectorAll('input').forEach(i=>i.value='');form.querySelectorAll('select').forEach(s=>s.value='');$('#result').innerHTML='<small>Result</small><strong>…</strong>'};
   form.addEventListener('input',live);form.addEventListener('change',e=>{if(e.target.tagName==='SELECT')live()})}
  if(slug==='bmi-calculator'){form.querySelectorAll('.tab').forEach(b=>b.onclick=()=>{BMI.u=b.dataset.u;form.querySelectorAll('.tab').forEach(x=>x.classList.toggle('on',x===b));$('#bu').innerHTML=bmiFields();live()});form.addEventListener('input',live)}
 }
@@ -76,7 +76,7 @@ function initTool(){const slug=document.body.dataset.slug;if(!slug)return;const 
  if(slug==='gpa-calculator')fields=rowsHTML('gpa');
  if(slug==='cgpa-calculator')fields=rowsHTML('cgpa');
  if(slug==='fraction-calculator')fields=input('a','Fraction 1','text','3/4')+input('b','Fraction 2','text','2/3')+'<div class="field"><label for="op">Operation</label><select id="op"><option>+</option><option>-</option><option>×</option><option>÷</option></select></div>';
- form.innerHTML=fields+'<button class="btn" type="button" id="calculate">Calculate</button><div class="rwrap"><div class="result" id="result" aria-live="polite"><small>Result</small><strong>—</strong></div>'+RICONS+'</div><div id="work" class="work"></div><div class="rep"><button type="button" class="link" id="report">🚩 Report a mistake</button></div>';
+ form.innerHTML=fields+'<button class="btn" type="button" id="calculate">Calculate</button><div class="rwrap"><div class="result" id="result" aria-live="polite"><small>Result</small><strong>…</strong></div>'+RICONS+'</div><div id="work" class="work"></div><div class="rep"><button type="button" class="link" id="report">🚩 Report a mistake</button></div>';
  $('#calculate').addEventListener('click',()=>calculate(slug));extra(slug,form);features(slug,form,t);
  form.addEventListener('keydown',e=>{if(e.key==='Enter'&&e.target.tagName!=='TEXTAREA'){e.preventDefault();calculate(slug)}})
 }
@@ -101,7 +101,7 @@ function initChrome(){
 }
 function features(slug,form,t){
  const cb=$('#calculate');if(cb)cb.style.display='none';
- const OPT=['age','saved','people','hi','msearch'];let tm;const live=()=>{if(SOLVERS[slug]){SOLVERS[slug].run();clearTimeout(tm);tm=setTimeout(()=>{const r=$('#result strong');if(r&&r.textContent.trim()!=='—')track('calculation',{tool:slug})},1200);return}const miss=[...form.querySelectorAll('input[id],textarea[id]')].some(e=>!OPT.includes(e.id)&&e.value.trim()==='');if(miss){setResult('—');return}calculate(slug,true);clearTimeout(tm);tm=setTimeout(()=>{const r=$('#result strong');if(r&&r.textContent!=='—')track('calculation',{tool:slug})},1200)};
+ const OPT=['age','saved','people','hi','msearch'];let tm;const live=()=>{if(SOLVERS[slug]){SOLVERS[slug].run();clearTimeout(tm);tm=setTimeout(()=>{const r=$('#result strong');if(r&&r.textContent.trim()!=='…')track('calculation',{tool:slug})},1200);return}const miss=[...form.querySelectorAll('input[id],textarea[id]')].some(e=>!OPT.includes(e.id)&&e.value.trim()==='');if(miss){setResult('…');return}calculate(slug,true);clearTimeout(tm);tm=setTimeout(()=>{const r=$('#result strong');if(r&&r.textContent!=='…')track('calculation',{tool:slug})},1200)};
  form.addEventListener('input',live);form.addEventListener('change',e=>{if(e.target.tagName==='SELECT')live()});
  const q=new URLSearchParams(location.search);
  if(q.get('u')==='us'){const b=form.querySelector('.tab[data-u=us]');if(b)b.click()}
@@ -372,8 +372,8 @@ const stepHTML=x=>String(x).split(/⟦(.*?)⟧/).map((p,i)=>i%2?mb(p):esc(p)).jo
 const stepsHTML=(st,ck)=>'<button type="button" class="wbtn" id="wbtn">'+(WK?'Hide workings ▴':'Show workings ▾')+'</button><div id="wk" class="steps"'+(WK?'':' hidden')+'><ol>'+st.map(x=>'<li data-p="'+ea(String(x).replace(/[⟦⟧]/g,''))+'">'+stepHTML(x)+'</li>').join('')+'</ol>'+(ck||[]).map(c=>'<p class="ok">'+esc(c)+'</p>').join('')+'</div>';
 document.addEventListener('click',e=>{const b=e.target.closest('#wbtn');if(!b)return;WK=!WK;const w=$('#wk');if(w)w.hidden=!WK;b.textContent=WK?'Hide workings ▴':'Show workings ▾'});
 const sub=t=>t?'<span class="sub">'+esc(t)+'</span>':'';
-const fail=m=>{setResult('—');$('#work').innerHTML='<div class="err">'+esc(m)+'</div>'};
-const clear=()=>{setResult('—');$('#work').innerHTML=''};
+const fail=m=>{setResult('…');$('#work').innerHTML='<div class="err">'+esc(m)+'</div>'};
+const clear=()=>{setResult('…');$('#work').innerHTML=''};
 // ---------- graph ----------
 function plot(cv,curves,pts,o){o=o||{};const dpr=Math.min(window.devicePixelRatio||1,2),W=Math.max((cv.parentNode.clientWidth||320)-2,260),H=Math.round(W*.62);
  cv.hidden=false;cv.style.height=H+'px';cv.width=W*dpr;cv.height=H*dpr;const g=cv.getContext('2d');g.scale(dpr,dpr);
@@ -475,9 +475,9 @@ function pdfBlob(s){const cl=t=>String(t).replace(/₦/g,'NGN ').replace(/₹/g,
  const u=new Uint8Array(out.length);for(let i=0;i<out.length;i++)u[i]=out.charCodeAt(i)&255;return new Blob([u],{type:'application/pdf'})}
 async function shareFile(blob,name,title){const f=new File([blob],name,{type:blob.type});if(navigator.canShare&&navigator.canShare({files:[f]})){try{await navigator.share({files:[f],title});return'shared'}catch(e){if(e&&e.name==='AbortError')return'cancel'}}
  const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=name;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),5000);return'saved'}
-function exportUI(slug,form,t,_txt,flash,copy){const pop=$('#pop'),txt=()=>plainText($('#result strong')).split('\n').map(x=>x.trim()).filter(Boolean).join(' · ')||'—';
+function exportUI(slug,form,t,_txt,flash,copy){const pop=$('#pop'),txt=()=>plainText($('#result strong')).split('\n').map(x=>x.trim()).filter(Boolean).join(' · ')||'…';
  const link=()=>{const p=new URLSearchParams();form.querySelectorAll('input[id],select[id],textarea[id]').forEach(e=>{if(e.value&&e.id!=='msearch'&&!e.id.startsWith('e_'))p.set(e.id,e.value)});if(typeof BMI!=='undefined'&&BMI.u==='us'&&slug==='bmi-calculator')p.set('u','us');return location.href.split('?')[0].split('#')[0]+(p.toString()?'?'+p:'')};
- const ctext=()=>t.name+': '+txt();const ok=()=>txt()!=='—';
+ const ctext=()=>t.name+': '+txt();const ok=()=>txt()!=='…';
  $('#copy').onclick=()=>{if(!ok())return toast('Enter your values first');copy(ctext()).then(()=>toast('Result copied ✓')).catch(()=>toast('Could not copy'));track('copy',{tool:slug})};
  const rp=$('#report');if(rp)rp.onclick=()=>{const s=snap(t,form),b=['Tool: '+t.name,'Page: '+location.href.split('#')[0],'','What I entered:',...s.inputs.map(i=>' - '+i[0]+': '+i[1]),'','Result shown: '+(s.res.join(' ')||'(none)'),'','What looks wrong (please describe):',''].join('\n'),u='mailto:'+CONTACT+'?subject='+encodeURIComponent('Mistake in '+t.name)+'&body='+encodeURIComponent(b);document.documentElement.dataset.mailto=u;location.href=u};
  $('#share').onclick=e=>{e.stopPropagation();pop.hidden=!pop.hidden};document.addEventListener('click',e=>{if(!pop.contains(e.target))pop.hidden=true});
@@ -872,7 +872,7 @@ const hist=()=>{try{return JSON.parse(ls.get('calchist')||'[]')}catch(e){return[
 function drawHist(){const h=hist(),w=$('#work');if(!w)return;w.innerHTML=h.length?'<div class="hist-box"><div class="hh"><b>History</b><button type="button" class="link" data-a="hclear">Clear</button></div>'+h.map((x,i)=>'<button type="button" class="hi" data-a="hist" data-i="'+i+'"><span>'+esc(x[0])+'</span><b>= '+esc(x[1])+'</b></button>').join('')+'</div>':''}
 function show(r){setResult('<span class="ans">'+esc(r.text)+'</span>'+(r.frac?sub('As a fraction: '+r.frac):''))}
 function evalNow(q,tolerant){try{const r=CE.evaluate(q,{deg:DEG,ans:ANS,mem:MEM});return r}catch(e){if(e.inc&&tolerant)return null;if(e.calc){const x=new Error(e.message);x.calc=1;x.inc=e.inc;throw x}throw e}}
-function run(){const q=$('#q').value.trim();if(!q)return clear();try{const r=evalNow(q,true);if(r)show(r);else setResult('<small>Result</small><strong>—</strong>')}catch(e){setResult('<span class="ans plain">'+esc(e.calc?e.message:'Check the calculation')+'</span>')}}
+function run(){const q=$('#q').value.trim();if(!q)return clear();try{const r=evalNow(q,true);if(r)show(r);else setResult('<small>Result</small><strong>…</strong>')}catch(e){setResult('<span class="ans plain">'+esc(e.calc?e.message:'Check the calculation')+'</span>')}}
 function commit(){const i=$('#q'),q=i.value.trim();if(!q)return;try{const r=evalNow(q,false);ANS=r.v;show(r);const h=hist();h.unshift([q,r.text]);ls.set('calchist',JSON.stringify(h.slice(0,10)));drawHist();i.value=r.plain;fresh=true}catch(e){setResult('<span class="ans plain">'+esc(e.calc?e.message:'Check the calculation')+'</span>')}}
 function memDraw(){const m=$('#mem');if(m)m.textContent=MEM?'Memory: '+CE.fmt(MEM).text:''}
 function act(a,b){const i=$('#q');
@@ -929,7 +929,7 @@ const sup=s=>String(s).replace(/-/g,'⁻').replace(/\d/g,d=>SUPS[d]);
 const sub=s=>String(s).replace(/\d/g,d=>SUBS[d]);
 const neg=s=>String(s).replace('-','−');
 /* general number format with significant figures and × 10ⁿ for very large or small values */
-const G=(x,sf=4)=>{if(x===null||x===undefined||Number.isNaN(x))return '—';if(!isFinite(x))return x>0?'∞':'−∞';if(x===0)return '0';
+const G=(x,sf=4)=>{if(x===null||x===undefined||Number.isNaN(x))return '…';if(!isFinite(x))return x>0?'∞':'−∞';if(x===0)return '0';
  const a=Math.abs(x);if(a>=1e7||a<1e-3){const[m,e]=x.toExponential(sf-1).split('e');return neg(String(+m))+' × 10'+sup(+e)}
  return neg((+x.toPrecision(sf)).toLocaleString('en-US',{maximumFractionDigits:12}))};
 const D=(x,d=2)=>FMT(x,d);
@@ -1802,7 +1802,7 @@ mkTool('stoichiometry-calculator',{cols:1,heads:[],hint:'Coefficients are option
   st.push('Mole ratio from the coefficients: ⟦n(X) = n('+C.disp(ref.f)+') × coefficient(X) / coefficient('+C.disp(ref.f)+')⟧ with coefficient('+C.disp(ref.f)+') = '+ref.co);
   const hasG=all.some(x=>x.st==='g');all.forEach(x=>{x.n=nk*x.co/ref.co;x.m=x.n*x.mass;x.V=x.n*vm});
   const mr=all.filter(x=>x.role==='Reactant').reduce((s,x)=>s+x.m,0),mp=all.filter(x=>x.role==='Product').reduce((s,x)=>s+x.m,0);
-  const rows=all.map(x=>[C.disp(x.f)+(x.st?'('+x.st+')':''),x.role,String(x.co),G(x.n,6),G(x.m,6),hasG?(x.st==='g'?G(x.V,6):'—'):G(x.V,6)]);
+  const rows=all.map(x=>[C.disp(x.f)+(x.st?'('+x.st+')':''),x.role,String(x.co),G(x.n,6),G(x.m,6),hasG?(x.st==='g'?G(x.V,6):'…'):G(x.V,6)]);
   const T=table(['Substance','Role','Coeff.','Moles','Mass (g)',hasG?'Gas volume (L)':'Volume if a gas (L)'],rows,{hl:i=>all[i]===ref});
   all.filter(x=>x!==ref).forEach(x=>st.push('⟦n('+C.disp(x.f)+') = '+G(nk,5)+' × '+x.co+' / '+ref.co+' = '+G(x.n,6)+' mol⟧, mass ⟦'+G(x.n,5)+' × '+G(x.mass,6)+' = '+G(x.m,6)+' g⟧'));
   const ratio=all.filter(x=>x!==ref).slice(0,4).map(x=>G(x.co/ref.co,5)+' mol '+C.disp(x.f)).join(', ');
@@ -1969,7 +1969,7 @@ mkTool('limiting-reagent-calculator',{cols:1,heads:[],hint:'Reactants you leave 
   if(notGiven.length)st.push('Not listed (assumed in excess): '+notGiven.map(x=>C.disp(x.f)).join(', '));
   const prod=e.R.map(p=>({p,n:rl*p.co,m:rl*p.co*p.mass,V:rl*p.co*vm}));prod.forEach(x=>st.push('Theoretical yield of '+C.disp(x.p.f)+': ⟦n = '+G(rl,5)+' × '+x.p.co+' = '+G(x.n,6)+' mol⟧, mass ⟦'+G(x.m,6)+' g⟧'));
   const rows=given.map(g=>{const used=rl*g.sp.co,left=g.n-used,isL=lim.includes(g)&&!tie;return[C.disp(g.sp.f),G(g.v,5)+' '+g.un,G(g.n,5),String(g.sp.co),G(g.r,5),isL?'LIMITING':tie?'exact':'excess',isL||tie?'0':G(left*g.sp.mass,5)+' g ('+G(left,4)+' mol)']});
-  const hasG=e.R.some(x=>x.st==='g');const T=table(['Reactant','Given','Moles','Coeff.','Moles ÷ coeff.','Status','Left over'],rows,{hl:i=>lim.includes(given[i])&&!tie})+table(['Product','Coeff.','Theoretical moles','Theoretical mass (g)',hasG?'Gas volume (L)':'Volume if gas (L)'],prod.map(x=>[C.disp(x.p.f)+(x.p.st?'('+x.p.st+')':''),String(x.p.co),G(x.n,6),G(x.m,6),hasG?(x.p.st==='g'?G(x.V,6):'—'):G(x.V,6)]));
+  const hasG=e.R.some(x=>x.st==='g');const T=table(['Reactant','Given','Moles','Coeff.','Moles ÷ coeff.','Status','Left over'],rows,{hl:i=>lim.includes(given[i])&&!tie})+table(['Product','Coeff.','Theoretical moles','Theoretical mass (g)',hasG?'Gas volume (L)':'Volume if gas (L)'],prod.map(x=>[C.disp(x.p.f)+(x.p.st?'('+x.p.st+')':''),String(x.p.co),G(x.n,6),G(x.m,6),hasG?(x.p.st==='g'?G(x.V,6):'…'):G(x.V,6)]));
   const exc=given.filter(g=>!lim.includes(g));const name=tie?'None (exact proportions)':lim.map(g=>C.disp(g.sp.f)).join(' and ');
   return fin({text:'Limiting reagent: '+name,steps:st,info:[['Limiting reagent',name],['Theoretical yield',prod.map(x=>C.disp(x.p.f)+': '+G(x.m,6)+' g ('+G(x.n,5)+' mol)').join('; ')],...exc.map(g=>['Excess '+C.disp(g.sp.f)+' left over',G((g.n-rl*g.sp.co)*g.sp.mass,5)+' g ('+G((g.n-rl*g.sp.co)/g.n*100,4)+'% of what you started with)'])],infoTitle:'More about this reaction'},{cards:[['Limiting reagent',name,0,1],['Theoretical yield',G(prod[0].m,5)+' g of '+C.disp(prod[0].p.f)],...(exc.length?[['Excess left',G((exc[0].n-rl*exc[0].sp.co)*exc[0].sp.mass,4)+' g '+C.disp(exc[0].sp.f)]]:[])],tbl:T,draw:given.length>1?cv=>bars(cv,{l:given.map(g=>C.disp(g.sp.f)),v:given.map(g=>g.r),hl:i=>lim.includes(given[i]),title:'Moles ÷ coefficient (the smallest is limiting; orange)',ratio:.55,fmt:y=>G(y,3)}):undefined})}});
 })();
