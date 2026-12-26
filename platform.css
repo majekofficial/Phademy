@@ -299,3 +299,33 @@ h2{font-size:14.5px}.sec-h{margin:0 0 9px}.sec-h a{font-size:12px}
 .reader .frac{display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;margin:0 .2em;line-height:1.2;font-size:.94em}
 .reader .frac .num{padding:0 .35em .05em;border-bottom:1.5px solid currentColor}
 .reader .frac .den{padding:.05em .35em 0}
+
+/* ===== Rebuild round 3 (2026-12-26): compact chapter cards on subject
+   hubs. Ibrahim's screenshot: chapter card too big, subtopic content
+   showing under the title. Card now sits slim (small number badge,
+   title, slim tags, Read) and chapter content hides in a rectangular
+   "View content" bar, same style as Example/Introduction bars. ===== */
+details.fold.bar{margin:.7em 0;border:1px solid var(--line);border-radius:8px;background:var(--surface);overflow:hidden}
+details.fold.bar>summary{list-style:none;display:flex;align-items:center;gap:8px;padding:9px 12px;cursor:pointer;color:var(--ink);font-family:Inter,system-ui,sans-serif}
+details.fold.bar>summary::-webkit-details-marker{display:none}
+details.fold.bar>summary .fold-t{font-weight:600;font-size:13.5px;line-height:1.35;flex:1}
+details.fold.bar>summary .fold-chev{flex:none;width:20px;height:20px;border-radius:50%;background:var(--t-teal);color:var(--teal);display:grid;place-items:center;font-size:12px;line-height:1;transition:transform .2s ease}
+details.fold.bar[open]>summary .fold-chev{transform:rotate(180deg)}
+details.fold.bar>summary:hover .fold-t{color:var(--teal)}
+details.fold.bar>.fold-body{padding:2px 12px 6px;border-top:1px solid var(--line)}
+.row.chapter{align-items:flex-start;gap:9px;padding:9px 0}
+.row.chapter .num{width:26px;height:26px;border-radius:8px;font-size:11.5px;margin-top:1px}
+.row.chapter.planned .num{background:var(--t-ink);color:var(--muted)}
+.row.chapter .ch-main{flex:1;min-width:0}
+.row.chapter .ch-top{display:flex;align-items:flex-start;gap:8px}
+.row.chapter .ch-top strong{flex:1;min-width:0;font-size:13.5px;line-height:1.3}
+.row.chapter .ch-top .tag{flex:none;margin-top:1px}
+.row.chapter .ch-tags{margin:2px 0 0;color:var(--muted);font-size:10.5px;font-weight:600;letter-spacing:.02em;line-height:1.35}
+.row.chapter details.fold.bar.view-content{margin:7px 0 1px}
+.row.chapter details.fold.bar.view-content>summary{padding:7px 10px}
+.row.chapter details.fold.bar.view-content>summary .fold-t{font-size:12px}
+.row.chapter details.fold.bar.view-content>summary .fold-chev{width:18px;height:18px;font-size:11px}
+.row.chapter details.fold.bar.view-content>.fold-body{padding:7px 10px 8px;color:var(--muted);font-size:12px;line-height:1.45}
+.row.chapter .fold-body p{margin:0}
+.row.chapter .fold-body p.also{margin-top:5px}
+.row.chapter .fold-body a{color:var(--teal);font-weight:600}
