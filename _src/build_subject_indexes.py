@@ -63,7 +63,7 @@ def render(d):
     total = sum(len(a["lessons"]) for a in d["areas"])
     live = sum(1 for a in d["areas"] for l in a["lessons"] if l.get("file"))
     meta = {"output": f"learn/{slug}/index.html", "nav": "learn",
-            "scripts": ["consent.js?v=b6", "platform.js?v=b6"],
+            "scripts": ["consent.js?v=r4", "platform.js?v=r4"],
             "title": f"{subject} Notes by Topic: Lessons and Review Questions | Phademy",
             "description": d["description"],
             "canonical": f"https://www.phademy.com/learn/{slug}/index.html",

@@ -20,7 +20,7 @@ JSON header inside an HTML comment:
 
     <!--phademy
     {"output": "learn.html", "nav": "learn",
-     "scripts": ["consent.js?v=b6", "platform.js?v=b6"],
+     "scripts": ["consent.js?v=r4", "platform.js?v=r4"],
      "title": "...", "description": "...",
      "canonical": "https://www.phademy.com/learn.html",
      "robots": "index,follow"}
@@ -429,8 +429,8 @@ def transform_calculator_shell(text, root):
     if "platform.js" not in text:
         text = text.replace(
             "</body>",
-            '<script src="%sconsent.js?v=b6" defer></script>\n'
-            '<script src="%splatform.js?v=b6" defer></script>\n</body>'
+            '<script src="%sconsent.js?v=r4" defer></script>\n'
+            '<script src="%splatform.js?v=r4" defer></script>\n</body>'
             % (root, root), 1)
     return text
 
@@ -457,8 +457,14 @@ def render(source_path):
 
     text = INCLUDE.sub(lambda m: load_partial(m.group(1)).rstrip("\n"), text)
 
+    # Cache-bust shared assets on every rebuild round: page meta still
+    # carries old ?v= values, and phones kept serving stale CSS/JS
+    # against new HTML (round 4 live-vs-preview mismatch). One version
+    # for all shared assets, bumped here only.
     scripts = "\n".join(
-        '<script src="%s%s" defer></script>' % (root, s) for s in meta.get("scripts", [])
+        '<script src="%s%s" defer></script>' % (
+            root, re.sub(r"\?v=[^\"']*$", "?v=r4", s))
+        for s in meta.get("scripts", [])
     )
     robots_meta = ""
     if meta.get("robots"):
