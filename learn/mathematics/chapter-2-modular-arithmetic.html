@@ -21,8 +21,8 @@
   <meta name="twitter:card" content="summary_large_image">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../../platform.css?v=b9">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../platform.css?v=r1">
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "LearningResource", "name": "Modular Arithmetic", "description": "Clock arithmetic and remainders: congruence notation, adding, subtracting and multiplying modulo n, solving simple modular equations, and real uses.", "url": "https://www.phademy.com/learn/mathematics/chapter-2-modular-arithmetic.html", "inLanguage": "en", "educationalLevel": "Senior Secondary School SS1", "about": "Mathematics", "isPartOf": {"@type": "Course", "name": "Mathematics for SS1 to SS3", "url": "https://www.phademy.com/learn/mathematics/", "provider": {"@type": "Organization", "name": "Progress Hub Academy (Phademy)", "url": "https://www.phademy.com/"}}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.phademy.com/"}, {"@type": "ListItem", "position": 2, "name": "Learn", "item": "https://www.phademy.com/learn.html"}, {"@type": "ListItem", "position": 3, "name": "Mathematics", "item": "https://www.phademy.com/learn/mathematics/"}, {"@type": "ListItem", "position": 4, "name": "Modular Arithmetic", "item": "https://www.phademy.com/learn/mathematics/chapter-2-modular-arithmetic.html"}]}]}</script>
 </head>
 <body data-page="chapter" data-u="learn/mathematics/chapter-2-modular-arithmetic.html" data-t="Modular Arithmetic" data-s="Mathematics" data-c="SS1">
@@ -92,40 +92,30 @@
         <button class="btn out" id="fdn" aria-label="Smaller text">A−</button><button class="btn out" id="fup" aria-label="Larger text">A+</button><button class="btn tl" id="markdone" aria-pressed="false">Mark as completed</button>
       </div>
       <details class="toc">
-        <summary>On this page (12 sections)</summary>
+        <summary>On this page (7 sections)</summary>
         <ol>
           <li><a href="#introduction">2.1 Introduction</a></li>
-          <li><a href="#learning-objectives">2.2 Learning Objectives</a></li>
+          
           <li><a href="#clock-arithmetic-and-remainders">2.3 Clock Arithmetic and Remainders</a></li>
           <li><a href="#congruence-notation">2.4 Congruence Notation</a></li>
           <li><a href="#arithmetic-modulo-n">2.5 Arithmetic Modulo n</a></li>
           <li><a href="#solving-simple-modular-equations">2.6 Solving Simple Modular Equations</a></li>
           <li><a href="#applications-of-modular-arithmetic">2.7 Applications of Modular Arithmetic</a></li>
-          <li><a href="#worked-examples">2.8 Worked Examples</a></li>
-          <li><a href="#common-mistakes-and-examination-notes">2.9 Common Mistakes and Examination Notes</a></li>
-          <li><a href="#chapter-summary">2.10 Chapter Summary</a></li>
-          <li><a href="#review-questions">2.11 Review Questions</a></li>
-          <li><a href="#answers">2.12 Answers</a></li>
+          
+          
+          <li><a href="#chapter-summary">Chapter Summary</a></li>
+          
+          
         </ol>
       </details>
       <div class="reader">
-        <details class="fold" id="introduction">
-          <summary><span class="fold-t">2.1 Introduction</span><span class="fold-hint">Tap to read the introduction</span><span class="fold-chev" aria-hidden="true">▾</span></summary>
+        <details class="fold bar" id="introduction">
+          <summary><span class="fold-t">Introduction</span><span class="fold-chev" aria-hidden="true">▾</span></summary>
           <div class="fold-body">
-          <p>If it is 10 o'clock now, what time will it be in 5 hours? Not 15 o'clock — the clock wraps round and shows 3. You have just done modular arithmetic. The same wrapping happens with days of the week, months of the year and angles turning full circles. In each case we care only about the <strong>remainder</strong> after dividing by a fixed number: 12 for the clock face, 7 for the week, 360 for degrees.</p>
+          <p>If it is 10 o'clock now, what time will it be in 5 hours? Not 15 o'clock, the clock wraps round and shows 3. You have just done modular arithmetic. The same wrapping happens with days of the week, months of the year and angles turning full circles. In each case we care only about the <strong>remainder</strong> after dividing by a fixed number: 12 for the clock face, 7 for the week, 360 for degrees.</p>
           <p>It appears in WAEC and NECO remainder questions, and behind check digits and computer security.</p>
           </div>
         </details>
-
-        <h2 id="learning-objectives">2.2 Learning Objectives</h2>
-        <p>By the end of this chapter you should be able to:</p>
-        <ol type="1">
-          <li><p>Find the remainder of a number on division by <em>n</em>, including for negative numbers.</p></li>
-          <li><p>Use congruence notation correctly.</p></li>
-          <li><p>Add, subtract, multiply and raise to powers modulo <em>n</em>.</p></li>
-          <li><p>Solve simple modular equations and state all solutions in range.</p></li>
-          <li><p>Apply modular arithmetic to days of the week and check digits.</p></li>
-        </ol>
 
         <h2 id="clock-arithmetic-and-remainders">2.3 Clock Arithmetic and Remainders</h2>
         <blockquote>
@@ -136,7 +126,7 @@
 
         <h2 id="congruence-notation">2.4 Congruence Notation</h2>
         <blockquote>
-          <p><strong>Congruent:</strong> <em>a</em> ≡ <em>b</em> (mod <em>n</em>) means <em>a</em> and <em>b</em> leave the same remainder on division by <em>n</em> — equivalently, <em>n</em> divides <em>a</em> − <em>b</em> exactly.</p>
+          <p><strong>Congruent:</strong> <em>a</em> ≡ <em>b</em> (mod <em>n</em>) means <em>a</em> and <em>b</em> leave the same remainder on division by <em>n</em>, equivalently, <em>n</em> divides <em>a</em> − <em>b</em> exactly.</p>
         </blockquote>
         <p>The symbol ≡ is read “is congruent to”. For example, 23 ≡ 3 (mod 10) because both leave remainder 3, and 23 − 3 = 20 is divisible by 10. Likewise 38 ≡ 3 (mod 7), and −3 ≡ 4 (mod 7). Notice that congruence is weaker than equality: 23 and 3 are not equal, but modulo 10 they behave identically.</p>
 
@@ -152,30 +142,30 @@
 
         <h2 id="solving-simple-modular-equations">2.6 Solving Simple Modular Equations</h2>
         <p>A modular equation asks which residues make a congruence true. Only 0 to <em>n</em> − 1 need testing, and a complete answer lists every one that works.</p>
-        <details class="fold">
-          <summary><span class="fold-t">Example 2.1</span><span class="fold-hint">Solve x + 4 ≡ 9 (mod 12). Subtract 4 from both sides: x ≡ 5 (mod 12). Adding and subtracting…</span><span class="fold-chev" aria-hidden="true">▾</span></summary>
+        <details class="fold bar">
+          <summary><span class="fold-t">Example 2.1</span><span class="fold-chev" aria-hidden="true">▾</span></summary>
           <div class="fold-body">
-          <p><strong>Example 2.1:</strong> Solve <em>x</em> + 4 ≡ 9 (mod 12).</p>
+          <details class="fold bar"><summary><span class="fold-t">Example</span><span class="fold-chev" aria-hidden="true">▾</span></summary><div class="fold-body"><p><strong>Example 2.1:</strong> Solve <em>x</em> + 4 ≡ 9 (mod 12).</p>
 <div class="working">
 <span class="step">Subtract 4 from both sides: <em>x</em></span>
 <span class="step cont ans">≡ <strong>5</strong> (mod 12)</span>
 <span class="note">Adding and subtracting work exactly as in ordinary algebra.</span>
+</div></div></details>
 </div>
-          </div>
         </details>
-        <details class="fold">
-          <summary><span class="fold-t">Example 2.2</span><span class="fold-hint">Solve 2x ≡ 7 (mod 9). Testing residues, or noticing that 2 × 8 = 16 ≡ 7 (mod 9), gives x ≡ 8…</span><span class="fold-chev" aria-hidden="true">▾</span></summary>
+        <details class="fold bar">
+          <summary><span class="fold-t">Example 2.2</span><span class="fold-chev" aria-hidden="true">▾</span></summary>
           <div class="fold-body">
-          <p><strong>Example 2.2:</strong> Solve 2<em>x</em> ≡ 7 (mod 9).</p>
+          <details class="fold bar"><summary><span class="fold-t">Example</span><span class="fold-chev" aria-hidden="true">▾</span></summary><div class="fold-body"><p><strong>Example 2.2:</strong> Solve 2<em>x</em> ≡ 7 (mod 9).</p>
 <div class="working">
 <span class="step ans">Testing residues, or noticing that 2 × 8 = 16 ≡ 7 (mod 9), gives <em>x</em> ≡ <strong>8</strong> (mod 9), the only solution in 0 to 8.</span>
+</div></div></details>
 </div>
-          </div>
         </details>
-        <details class="fold">
-          <summary><span class="fold-t">Example 2.3</span><span class="fold-hint">Solve 3x ≡ 6 (mod 9). Here x = 2 works, but so do x = 5 (3 × 5 = 15 ≡ 6) and x = 8 (3 × 8 = 24…</span><span class="fold-chev" aria-hidden="true">▾</span></summary>
+        <details class="fold bar">
+          <summary><span class="fold-t">Example 2.3</span><span class="fold-chev" aria-hidden="true">▾</span></summary>
           <div class="fold-body">
-          <p><strong>Example 2.3:</strong> Solve 3<em>x</em> ≡ 6 (mod 9).</p>
+          <details class="fold bar"><summary><span class="fold-t">Example</span><span class="fold-chev" aria-hidden="true">▾</span></summary><div class="fold-body"><p><strong>Example 2.3:</strong> Solve 3<em>x</em> ≡ 6 (mod 9).</p>
 <div class="working">
 <span class="step">Here <em>x</em></span>
 <span class="step cont">= 2 works, but so do <em>x</em></span>
@@ -187,11 +177,11 @@
 <span class="step cont ans">≡ 6)</span>
 <span class="step">The solutions are <em>x</em></span>
 <span class="step cont ans">≡ <strong>2, 5 or 8</strong> (mod 9)</span>
-<span class="step">Unlike ordinary equations, a modular equation can have several solutions — or none at all: 2<em>x</em></span>
+<span class="step">Unlike ordinary equations, a modular equation can have several solutions, or none at all: 2<em>x</em></span>
 <span class="step cont ans">≡ 3 (mod 6) has no solution, because 2<em>x</em> is always even while numbers congruent to 3 modulo 6 are odd</span>
 <span class="note">Always test all residues before declaring your answer complete.</span>
+</div></div></details>
 </div>
-          </div>
         </details>
 
         <h2 id="applications-of-modular-arithmetic">2.7 Applications of Modular Arithmetic</h2>
@@ -199,11 +189,11 @@
         <p><strong>Check digits.</strong> Account numbers, barcodes and examination numbers often end with a check digit computed from the others, so a typing error can be detected. In a simple scheme, the check digit is the sum of the other digits modulo 10. For the number 4729, the digits sum to 4 + 7 + 2 + 9 = 22, and 22 mod 10 = 2, so the full code is written 47292. If someone mistypes a digit, the sum changes and the check fails.</p>
         
 
-        <h2 id="worked-examples">2.8 Worked Examples</h2>
-        <details class="fold">
-          <summary><span class="fold-t">Example 2.4</span><span class="fold-hint">Find 73 mod 5. Reduce the base: 7 ≡ 2 (mod 5), so 73 ≡ 23 = 8 ≡ 3 (mod 5).</span><span class="fold-chev" aria-hidden="true">▾</span></summary>
+        
+        <details class="fold bar">
+          <summary><span class="fold-t">Example 2.4</span><span class="fold-chev" aria-hidden="true">▾</span></summary>
           <div class="fold-body">
-          <p><strong>Example 2.4:</strong> Find 7<sup>3</sup> mod 5.</p>
+          <details class="fold bar"><summary><span class="fold-t">Example</span><span class="fold-chev" aria-hidden="true">▾</span></summary><div class="fold-body"><details class="fold bar"><summary><span class="fold-t">Example</span><span class="fold-chev" aria-hidden="true">▾</span></summary><div class="fold-body"><p><strong>Example 2.4:</strong> Find 7<sup>3</sup> mod 5.</p>
 <div class="working">
 <span class="step">Reduce the base: 7</span>
 <span class="step cont">≡ 2 (mod 5)</span>
@@ -211,24 +201,24 @@
 <span class="step cont">≡ 2<sup>3</sup></span>
 <span class="step cont">= 8</span>
 <span class="step cont ans">≡ <strong>3</strong> (mod 5)</span>
+</div></div></details>
 </div>
-          </div>
         </details>
-        <details class="fold">
-          <summary><span class="fold-t">Example 2.5</span><span class="fold-hint">Today is Wednesday. What day will it be in 50 days? 50 mod 7 = 1, so one day forward: Thursday.</span><span class="fold-chev" aria-hidden="true">▾</span></summary>
-          <div class="fold-body">
-          <p><strong>Example 2.5:</strong> Today is Wednesday.</p>
+        <details class="fold bar">
+          <summary><span class="fold-t">Example 2.5</span><span class="fold-chev" aria-hidden="true">▾</span></summary>
+          <div class="fold-body"></div></details>
+<details class="fold bar"><summary><span class="fold-t">Example</span><span class="fold-chev" aria-hidden="true">▾</span></summary><div class="fold-body"><details class="fold bar"><summary><span class="fold-t">Example</span><span class="fold-chev" aria-hidden="true">▾</span></summary><div class="fold-body"><p><strong>Example 2.5:</strong> Today is Wednesday.</p>
 <div class="working">
 <span class="step">What day will it be in 50 days? 50 mod 7</span>
 <span class="step cont ans">= 1</span>
 <span class="step">so one day forward: <strong>Thursday</strong></span>
+</div></div></details>
 </div>
-          </div>
         </details>
-        <details class="fold">
-          <summary><span class="fold-t">Example 2.6</span><span class="fold-hint">Solve 4x ≡ 6 (mod 10). Testing residues 0 to 9, x = 4 gives 16 ≡ 6 and x = 9 gives 36 ≡ 6.…</span><span class="fold-chev" aria-hidden="true">▾</span></summary>
-          <div class="fold-body">
-          <p><strong>Example 2.6:</strong> Solve 4<em>x</em> ≡ 6 (mod 10).</p>
+        <details class="fold bar">
+          <summary><span class="fold-t">Example 2.6</span><span class="fold-chev" aria-hidden="true">▾</span></summary>
+          <div class="fold-body"></div></details>
+<details class="fold bar"><summary><span class="fold-t">Example</span><span class="fold-chev" aria-hidden="true">▾</span></summary><div class="fold-body"><details class="fold bar"><summary><span class="fold-t">Example</span><span class="fold-chev" aria-hidden="true">▾</span></summary><div class="fold-body"><p><strong>Example 2.6:</strong> Solve 4<em>x</em> ≡ 6 (mod 10).</p>
 <div class="working">
 <span class="step">Testing residues 0 to 9, <em>x</em></span>
 <span class="step cont">= 4 gives 16</span>
@@ -237,13 +227,13 @@
 <span class="step cont ans">≡ 6</span>
 <span class="step">Solutions: <em>x</em></span>
 <span class="step cont ans">≡ <strong>4 or 9</strong> (mod 10)</span>
+</div></div></details>
 </div>
-          </div>
         </details>
-        <details class="fold">
-          <summary><span class="fold-t">Example 2.7</span><span class="fold-hint">Find the remainder when 5 × 13 + 4 is divided by 6. Reduce first: 5 ≡ −1 and 13 ≡ 1 (mod 6),…</span><span class="fold-chev" aria-hidden="true">▾</span></summary>
-          <div class="fold-body">
-          <p><strong>Example 2.7:</strong> Find the remainder when 5 × 13 + 4 is divided by 6.</p>
+        <details class="fold bar">
+          <summary><span class="fold-t">Example 2.7</span><span class="fold-chev" aria-hidden="true">▾</span></summary>
+          <div class="fold-body"></div></details>
+<details class="fold bar"><summary><span class="fold-t">Example</span><span class="fold-chev" aria-hidden="true">▾</span></summary><div class="fold-body"><details class="fold bar"><summary><span class="fold-t">Example</span><span class="fold-chev" aria-hidden="true">▾</span></summary><div class="fold-body"><p><strong>Example 2.7:</strong> Find the remainder when 5 × 13 + 4 is divided by 6.</p>
 <div class="working">
 <span class="step">Reduce first: 5</span>
 <span class="step cont">≡ −1 and 13</span>
@@ -251,74 +241,18 @@
 <span class="step">so the expression</span>
 <span class="step cont">≡ (−1 × 1) + 4</span>
 <span class="step cont ans">= <strong>3</strong> (mod 6)</span>
+</div></div></details>
 </div>
-          </div>
-        </details>
-
-        <h2 id="common-mistakes-and-examination-notes">2.9 Common Mistakes and Examination Notes</h2>
-        <ul>
-          <li><p>Giving a negative remainder. Add the modulus until the answer lies between 0 and <em>n</em> − 1.</p></li>
-          <li><p>Writing ≡ where = belongs, or forgetting “(mod <em>n</em>)”. A congruence without its modulus means nothing.</p></li>
-          <li><p>Cancelling a common factor modulo <em>n</em> as if it were ordinary division.</p></li>
-          <li><p>Stopping at the first solution of a modular equation. Test every residue.</p></li>
-          <li><p>Counting the starting day twice in day-of-week questions. “In 7 days” is the same day, not the next one.</p></li>
-        </ul>
-
-        <h2 id="chapter-summary">2.10 Chapter Summary</h2>
-        <ul>
+        </details></div></details>
+<details class="fold bar" id="chapter-summary"><summary><span class="fold-t">Chapter Summary</span><span class="fold-chev" aria-hidden="true">▾</span></summary><div class="fold-body"><ul>
           <li><p><em>a</em> mod <em>n</em> is the remainder on division by <em>n</em>, always in 0 to <em>n</em> − 1.</p></li>
           <li><p><em>a</em> ≡ <em>b</em> (mod <em>n</em>) means <em>n</em> divides <em>a</em> − <em>b</em>.</p></li>
           <li><p>Reduce numbers to their residues at any stage of +, −, × and powers; never cancel by division.</p></li>
           <li><p>Modular equations may have several solutions, or none; test all residues.</p></li>
           <li><p>Days of the week are modulo 7; check digits use a digit sum modulo 10.</p></li>
-        </ul>
+        </ul></div></details>
+<section class="side"><div class="card practice-card"><h2>Practice this topic</h2><p>Practice questions for this topic are coming soon.</p></div></section>
 
-        <h2 id="review-questions">2.11 Review Questions</h2>
-        <p><strong>A. Multiple choice</strong></p>
-        <ol type="1">
-          <li><p>29 mod 6 equals (a) 4 (b) 5 (c) 3 (d) 6</p></li>
-          <li><p>−1 mod 8 equals (a) −1 (b) 1 (c) 7 (d) 8</p></li>
-          <li><p>Which number is congruent to 14 (mod 5)? (a) 20 (b) 24 (c) 25 (d) 19</p></li>
-          <li><p>(9 × 8) mod 7 equals (a) 2 (b) 3 (c) 1 (d) 5</p></li>
-          <li><p>If <em>x</em> − 3 ≡ 4 (mod 11), then <em>x</em> ≡ (a) 1 (b) 7 (c) 8 (d) 4</p></li>
-          <li><p>It is 10 o'clock. In 5 hours the clock shows (a) 15 (b) 5 (c) 3 (d) 2</p></li>
-        </ol>
-        <p><strong>B. Short answer</strong></p>
-        <ol start="7" type="1">
-          <li><p>Define what <em>a</em> ≡ <em>b</em> (mod <em>n</em>) means.</p></li>
-          <li><p>List all the residues modulo 4.</p></li>
-          <li><p>State 45 mod 7.</p></li>
-        </ol>
-        <p><strong>C. Theory</strong></p>
-        <ol start="10" type="1">
-          <li><p>Explain, using a clock, why remainders modulo <em>n</em> are always taken between 0 and <em>n</em> − 1, even for negative numbers.</p></li>
-          <li><p>Explain why a modular equation such as 3<em>x</em> ≡ 6 (mod 9) can have more than one solution, while 3<em>x</em> = 6 has only one.</p></li>
-        </ol>
-        <p><strong>D. Calculation</strong></p>
-        <ol start="12" type="1">
-          <li><p>Find 3<sup>6</sup> mod 7.</p></li>
-          <li><p>Solve 5<em>x</em> ≡ 3 (mod 8), giving all solutions from 0 to 7.</p></li>
-          <li><p>Today is Monday. What day of the week will it be in 45 days?</p></li>
-        </ol>
-
-        <h2 id="answers">2.12 Answers</h2>
-        <details class="answers">
-          <summary>Show answers and explanations</summary>
-          <p><strong>A.</strong> 1 (b): 29 = 4 × 6 + 5. 2 (c): −1 + 8 = 7. 3 (b): 24 − 14 = 10, divisible by 5. 4 (a): 72 = 10 × 7 + 2. 5 (b): add 3 to both sides. 6 (c): 15 mod 12 = 3.</p>
-          <p><strong>B.</strong> 7: <em>a</em> and <em>b</em> leave the same remainder on division by <em>n</em>, so <em>n</em> divides <em>a</em> − <em>b</em>. 8: 0, 1, 2, 3. 9: 45 = 6 × 7 + 3, so <strong>3</strong>.</p>
-          <p><strong>C.</strong> 10: clock positions repeat every <em>n</em> steps, so every number lands on one of the <em>n</em> positions 0 to <em>n</em> − 1; going backwards past 0 wraps to the top of the dial, which is adding <em>n</em>. 11: modulo 9, <em>x</em> = 2, 5 and 8 differ by multiples of 3, and multiplying by 3 turns those differences into multiples of 9, which vanish modulo 9; over ordinary numbers no such wrapping occurs.</p>
-          <p><strong>D.</strong> 12: 3<sup>6</sup> = 729 = 104 × 7 + 1, so the remainder is <strong>1</strong>. 13: testing residues, 5 × 7 = 35 ≡ 3 (mod 8), and no other residue works, so <em>x</em> ≡ <strong>7</strong> (mod 8). 14: 45 mod 7 = 3, so three days after Monday is <strong>Thursday</strong>.</p>
-        </details>
-      </div>
-      <section class="side">
-        <div class="card" style="background:var(--t-yellow);box-shadow:none">
-          <div class="sec-h">
-            <h2>Practise this topic</h2>
-            <span class="tag soon">Coming soon</span>
-          </div>
-          <p style="margin:0">Topic quizzes with full solutions are being built. For now, work through the review questions above, then open the answers.</p>
-        </div>
-      </section>
       <section class="card side">
         <div class="sec-h">
           <h2>Related calculators</h2>
